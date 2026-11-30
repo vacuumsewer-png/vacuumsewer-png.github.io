@@ -67,3 +67,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - New: BonTick piano "What Happens After 100% Battery?" 735K in 38 h and Bouncy Physics piano-with-holes 618K: music/piano sims are rising again.
 - Dying: missed 29 Nov run left our buffer empty; volume matters more than polish for us right now.
 - Change for next builds: SCALE ep4 uses a "fill" goal (ping pong balls into a school bus, packing fraction), SCALE ep5 a "tip" goal (watermelons vs an elephant on a seesaw), CRUSH ep4 a new impactor (sledgehammer on a glass bottle).
+
+## 30 Nov: Studio Research "Outliers in my niche" (Shorts), read by hand
+- Top outliers (x = vs channel average): Tranquil Tech ">100x" 12M "Will the ball break through the wood?" (4.7K subs); Rolling Qub 94x 4.4M "Thick glass layer vs Steel ball" 3D (13.6K subs); Pink Simulations 79x 2.5M "How round is enough to loop?"; Satisfying 2D Sims 76x 3.3M "crushed one ball into 15,939 pieces"; VisualMan 54x 2M; Mesmerix 40x "Will the last glass block break?"; BetOnTheColor 38x 3.5M "How many snips until the ring breaks?"; SEEDPIT 32x 4.8M glass floors vs bigger balls; 3DChobi 22x 3.4M 3D marble-run mechanism; "Maple Syrup vs Marble" 3D 500 kg fluid press.
+- Pattern 1: small channels (4-20K subs) hit 20-100x. The niche rewards the idea, not the channel size.
+- Pattern 2: yes/no suspense ("Will it break through?", "Will the last block break?") sits next to our count questions. Escalating layers/attempts with a visible counter is in almost every outlier.
+- Pattern 3: realistic 3D materials (glass panes, thick syrup, steel balls) are winning, which backs the night-3D direction.
+- One change for us: alternate a WILL-IT question (yes/no, escalating attempts or layers, answer at the end) with the count questions. New mechanics only, no copies: e.g. a 3D steel ball vs a stack of different materials, or a viscous-fluid press of a familiar object.
