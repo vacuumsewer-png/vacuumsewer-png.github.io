@@ -93,7 +93,6 @@ The agent never signs in itself. Once the owner is signed in to YouTube in this 
 | 15 | pennyboat (SCALE ep2, buoyancy: pennies sink a 12-ft jon boat) | 1 | scheduled 28 Nov 19:00 ET (aipcyX3_72I): answer 538,273 pennies, QA pass both files, Related video -> Domino Giant; ChatGPT thumb p11_pennyboat.jpg ('WILL IT SINK?') added 28 Nov; files on H: |
 | 16 | claypot (CRUSH ep3, swinging wrecking ball, curved shell cracks) | 532 | scheduled 29 Nov 12:00 ET (fHP2AkOI7hk): answer 413 pieces, QA pass both files, Related video -> Ice Crush; ChatGPT thumb p11_claypot.jpg ('HOW MANY SHARDS?'); files on H: |
 | 17 | brickstack (SCALE ep3, stack until the bottom 2x2 toy brick fails at ~4,240 N) | 1 | scheduled 29 Nov 19:00 ET (BSkBHUo23Io): answer 375,838 bricks (~3.6 km), QA pass both files, Related video -> Balloon Lift; ChatGPT thumb p11_brickstack.jpg ('WHEN DOES IT BREAK?'); files on H: |
-
 | 18 | melonseesaw (SCALE ep5, torque: watermelons lift a 6 t elephant) | 7 | scheduled 30 Nov 12:00 ET (rP7EcyBQNUs): answer 667, QA pass both files, Related video -> Balloon Lift; no ChatGPT thumbnail yet; files on H: |
 | 19 | wreckingwall_3d (CRUSH 3D, Blender) | - | scheduled 30 Nov 19:00 ET (v62BXlYPk4Y): answer 148 bricks, Related video -> Clay Pot; no ChatGPT thumbnail yet; files on H: |
 | 20 | pingpongbus (SCALE ep4, fill: random close packing 0.64) | 1 | scheduled 1 Dec 12:00 ET (naeOSJLYCS8): answer 788,705, QA pass both files, Related video -> Pennies; no ChatGPT thumbnail yet; files on H: |
