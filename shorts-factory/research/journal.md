@@ -60,3 +60,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Gain: Memeland "Will it reach the Final Form?" merges post daily with a new theme each (Chad Cat, Space, Flag) at 300-600K in a day.
 - Dying: plain color/flag counter channels still flat; volume without a new object each time does not lift them.
 - Change for next builds: SCALE ep3 uses a "until it breaks" stack goal (toy bricks until the bottom one fails, real load-test numbers); CRUSH ep3 swaps impactor again (wrecking ball into a clay pot) to keep object AND impactor new.
+
+## 2026-11-30
+- Gain: BetOnTheColor "Can the light fill the hexagon?" passed 3.0M (+996K in 47 h); "fill until" questions keep compounding days after upload.
+- Gain: Memeland's daily "Will it reach the Final Form?" merges (+938K Chad Cat) and Bounce Theory's bowling-ball shatters (two new at 730-813K) confirm one format family posted daily with a new object each time.
+- New: BonTick piano "What Happens After 100% Battery?" 735K in 38 h and Bouncy Physics piano-with-holes 618K: music/piano sims are rising again.
+- Dying: missed 29 Nov run left our buffer empty; volume matters more than polish for us right now.
+- Change for next builds: SCALE ep4 uses a "fill" goal (ping pong balls into a school bus, packing fraction), SCALE ep5 a "tip" goal (watermelons vs an elephant on a seesaw), CRUSH ep4 a new impactor (sledgehammer on a glass bottle).

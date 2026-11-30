@@ -282,6 +282,7 @@ class CrushScene:
     EDGE_LIGHT = (0.90, 0.97, 1.00)
     EDGE_DARK = (0.04, 0.12, 0.26)
     CHIP_COL = (0.85, 0.96, 1.00)
+    STRESS_COL = None          # tint of a piece close to breaking (None: HOT)
     QUESTION = ("HOW MANY PIECES", "WILL IT BREAK INTO?")
     # sound
     ROOT = 43
@@ -738,7 +739,8 @@ class CrushScene:
             ctx.fill_preserve()
             hot = 0.45 * r ** 24
             if hot > 0.02:
-                ctx.set_source_rgba(self.HOT[0], self.HOT[1], self.HOT[2], hot)
+                sc = self.STRESS_COL or self.HOT
+                ctx.set_source_rgba(sc[0], sc[1], sc[2], hot)
                 ctx.fill_preserve()
             ctx.set_source_rgba(ed[0], ed[1], ed[2], 0.75)
             ctx.set_line_width(3.2)
