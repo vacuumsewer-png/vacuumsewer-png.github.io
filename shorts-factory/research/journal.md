@@ -74,3 +74,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Pattern 2: yes/no suspense ("Will it break through?", "Will the last block break?") sits next to our count questions. Escalating layers/attempts with a visible counter is in almost every outlier.
 - Pattern 3: realistic 3D materials (glass panes, thick syrup, steel balls) are winning, which backs the night-3D direction.
 - One change for us: alternate a WILL-IT question (yes/no, escalating attempts or layers, answer at the end) with the count questions. New mechanics only, no copies: e.g. a 3D steel ball vs a stack of different materials, or a viscous-fluid press of a familiar object.
+
+## 1 Dec 2026 (daily run)
+- Gaining: Bounce Theory shatter (+380K, 5.18M), Memeland "Will it reach the Final Form?" car/space/phone merges (+350K/+237K/+142K, a daily one-format series), BonTick "X on Piano" note art (4 new hits in 40 h), BetOnTheColor "Can the light fill the hexagon?" (+288K).
+- Pattern: the winners run ONE yes/no or "will it reach" question per video, the same frame every day, a new object each time. Our "How many X to Y?" SCALE line fits this; the series identity is what we lack (channel page reads mixed).
+- Dying: plain color races and spec-sheet titles; counter-example channels with 15+ uploads/week still sit under 1K median.
+- Change for our next builds: two SCALE episodes with a visible threshold crossed only in the last 2-3 s and a gauge/level moving every second (bathtub water line, beach-ball pressure); US units on screen; title pattern rotates ("Will..." / "How Many...").
