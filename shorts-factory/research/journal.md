@@ -80,3 +80,8 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Pattern: the winners run ONE yes/no or "will it reach" question per video, the same frame every day, a new object each time. Our "How many X to Y?" SCALE line fits this; the series identity is what we lack (channel page reads mixed).
 - Dying: plain color races and spec-sheet titles; counter-example channels with 15+ uploads/week still sit under 1K median.
 - Change for our next builds: two SCALE episodes with a visible threshold crossed only in the last 2-3 s and a gauge/level moving every second (bathtub water line, beach-ball pressure); US units on screen; title pattern rotates ("Will..." / "How Many...").
+
+## 2 Dec 2026
+- Tracker: 52 channels (2 failed). Bounce Theory (cracking/shattering bowling balls, 15+/week) leads gain +4.2M; BonTick piano counting and Memeland "countries by area / planet density" quizzes keep winning with one format family daily.
+- Pattern: Memeland one-number ranking questions (area, profit per car, planet density) 300-500K in ~30 h; reinforces SCALE/number-answer family.
+- Pumpkin Vise (3D) is due to be packaged and scheduled for 2 Dec 19:00 ET; buffer is short (ends 3 Dec 19:00 ET), so scheduling plus new builds take priority.

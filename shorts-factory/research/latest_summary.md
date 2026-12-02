@@ -1,64 +1,64 @@
-# Competitor tracker 2026-12-01
-Compared with 2026-11-30 (24.2 hours earlier). Channel gain = change in total channel views (exact counts, but YouTube updates them in steps, so a single day's gain is noisy). Video gain = change in views of the listed latest uploads.
-Channels: 52 tracked, 50 with stats. Video lists: 50 from RSS (exact), 0 from the uploads page, 2 unavailable. Marks: ~ rounded by YouTube; ≈ age guessed from upload order (heuristic, used when the page shows no dates). Run took 116.6s, 110 requests.
+# Competitor tracker 2026-12-02
+Compared with 2026-12-01 (25.5 hours earlier). Channel gain = change in total channel views (exact counts, but YouTube updates them in steps, so a single day's gain is noisy). Video gain = change in views of the listed latest uploads.
+Channels: 52 tracked, 50 with stats. Video lists: 50 from RSS (exact), 0 from the uploads page, 2 unavailable. Marks: ~ rounded by YouTube; ≈ age guessed from upload order (heuristic, used when the page shows no dates). Run took 127.8s, 110 requests.
 
 ## Top 20 videos by view gain since previous snapshot
 | # | gain | views | age | channel | title | id |
 |---|---|---|---|---|---|---|
-| 1 | +380K | 5.18M | 6d | Bounce Theory | Basketballs Break Into Pink Shards 🤯 #satisfying #shorts | 2jipd57Vz8I |
-| 2 | +353K | 362K | 26h | Indonesia vs Dunia | Pantau INDONESIA Saat Kembarannya Bertukar Tempat. Khusus Mat… | eFmmOOquwfg |
-| 3 | +350K | 743K | 43h | Memeland | Will it reach the Final Form? 👀 Car Merge #shorts | QPL7Bh6ysKQ |
-| 4 | +307K | 8.54M | 15d | Super Balls 3000 | Merging cat memes PART 2… the final boss is back 😼❓ #catmemes | 0Vqs9k4Xc1Y |
-| 5 | +288K | 3.29M | 6d | BetOnTheColor | Can the light fill the hexagon? 🌈 | sZAxq8aa8yM |
-| 6 | +266K | 473K | 40h | Bouncy Physics | Only One Color Makes It Out of This Breaking Piano 🎶 #simulat… | iyVs0XpOAA0 |
-| 7 | +262K | 346K | 29h | BonTick | Gas Gauge on Piano ⛽ / Note Art #piano #music #car #satisfying | D-iV5L-u6sM |
-| 8 | +237K | 246K | 35h | Memeland | Will it reach the Final Form? 👀 Space Merge #shorts | HSx49RGixvk |
-| 9 | +231K new | 231K | 17h | Marble Dream League | Who Won the 2022 World Cup? 🏆🌍 Argentina, France, Croatia or… | NkMJK3LZRsw |
-| 10 | +212K new | 212K | 15h | BonTick | Calendar on Piano 📅 / Note Art #calendar #piano #satisfying #… | oQa6t3hYBEM |
-| 11 | +190K | 3.99M | 13d | Chessmaxxing | Magnus Carlsen Vs Hugo 9 Y/O Prodigy #chess #magnuscarlsen | pMuKqBVsMl4 |
-| 12 | +181K | 408K | 38h | BonTick | Volume Slider on Piano 🔊 / Note Art #mobile #piano #music #sa… | PmKhQYQyjJ4 |
-| 13 | +163K | 555K | 40h | BonTick | Charging Circle on Piano ⚡ / Note Art #satisfying #piano #mus… | K3MwJ59w4NU |
-| 14 | +155K | 885K | 3d | Bounce Theory | Magenta & Blue Bowling Balls Shatter 🤯 #satisfying #shorts | t41kyBUdrWk |
-| 15 | +145K | 978K | 5d | Grid Loops | Marble Tables Spin In & Drop Into A Marble Floor 🪑⚪ | q3bRkIZB-uo |
-| 16 | +142K | 156K | 40h | Memeland | Will it reach the Final Form? 👀 Phone Merge #shorts | IVX-G3uLbRU |
-| 17 | +131K | 44.3M | 449d | MIKAN | Tree Domination [long] | ugw9hp8pX5o |
-| 18 | +128K new | 128K | 16h | BonTick | From Broke to Rich 💸 / Note Art #money #piano #millionaire #m… | D_TKhflY47I |
-| 19 | +126K | 128K | 26h | Memeland | NFL receivers ranked from $1M to $42M a year 🏈 | a8QFY_7ScZo |
-| 20 | +118K new | 118K | 16h | S3dV | WHICH PACMAN WILL WIN ? - blender breakdown 🏆🏃🤣 | QZqBlvyV4ZY |
+| 1 | +864K new | 864K | 19h | Marble Dream League | LaLiga's Top 8 Right Now 🏆 Barça, Real Madrid, Atlético… Who… | nTrKnnixtkY |
+| 2 | +569K new | 569K | 15h | Bounce Theory | Watch the Cracks Spread on These Purple Bowling Balls #satisf… | KYB85fyo7VE |
+| 3 | +473K | 530K | 32h | BonTick | Counting Numbers on Piano 🔢 / Note Art #numbers #piano #music… | 5c3OCX84RtE |
+| 4 | +464K | 498K | 31h | Memeland | Countries by area, from Vatican City to the giant of them all… | kZLGMCFxPP4 |
+| 5 | +457K | 507K | 31h | BonTick | Volcano Eruption on Piano 🌋 / Note Art #volcano #piano #digit… | KQhpKrwuB1k |
+| 6 | +385K | 388K | 27h | Memeland | How much profit does each car brand make per car? 💸 | s2pUGM_duY4 |
+| 7 | +380K new | 380K | 21h | Bounce Theory | Green Shards Fly Back Into Bowling Balls 🤯 #satisfying #shorts | 2gCeaU07SrM |
+| 8 | +371K new | 371K | 20h | BonTick | Christmas Tree Evolution 🎄🎅 / Note Art #satisfying #music #pi… | Gnnr9nocVhc |
+| 9 | +350K | 8.89M | 16d | Super Balls 3000 | Merging cat memes PART 2… the final boss is back 😼❓ #catmemes | 0Vqs9k4Xc1Y |
+| 10 | +334K | 435K | 37h | Memeland | Saturn would float on water. Which planet is densest? 🪐 | Azoei-KwLHw |
+| 11 | +292K new | 292K | 18h | Bouncy Physics | Keep Your Balance: Which Color Is Still Standing on the Last… | klauTKFKFEY |
+| 12 | +291K | 306K | 34h | Elite Trivia | 🎨 Are You Color Blind? | m5gFoSzf-fo |
+| 13 | +268K | 312K | 36h | Indonesia vs Dunia | Jangan Berkedip: Hitung Semua Bendera Berbintang, Seperti AME… | XXUm5VRXPBo |
+| 14 | +258K new | 258K | 17h | Grid Loops | Lime & Orange Hexagon Layers Rippling Out From The Hole ⬡🟢 | MTOvw0cuPzs |
+| 15 | +257K new | 257K | 22h | Memeland | How long is a year on each world? It starts at 88 days 🪐 | 0k-QKKV9AgA |
+| 16 | +238K | 318K | 40h | Chessmaxxing | Can ALL End Games Be Saved? #chess | 1KSXb0EO78A |
+| 17 | +215K | 259K | 29h | Bounce Theory | Basketballs Shatter on Orange Honeycomb 🤯 #satisfying #shorts | LX5ZhjnG21U |
+| 18 | +198K | 3.49M | 7d | BetOnTheColor | Can the light fill the hexagon? 🌈 | sZAxq8aa8yM |
+| 19 | +192K | 4.18M | 14d | Chessmaxxing | Magnus Carlsen Vs Hugo 9 Y/O Prodigy #chess #magnuscarlsen | pMuKqBVsMl4 |
+| 20 | +170K | 177K | 28h | Indonesia vs Dunia | Ikuti INDONESIA Sampai Pertukaran Terakhir. Fokus Terus! 👀 | GIukaSM-lG0 |
 
 ## Channels ranked by total-view gain
 | # | channel | type | gain | total views | subs | videos | views per video | median latest 15 | uploads 7d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | MIKAN | marble-flag | +2.25M | 3.05B | 3.13M (0) | 452 (+0) | 6.75M | 5.13M | 0 |
-| 2 | S3dV | loop3d | +1.77M | 2.75B | 4.61M (0) | 448 (+1) | 6.14M | 277K | 6 |
-| 3 | BetOnTheColor | sim | +1.58M | 57.2M | 61.4K (+1.20K) | 102 (+3) | 561K | 130K | 13 |
-| 4 | Bounce Theory | loop3d | +1.25M | 241M | 92.3K (+900) | 132 (+3) | 1.83M | 483K | 15+ |
-| 5 | BonTick | counting | +1.21M | 97.4M | 39.1K (+700) | 417 (+4) | 234K | 105K | 15+ |
-| 6 | Indonesia vs Dunia | marble-flag | +979K | 104M | 68.3K (+800) | 249 (+6) | 416K | 44.0K | 15+ |
-| 7 | Board Brawl | chess | +676K | 18.4M | 18.2K (+700) | 50 (+2) | 368K | 91.0K | 14 |
-| 8 | Chessmaxxing | chess | +483K | 10.5M | 9.74K (+180) | 29 (+1) | 361K | 37.3K | 6 |
-| 9 | Marble Dream League | marble-flag | +475K | 46.0M | 19.1K (+300) | 179 (+4) | 257K | 50.1K | 15+ |
-| 10 | OddEyes | puzzle | +432K | 107M | 70.4K (+900) | 47 (+0) | 2.27M | 19.6K | 4 |
-| 11 | Bouncy Physics | sim | +430K | 23.1M | 13.7K (+400) | 164 (+4) | 141K | 18.1K | 15+ |
-| 12 | Super Balls 3000 | merge | +370K | 29.0M | 31.8K (+800) | 39 (+1) | 744K | 87.5K | 5 |
-Others: Elite Trivia +363K, Grid Loops +335K, Satisfying 2D Sims +300K, TitoXMaps +298K, PianoCoozz +290K, Riley Marbles +227K, BounceVerse +223K, Chaos Loop Lab +207K, OddlyCoded +204K, Studio Loops +196K, Satisfying Physics… +166K, Geography Enjoyer +148K, MoreBalls +146K, Endform TV +131K, Honest Maps +122K, Watch the Math +109K, CodeCraftedPhysics +106K, Earclacks +78.3K, MIKAN 3D +66.5K, The Introverted Att… +55.3K, True or False Maps +50.2K, Crazy Marble Race +48.0K, Riddle Rush +22.5K, Sharp Eye Test +20.6K, CHESS INCISO +8.25K, Whatif Map +8.16K, Math Impressions +2.26K, Forya Studios +359, Looped Physics +137, Memeland -18.6M, layerloopshorts ?, Infinite Layers ?
+| 1 | Bounce Theory | loop3d | +4.17M | 246M | 93.8K (+1.50K) | 135 (+3) | 1.82M | 367K | 15+ |
+| 2 | MIKAN | marble-flag | +2.94M | 3.06B | 3.13M (0) | 452 (+0) | 6.76M | 5.14M | 0 |
+| 3 | BonTick | counting | +2.13M | 99.6M | 40.0K (+900) | 421 (+4) | 236K | 143K | 15+ |
+| 4 | S3dV | loop3d | +1.98M | 2.75B | 4.62M (+10.0K) | 448 (+0) | 6.14M | 302K | 6 |
+| 5 | Memeland | merge | +1.98M | 49.7M | 116K (+5.00K) | 158 (+5) | 314K | 178K | 15+ |
+| 6 | OddEyes | puzzle | +1.62M | 108M | 71.3K (+900) | 49 (+2) | 2.21M | 14.8K | 5 |
+| 7 | BetOnTheColor | sim | +1.38M | 58.6M | 62.3K (+900) | 105 (+3) | 558K | 79.3K | 15+ |
+| 8 | Indonesia vs Dunia | marble-flag | +1.36M | 105M | 69.0K (+700) | 253 (+4) | 415K | 14.5K | 15+ |
+| 9 | Super Balls 3000 | merge | +1.22M | 30.3M | 32.5K (+700) | 39 (+0) | 776K | 88.1K | 4 |
+| 10 | Marble Dream League | marble-flag | +724K | 46.7M | 20.2K (+1.10K) | 182 (+3) | 257K | 84.6K | 15+ |
+| 11 | Board Brawl | chess | +658K | 19.0M | 19.1K (+900) | 51 (+1) | 373K | 87.0K | 13 |
+| 12 | Chessmaxxing | chess | +645K | 11.1M | 10.0K (+260) | 29 (+0) | 384K | 37.3K | 5 |
+Others: Grid Loops +641K, Bouncy Physics +570K, Chaos Loop Lab +459K, Satisfying Physics… +433K, Elite Trivia +335K, BounceVerse +328K, Geography Enjoyer +257K, Riley Marbles +253K, Endform TV +246K, CodeCraftedPhysics +242K, PianoCoozz +197K, Satisfying 2D Sims +187K, Watch the Math +184K, OddlyCoded +158K, TitoXMaps +140K, MoreBalls +127K, MIKAN 3D +108K, The Introverted Att… +101K, Studio Loops +93.8K, Honest Maps +87.2K, Riddle Rush +85.5K, Earclacks +61.4K, Sharp Eye Test +37.8K, Crazy Marble Race +34.3K, CHESS INCISO +28.7K, True or False Maps +25.0K, Whatif Map +17.6K, Math Impressions +2.42K, Forya Studios +328, Looped Physics +39, layerloopshorts ?, Infinite Layers ?
 
 ## Counter-examples (failed channels kept on purpose)
 | # | channel | type | gain | total views | subs | videos | views per video | median latest 15 | uploads 7d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Bounce Lab Simulations | sim | +12.0K | 882K | 301 (+4) | 376 (+13) | 2.35K | 960 | 15+ |
-| 2 | Flag Battle 2D | marble-flag | +4.44K | 404K | 365 (+3) | 440 (+8) | 919 | 819 | 15+ |
-| 3 | Quiz Trap | quiz | +2.60K | 141K | 198 (+2) | 595 (+8) | 236 | 123 | 15+ |
-| 4 | Data Race | map | +1.77K | 98.0K | 59 (+2) | 214 (+6) | 458 | 142 | 15+ |
-| 5 | Stockfish Theater | chess | +1.35K | 218K | 59 (0) | 312 (+1) | 698 | 1.01K | 9 |
-| 6 | Just Keep Watching | sim | +287 | 56.9K | 54 (0) | 425 (+1) | 134 | 1.10K | 9 |
-| 7 | FactBlink | merge | +182 | 39.1K | 20 (0) | 160 (+2) | 244 | 82 | 15+ |
-| 8 | DPSatisfyingBalls | sim | +2 | 534K | 334 (-1) | 938 (+1) | 570 | 1 | 7 |
-All-time views per uploaded video: counter-examples 686 (8 channels), other tracked channels 877K (44 channels). Gain since previous snapshot: counter-examples +22.7K in total, others -2.77M.
+| 1 | Bounce Lab Simulations | sim | +19.9K | 902K | 313 (+12) | 387 (+11) | 2.33K | 987 | 15+ |
+| 2 | Flag Battle 2D | marble-flag | +6.57K | 411K | 369 (+4) | 450 (+10) | 913 | 876 | 15+ |
+| 3 | Quiz Trap | quiz | +6.52K | 147K | 205 (+7) | 603 (+8) | 244 | 115 | 15+ |
+| 4 | FactBlink | merge | +2.18K | 41.3K | 21 (+1) | 164 (+4) | 252 | 5 | 15+ |
+| 5 | Just Keep Watching | sim | +2.13K | 59.0K | 55 (+1) | 428 (+3) | 138 | 1.08K | 10 |
+| 6 | Stockfish Theater | chess | +1.27K | 219K | 59 (0) | 313 (+1) | 700 | 1.01K | 10 |
+| 7 | Data Race | map | +1.23K | 99.2K | 60 (+1) | 221 (+7) | 449 | 74 | 15+ |
+| 8 | DPSatisfyingBalls | sim | 0 | 534K | 334 (0) | 939 (+1) | 569 | 1 | 7 |
+All-time views per uploaded video: counter-examples 688 (8 channels), other tracked channels 871K (44 channels). Gain since previous snapshot: counter-examples +39.8K in total, others +26.2M.
 
 ## Most common title words (top 40 videos above, at most 6 per channel; count = titles containing the word)
-Words: piano 6, note 6, art 6, final 5, reach 5, form 4, merge 4, merging 3, vs 3, countries 3, back 2, color 2, space 2, balls 2, shatter 2, floor 2, green 2, missing 2
-Hashtags: #satisfying 12, #piano 6, #music 6, #simulation 3, #chess 2, #digitalart 2, #geography 2, #catmemes 1, #car 1, #calendar 1
+Words: note 6, art 6, piano 6, bowling 4, balls 4, league 3, each 3, color 3, world 3, cup 3, right 2, top 2, now 2, wins 2, all 2, back 2, green 2, tree 2
+Hashtags: #satisfying 13, #piano 6, #music 6, #simulation 2, #chess 2, #traffic 2, #numbers 1, #volcano 1, #digitalart 1, #happynewyear 1
 
 ## Problems
 - RSS feed failed 2 time(s); the uploads page was used instead (rounded counts).
