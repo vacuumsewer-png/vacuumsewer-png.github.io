@@ -85,3 +85,8 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Tracker: 52 channels (2 failed). Bounce Theory (cracking/shattering bowling balls, 15+/week) leads gain +4.2M; BonTick piano counting and Memeland "countries by area / planet density" quizzes keep winning with one format family daily.
 - Pattern: Memeland one-number ranking questions (area, profit per car, planet density) 300-500K in ~30 h; reinforces SCALE/number-answer family.
 - Pumpkin Vise (3D) is due to be packaged and scheduled for 2 Dec 19:00 ET; buffer is short (ends 3 Dec 19:00 ET), so scheduling plus new builds take priority.
+
+## 3 Dec 2026
+- Tracker: 52 channels (2 failed). Bounce Theory (cracking bowling balls, several uploads a day, 330-570K each) and Marble Dream League (sports rankings, +1M) lead; Memeland one-number ranking quizzes (space speed, countries by population) 200-280K in under a day.
+- Pattern: one format family posted many times a day, with the number or ranking as the hook; reinforces SCALE/CRUSH families and a visible gauge moving every second.
+- Blocker: Claude in Chrome shows no connected browser, so Studio scheduling, thumbnails and pins are blocked. Pumpkin Vise is not scheduled; the buffer ends 3 Dec 19:00 ET.
