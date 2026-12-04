@@ -6,5 +6,5 @@ Status: IN PROGRESS
 
 Task (night-3d, 4 Dec): build+render ONE new 3D SCALE Short (apples vs a bowling ball on a balance), do not upload.
 Done: [x] pull, strategy read; [x] blender/applescale3d.py written (never run in Blender); [x] 4 Dec: no P1.* in Voice inbox, no Blender copy found on the laptop, free RAM 0.3 GB
-Next: restore Blender 4.5 LTS to D:	oolslender-4.5lender.exe, sim-only test (blender -b -P blenderpplescale3d.py -- outd_applescale 780 16 0), tune, stills, full render, post_applescale.py, QA, mkupload, contact sheet, playbook line.
-Status: WAITING ON USER (D:	ools is empty, third night blocked. Needs a yes to download the ~400 MB Blender 4.5 LTS Windows portable zip from blender.org, or unzip it to D:	oolslender-4.5)
+Next: restore Blender 4.5 LTS to D:\toolslender-4.5lender.exe, sim-only test (blender -b -P blender\applescale3d.py -- outd_applescale 780 16 0), tune, stills, full render, post_applescale.py, QA, mkupload, contact sheet, playbook line.
+Status: WAITING ON USER (D:\tools is empty, third night blocked. Needs a yes to download the ~400 MB Blender 4.5 LTS Windows portable zip from blender.org, or unzip it to D:\toolslender-4.5)
