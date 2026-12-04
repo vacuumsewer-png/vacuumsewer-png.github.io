@@ -90,3 +90,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Tracker: 52 channels (2 failed). Bounce Theory (cracking bowling balls, several uploads a day, 330-570K each) and Marble Dream League (sports rankings, +1M) lead; Memeland one-number ranking quizzes (space speed, countries by population) 200-280K in under a day.
 - Pattern: one format family posted many times a day, with the number or ranking as the hook; reinforces SCALE/CRUSH families and a visible gauge moving every second.
 - Blocker: Claude in Chrome shows no connected browser, so Studio scheduling, thumbnails and pins are blocked. Pumpkin Vise is not scheduled; the buffer ends 3 Dec 19:00 ET.
+
+## 4 Dec 2026
+- Tracker: 52 channels (2 failed). Bounce Theory (bowling-ball shatters, 15+/week, +2.9M) and Marble Dream League (football rankings, +1.9M) lead; Grid Loops loops +1.7M.
+- Pattern: one format family posted several times a day, a new object or ranking each time; "last one splits / shatters in waves" keeps a threshold open to the end.
+- Blocker: Claude in Chrome still not connected (third day). Buffer is empty since 3 Dec 19:00 ET; Pumpkin Vise and today's builds wait for upload.
+- Change for today's builds: two SCALE episodes with small surprising answers and a threshold crossed only in the last 2-3 s (rope wraps holding a pickup, suction cups lifting a grand piano).
