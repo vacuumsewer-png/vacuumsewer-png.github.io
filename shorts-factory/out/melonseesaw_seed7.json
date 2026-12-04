@@ -1,0 +1,68 @@
+{
+  "title": "How Many Watermelons to Lift an Elephant? \ud83c\udf49",
+  "description": "Comment your number \ud83d\udc47\nA 6,000 kg African elephant stands on one end of a giant steel seesaw. Watermelons, 9 kg each, drop into the crate on the other end, a few at first, then in bigger and bigger batches. The counter shows every melon in the crate.\nThe physics is a simple torque balance. The elephant and the crate both sit 2.5 m from the pivot, and the beam, the platform and the crate balance each other, so the elephant's end lifts only when the melons outweigh the elephant: melons x 9 kg x 2.5 m must beat 6,000 kg x 2.5 m. The pile is drawn at its real size (loose melons in a 1.3 m x 1.3 m crate), and the person and the car show the scale.\nMade by Predixel: a 2D physics animation coded from scratch. No footage, samples or stock media.\n#simulation #satisfying #physics",
+  "tags": [
+    "watermelon",
+    "elephant",
+    "seesaw",
+    "how many watermelons",
+    "lift an elephant",
+    "lever",
+    "torque",
+    "balance",
+    "scale",
+    "physics simulation",
+    "exponential growth",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation",
+    "physics"
+  ],
+  "pinned_comment": "Comment your number \ud83d\udc47 How many watermelons does it take to lift an elephant?",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon elephant, seesaw and watermelons; nothing realistic that could be mistaken for real people, places or events.",
+  "seed": 7,
+  "duration_seconds": 24.8,
+  "drama": {
+    "seed": 7,
+    "score": 1.0,
+    "valid": true,
+    "winner": "667",
+    "answer": 667,
+    "events": 70,
+    "last_count_before_reveal": 637,
+    "reveal_s": 22.2,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "elephant_kg": 6000.0,
+    "melon_kg": 9.0,
+    "arm_m": 2.5,
+    "melons_kg_at_answer": 6003.0,
+    "pile_height_m": 6.01,
+    "note": "equal arms: answer = floor(6000 / 9) + 1 = 667 (667 x 9 = 6,003 kg)"
+  },
+  "seed_search": null,
+  "render": {
+    "frames": 744,
+    "fps": 30,
+    "duration_seconds": 24.8,
+    "audio_seconds": 8.5,
+    "video_seconds": 253.3,
+    "total_seconds": 261.9,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 10.9,
+      "true_peak": -4.7
+    }
+  }
+}
