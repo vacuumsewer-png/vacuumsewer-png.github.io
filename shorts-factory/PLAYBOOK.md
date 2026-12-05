@@ -103,6 +103,7 @@ The agent never signs in itself. Once the owner is signed in to YouTube in this 
 | 25 | pumpkinvise_3d (CRUSH 3D, Blender) | - | scheduled 4 Dec 19:00 ET (BJua7DoG2YY): answer 41 of 73, Related video -> Clay Pot; title from build JSON (no ChatGPT check), no ChatGPT thumbnail yet; files still on D: |
 | 26 | capstan (SCALE ep8, capstan friction: rope wraps hold a 5,500 lb pickup) | 1 | scheduled 4 Dec 12:00 ET (-FPWnKQJgU4): answer 3 wraps, Related video -> Balloon Lift; no ChatGPT thumbnail yet; files still on D: |
 | 27 | suctionpiano (SCALE ep9, vacuum force: cups lift a 1,060 lb grand piano) | 1 | scheduled 5 Dec 12:00 ET (98uLByEUNpA): answer 12 cups, Related video -> Melon Seesaw; no ChatGPT thumbnail yet; files still on D: |
+| 28 | marblepool (SCALE ep10, fill: 16 mm marbles fill a 25 x 3 x 2 m pool) | 1 | built 5 Dec, NOT uploaded: answer 44,762,328 marbles, reveal 22.0 s, QA pass (upload copy 9.70 MB); title "How Many Marbles to Fill a Pool? 🔵"; no ChatGPT thumbnail; needs Chrome to schedule |
 All four: regenerated on the owner's Windows computer 17 Nov and QA clean. Reviewed as 2 fps contact sheets over the full length plus spectrograms and noise-flatness measurements; no agent can listen, so audio is still judged by measurement only. Upload copies (2-pass, under 10 MB for the Chrome upload tool) are in `out/upload/` and pass QA.
 
 ## Decision log

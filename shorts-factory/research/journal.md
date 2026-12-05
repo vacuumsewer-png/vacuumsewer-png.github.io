@@ -96,3 +96,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Pattern: one format family posted several times a day, a new object or ranking each time; "last one splits / shatters in waves" keeps a threshold open to the end.
 - Blocker: Claude in Chrome still not connected (third day). Buffer is empty since 3 Dec 19:00 ET; Pumpkin Vise and today's builds wait for upload.
 - Change for today's builds: two SCALE episodes with small surprising answers and a threshold crossed only in the last 2-3 s (rope wraps holding a pickup, suction cups lifting a grand piano).
+
+## 5 Dec 2026
+- Tracker: 52 channels (2 unavailable). Bounce Theory leads again (+1.04M on one Short, "Cyan & Cobalt Shards Turn Back Into Bowling Balls", +2.9M area); Memeland and Grid Loops keep posting one format daily (Memeland football/GDP rankings, Grid Loops wooden tables and hex-grid shatters).
+- Pattern holds: one family, several uploads a day, a new object or ranking each time, and a threshold left open until the last seconds.
+- Blocker: Claude in Chrome not connected (fourth day). Buffer ended 5 Dec 12:00 ET (Suction Piano); nothing new can be scheduled until Chrome connects.
+- Change for today's build: one SCALE episode with a new object (marbles, paper clips or rice) and a visible counter growing every second; answer only in the last 2-3 s.
