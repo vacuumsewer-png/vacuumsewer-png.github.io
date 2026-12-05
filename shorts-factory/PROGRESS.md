@@ -1,7 +1,7 @@
 Task: predixel-daily run 4 Dec 2026.
 Done: [x] pull, tracker, journal; built capstan + suctionpiano (QA pass); playbook, commit, push
 Next: when Chrome connects: package + schedule capstan, pumpkinvise_3d, suctionpiano; Related videos; move to H:; pins
-Status: WAITING ON USER (Claude extension not connected in Chrome)
+Status: IN PROGRESS (uploads done in chat session 4 Dec; thumbnails + pins left for the next daily run)
 
 
 Task (night-3d, 4 Dec): build+render ONE new 3D SCALE Short (apples vs a bowling ball on a balance), do not upload.
@@ -13,3 +13,13 @@ Builder agent (capstan + suctionpiano):
 - [x] A capstan: scenes/capstan.py, out/capstan_seed1.mp4/.json, out/upload/capstan_seed1.mp4, qa PASS. Answer 3.
 - [ ] B suctionpiano: next
 - [x] B suctionpiano: scenes/suctionpiano.py, out/suctionpiano_seed1.mp4/.json, out/upload/suctionpiano_seed1.mp4, qa PASS. Answer 12. Builder agent finished (no commit).
+
+Owner-approved upload (4 Dec, chat session): [x] Capstan scheduled -FPWnKQJgU4 4 Dec 12:00 ET (22:30 IST). Next: Pumpkin Vise 4 Dec 19:00 ET (5 Dec 05:30 IST), Suction Piano 5 Dec 12:00 ET (22:30 IST), Related videos, move files to H:.
+[x] Pumpkin Vise scheduled BJua7DoG2YY 4 Dec 19:00 ET (5 Dec 05:30 IST). Tags did not stick on it (0 chips).
+[x] Suction Piano scheduled 98uLByEUNpA 5 Dec 12:00 ET (22:30 IST). Next: Related videos (Capstan->Balloon Lift, Pumpkin->Clay Pot, Piano->Melon Seesaw), Pumpkin tags, playbook, move files to H:.
+
+## Night 3D run, 5 Dec 2026 (predixel-night-3d)
+Task: build and render ONE new 3D SCALE Short (apples vs bowling ball on a balance). Do not upload.
+Done: [x] pull; [x] RAM 4.6 GB free; [x] no P1.* in Voice inbox; [x] Blender 4.5.17 LTS found at C:\Users\KarthikeyanSelvaraj\tools\blender\blender-4.5.17-windows-x64\blender.exe (D:\tools path still empty, no download needed); [x] sim-only test of blender/applescale3d.py (about 16 s, 780 frames, runs end to end).
+Blocker: the beam never tips. Angle stays at -0.130 on every frame, answer null. Blender prints 13 dependency cycles because the passive collision boxes and the pans are parented to the active beam rigid body. Next: remove rigid-body parenting (give each child its own passive body placed by script, or drive pans with a hinge-free kinematic/keyed beam), re-run the sim test, check sim.json shows a tip, then full render, post, QA, mkupload, stills, playbook line.
+Status: IN PROGRESS, blocked on sim fix (no render, no upload). Not run in a Short-making chat session.
