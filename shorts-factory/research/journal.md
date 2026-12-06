@@ -102,3 +102,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Pattern holds: one family, several uploads a day, a new object or ranking each time, and a threshold left open until the last seconds.
 - Blocker: Claude in Chrome not connected (fourth day). Buffer ended 5 Dec 12:00 ET (Suction Piano); nothing new can be scheduled until Chrome connects.
 - Change for today's build: one SCALE episode with a new object (marbles, paper clips or rice) and a visible counter growing every second; answer only in the last 2-3 s.
+
+## 6 Dec 2026
+- Tracker: 52 channels (2 unavailable). Memeland (+3.77M, "How many league titles... start at 2") and Bounce Theory (+3.67M, basketballs/bowling balls shattering) lead. Grid Loops keeps daily wooden-furniture loops (+880K on one).
+- Number-ranking and "how many" titles keep winning at Memeland; CodeCraftedPhysics "each destroyed ball spawns 2 more" passed 1M in 6 days (proliferation still pays).
+- Bounce Theory shows the CRUSH family's ceiling: familiar sports balls shattering, glossy pieces, one object per Short.
+- Change for today: CRUSH episode with a familiar sports ball (not glass/ice/clay/bottle/pumpkin/chocolate again), and keep the SCALE counter visible from frame 0.
