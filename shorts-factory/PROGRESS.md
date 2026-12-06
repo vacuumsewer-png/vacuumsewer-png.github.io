@@ -40,3 +40,9 @@ Task: finish the apple-vs-bowling-ball SCALE Short (blender/applescale3d.py). Do
 Done: [x] pull, RAM 4.3 GB, no P1.* in Voice inbox (remote control refused, unattended); [x] sim fixed (kinematic beam turned by measured torque of settled apples); [x] render 840 frames + 755-840 rerender; [x] post (blender/post_applescale.py): out/applescale_3d.mp4, out/applescale_3d.json, out/upload/applescale_3d.mp4 (9.26 MB), qa PASS both; [x] contact sheet checked; [x] QC inspector APPROVED (5th pass); [x] PNG frames deleted; [x] PLAYBOOK line
 Next: daily run packages (ChatGPT title + thumbnail) and schedules applescale_3d in a 19:00 ET slot.
 Status: DONE
+
+## Pins, 6 Dec 2026 (owner present)
+Task: post and pin prediction comments on public Shorts.
+Done: [x] Suction Piano, Capstan, Pumpkin Vise pinned as @predixel (stray @JustAIMinute comment deleted)
+Next: pin Jet Pull, Marble Pool, Coconut Anvil once public (texts in out/*.json).
+Status: DONE for now
