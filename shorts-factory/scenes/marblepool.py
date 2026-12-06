@@ -230,7 +230,7 @@ class Scene(ScaleScene):
             tags=["marbles", "how many marbles", "fill a pool", "swimming pool", "marble pool", "scale",
                   "physics simulation", "exponential growth", "prediction", "satisfying", "made with code",
                   "simulation", "physics"],
-            pinned_comment="Comment your number \U0001F447 How many marbles fill this pool?",
+            pinned_comment="Over or under 10 million marbles? \U0001F447 Exact number gets a ✅",
             made_for_kids=False,
             synthetic_media_disclosure=False,
             synthetic_media_disclosure_reason="Clearly stylized 2D animation of glass marbles and a cartoon person; "
