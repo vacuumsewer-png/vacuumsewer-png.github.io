@@ -219,16 +219,13 @@ class Scene(ScaleScene):
         return dict(
             title=title,
             description=(
-                "Over or under 10 million marbles? Comment your guess 👇
-"
+                "Over or under 10 million marbles? Comment your guess \U0001F447\n"
                 "Glass marbles pour into an empty swimming pool in bigger and bigger batches. The counter shows every "
                 "marble poured in, and the pool reaches the rim only at the end.\n"
                 "The physics: a 16 mm marble holds 2.1 mL. The pool is 25 m x 3 m x 2 m, so it holds 150 cubic metres. "
-                "Randomly poured spheres fill only about 64% of any space, and the rest is gaps between them.
-"
+                "Randomly poured spheres fill only about 64% of any space, and the rest is gaps between them.\n"
                 "Made by Predixel: I picked the marble, the pool and the packing rule. A coded 2D animation of a physics "
-                "calculation. No footage, samples or stock media.
-"
+                "calculation. No footage, samples or stock media.\n"
                 "#simulation #satisfying #physics"),
             tags=["marbles", "how many marbles", "fill a pool", "swimming pool", "marble pool", "scale",
                   "physics simulation", "exponential growth", "prediction", "satisfying", "made with code",
