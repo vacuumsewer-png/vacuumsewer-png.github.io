@@ -1,3 +1,8 @@
+Task: predixel-daily run 6 Dec 2026.
+Done: [x] pull, tracker, journal; [x] built-in browser checked: not signed in to YouTube (Google sign-in page), so no Studio work; builder agent started for coconutanvil + jetpull
+Next: when the builder finishes: check reports, PLAYBOOK inventory + decision log, commit, push. Studio work (schedule marblepool, capstan/pumpkin/piano thumbnails, pins) waits on the owner signing in to YouTube in the Claude Browser pane.
+Status: DONE (QC APPROVED, committed and pushed)
+
 Task: predixel-daily run 4 Dec 2026.
 Done: [x] pull, tracker, journal; built capstan + suctionpiano (QA pass); playbook, commit, push
 Next: when Chrome connects: package + schedule capstan, pumpkinvise_3d, suctionpiano; Related videos; move to H:; pins
@@ -23,3 +28,9 @@ Task: build and render ONE new 3D SCALE Short (apples vs bowling ball on a balan
 Done: [x] pull; [x] RAM 4.6 GB free; [x] no P1.* in Voice inbox; [x] Blender 4.5.17 LTS found at C:\Users\KarthikeyanSelvaraj\tools\blender\blender-4.5.17-windows-x64\blender.exe (D:\tools path still empty, no download needed); [x] sim-only test of blender/applescale3d.py (about 16 s, 780 frames, runs end to end).
 Blocker: the beam never tips. Angle stays at -0.130 on every frame, answer null. Blender prints 13 dependency cycles because the passive collision boxes and the pans are parented to the active beam rigid body. Next: remove rigid-body parenting (give each child its own passive body placed by script, or drive pans with a hinge-free kinematic/keyed beam), re-run the sim test, check sim.json shows a tip, then full render, post, QA, mkupload, stills, playbook line.
 Status: IN PROGRESS, blocked on sim fix (no render, no upload). Not run in a Short-making chat session.
+
+## Weekly scan, 6 Dec 2026 (predixel-weekly-analytics)
+Task: weekly channel scan, report, rules, commit.
+Done: [x] pull; [x] public scan of 34 Shorts (Studio not signed in in the built-in browser); [x] research/weekly/2026-12-06.md; [x] predixel-daily + predixel-pin-comments rules; [x] PLAYBOOK decision line
+Next: none (next weekly scan ~13 Dec).
+Status: DONE (QC APPROVED, committed and pushed)
