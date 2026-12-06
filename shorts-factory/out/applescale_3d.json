@@ -1,0 +1,68 @@
+{
+  "title": "Apples vs a Bowling Ball: When Does the Scale Tip?",
+  "description": "More or less than 41 apples? 👇\nA 16 lb bowling ball (7.26 kg) sits in one pan of a giant balance. Apples (180 g each) drop into the other pan, faster and faster.\nBy weight alone, 41 apples should be enough. But the beam rests tilted toward the ball, so the ball's pan leans out (lever arm 1.774 m) and the raised apple pan leans in (average arm 1.548 m). It takes more than 41. Watch to the end for the count.\nOn a rigid beam like this one, what counts is turning force (weight x distance from the pivot), not weight alone.\nEvery apple is a real rigid body in a Blender physics simulation and lands where the physics puts it. The beam turns from the measured torque of the apples resting in the pan against the ball.\nMade by Predixel: I picked the ball, the apples and how fast they fall, the physics decides the rest. No footage, samples or stock media.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "apples",
+    "bowling ball",
+    "balance",
+    "scale",
+    "torque",
+    "blender",
+    "3d",
+    "how many",
+    "satisfying",
+    "made with code"
+  ],
+  "pinned_comment": "More or less than 41 apples to tip the bowling ball? Comment your guess 👇",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of apples on a balance. It is not realistic footage of people, places or events.",
+  "family": "SCALE",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 28.0,
+  "answer": 47,
+  "drama": {
+    "answer_apples": 47,
+    "by_weight": 41,
+    "ball_kg": 7.26,
+    "apple_kg": 0.18,
+    "cross_s": 25.033,
+    "tip_past_level_s": 26.767,
+    "reveal_s": 25.333,
+    "beam_moves_frame": 755,
+    "beam_stop_frame": 820,
+    "torque_check": {
+      "apple_torque": 13.093,
+      "ball_torque": 12.878,
+      "apple_mean_arm_m": 1.548,
+      "ball_arm_m": 1.774
+    },
+    "in_pan_at_s": {
+      "5": 4,
+      "10": 11,
+      "15": 20,
+      "20": 32,
+      "22": 37,
+      "25": 46
+    },
+    "landing_sounds": 145,
+    "rule": "settled apples (inside the walls, below the rim, under 0.5 m/s) in the right pan on the first frame their torque beats the ball's (the beam starts to lift)"
+  },
+  "on_screen": {
+    "question": "HOW MANY APPLES LIFT A BOWLING BALL?",
+    "counter": "IN THE PAN: n",
+    "physics_note": "THE TILT SHORTENS THEIR LEVER"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 apples 60 frames 840 pre 75 render 1\ntotal 687.7s  mean 0.76s/frame  max 3.63s  rendered 840\nrerender frames 755-840 after the beam damping retune (I 20, C 8): 86 frames, same sim up to frame 754; final sim.json/sim.npz from that run (tip_frame 804)",
+    "post_audio_seconds": 8.6,
+    "post_video_seconds": 92.3,
+    "loudness": {
+      "lufs": -14.5,
+      "lra": 8.4,
+      "true_peak": -1.4
+    }
+  }
+}
