@@ -56,5 +56,11 @@ Status: DONE for now
 Task: build and render ONE new 3D SCALE Short (2-liter soda bottles in a hanging tub vs a 200 kg steel safe, static friction threshold). Do not upload.
 Done: [x] pull, RAM 6.6 GB free, no P1.* in Voice inbox (remote control refused, unattended)
 [x] blender/safedrag3d.py written, sim test answer 51 (= formula), 4 framing passes on stills; [x] blender/post_safedrag.py written
-Next: full render out/3d_safedrag (800 frames, running), then post, QA, mkupload, contact sheet, playbook, commit.
-Status: IN PROGRESS
+[x] full render 800 frames 1290 s (1.51 s/frame), answer 51; [x] post: out/safedrag_3d.mp4 + .json, qa PASS (no mix warnings); [x] out/upload/safedrag_3d.mp4 9.26 MB qa PASS; [x] contact sheet OK
+[x] QC pass 1 REJECTED (emoji mojibake, safe stopped dead at tub landing, counter answer 3.1 s before end, reveal text over safe, blown-out safe top, capsule-looking bottles, semicolon): all fixed in scripts, re-rendering 785 frames (green PET bottles, safe coasts 0.17 m, 0.29 m clearance)
+[x] QC pass 2 REJECTED (tub under Shorts UI rail/caption, safe 24% at frame 0, counter over safe, landing hitch, silent coast, taut slack rope): fixed with compact geometry + camera probe, re-rendered 797 frames, post/QA/mkupload PASS (9.42 MB)
+[x] QC pass 3 REJECTED (6 bottles ejected by overlapping spawns): spawns alternate sides, 2-frame hold, ejection guard (ejected 0), re-rendered 772 frames, QA + mkupload PASS (9.43 MB)
+[x] QC pass 4 REJECTED (bottles through pulley cheek, caps through tub wall): new spawn lanes, hidden pulley + thick tub colliders, cap flush in hull, asserting guards (0 ejected, 0 clips, 0 pulley hits), re-rendered 764 frames, QA + mkupload PASS (9.32 MB)
+[x] QC pass 5 APPROVED; [x] PNG frames deleted; [x] PLAYBOOK line; [x] committed and pushed
+Next: daily run packages (ChatGPT title + thumbnail) and schedules out/upload/safedrag_3d.mp4 in a 19:00 ET slot.
+Status: DONE

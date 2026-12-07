@@ -1,0 +1,2 @@
+engine BLENDER_EEVEE_NEXT samples 16 bottles 64 frames 764 pre 45 render 1
+total 631.4s  mean 0.77s/frame  max 2.52s  rendered 764
