@@ -108,3 +108,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Number-ranking and "how many" titles keep winning at Memeland; CodeCraftedPhysics "each destroyed ball spawns 2 more" passed 1M in 6 days (proliferation still pays).
 - Bounce Theory shows the CRUSH family's ceiling: familiar sports balls shattering, glossy pieces, one object per Short.
 - Change for today: CRUSH episode with a familiar sports ball (not glass/ice/clay/bottle/pumpkin/chocolate again), and keep the SCALE counter visible from frame 0.
+
+## 7 Dec 2026
+- Tracker: 52 channels (2 unavailable). Grid Loops wooden tables +1.34M in 41 h, Memeland "Which planet has the fastest winds? Mars starts at 60 mph" +729K, Bounce Theory 3 bowling-ball shatter Shorts over 250K each.
+- Memeland's winning shape is a ranking with a stated starting number in the title ("start at 2", "Mars starts at 60 mph"): the anchor invites a guess.
+- Familiar heavy objects (bowling balls, tables) keep winning; our own hits agree (Balloon Lift, Toy Bricks, Watermelons: tiny vs giant).
+- Change for today's builds: two SCALE tiny-vs-giant episodes with a new object pair and physics each, and a starting anchor in the first line ("More or less than N?").

@@ -1,3 +1,8 @@
+Task: predixel-daily run 7 Dec 2026.
+Done: [x] pull, tracker, journal; [x] built eggcar + dronecow (QA PASS, QC APPROVED); [x] scheduled applescale_3d S7KT2WBPmOE, eggcar EqsF8nvSrNY, dronecow okqgIbotvDQ with Related videos; [x] files moved to H:; [x] PLAYBOOK
+Next: next run: build 2+ SCALE tiny-vs-giant to refill buffer (ends 8 Dec 19:00 ET), ChatGPT thumbnails, pins (Browser pane must be signed in to YouTube).
+Status: DONE
+
 Task: predixel-daily run 6 Dec 2026.
 Done: [x] pull, tracker, journal; [x] built-in browser checked: not signed in to YouTube (Google sign-in page), so no Studio work; builder agent started for coconutanvil + jetpull
 Next: when the builder finishes: check reports, PLAYBOOK inventory + decision log, commit, push. Studio work (schedule marblepool, capstan/pumpkin/piano thumbnails, pins) waits on the owner signing in to YouTube in the Claude Browser pane.
@@ -46,3 +51,10 @@ Task: post and pin prediction comments on public Shorts.
 Done: [x] Suction Piano, Capstan, Pumpkin Vise pinned as @predixel (stray @JustAIMinute comment deleted)
 Next: pin Jet Pull, Marble Pool, Coconut Anvil once public (texts in out/*.json).
 Status: DONE for now
+
+## Night 3D run, 7 Dec 2026 (predixel-night-3d)
+Task: build and render ONE new 3D SCALE Short (2-liter soda bottles in a hanging tub vs a 200 kg steel safe, static friction threshold). Do not upload.
+Done: [x] pull, RAM 6.6 GB free, no P1.* in Voice inbox (remote control refused, unattended)
+[x] blender/safedrag3d.py written, sim test answer 51 (= formula), 4 framing passes on stills; [x] blender/post_safedrag.py written
+Next: full render out/3d_safedrag (800 frames, running), then post, QA, mkupload, contact sheet, playbook, commit.
+Status: IN PROGRESS
