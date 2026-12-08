@@ -1,3 +1,8 @@
+Task: predixel-daily run 9 Dec 2026.
+Done: [x] pull, tracker, journal; [x] Browser pane checked: YouTube signed out; [x] PLAYBOOK entry
+Next: after sign-in: package (ChatGPT title + thumbnail), upload and schedule Safe Drag 3D, Umbrella Bus, Ice Anvil, Plank Snap 3D (3D in 19:00 ET, Umbrella Bus not next to Drone Cow), Related videos, move files to H:, pins, then refill buffer to 14 slots.
+Status: WAITING ON USER (YouTube sign-in in the Browser pane)
+
 Task: predixel-daily run 8 Dec 2026.
 Done: [x] pull, tracker, journal (8 Dec); [x] email check (nothing); [x] Browser pane: YouTube signed out (Google sign-in page); Claude in Chrome: Chrome started (Profile 1) but the extension never connected (list_connected_browsers empty, 5 tries); builder agent started for umbrellabus + iceanvil
 Done (later): [x] umbrellabus + iceanvil built, QA pass, QC APPROVED; [x] PLAYBOOK inventory 34-36 + decision log; [x] Chrome Studio tried 6 times, never rendered; tabs closed
