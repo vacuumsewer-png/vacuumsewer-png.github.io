@@ -85,4 +85,10 @@ Status: DONE
 Task: build and render ONE new 3D SCALE Short (16 kg kettlebells into a crate on a 3.6 m spruce plank, beam bending until it snaps). Do not upload. CRUSH paused per 6 Dec weekly (kill check), so SCALE.
 Done: [x] pull, RAM 1.7 GB free, no P1.* in Voice inbox (remote control refused, unattended); [x] blender/plank3d.py written, sim test answer 29 (= formula), 2 framing passes on stills
 Next: full render out/3d_plank 726 frames (running), then blender/post_plank.py, QA, mkupload, contact sheet, QC, playbook, commit.
-Status: IN PROGRESS
+Status: DONE (finished by the 22:40 run below)
+
+## Night 3D run, 8 Dec 22:40 (resume of Plank Snap)
+Task: finish the Plank Snap Short (the morning run died mid-encode). Do not upload.
+Done: [x] re-run post; [x] QC round 1 rejected, fixed, full re-render; [x] out/plank_3d.mp4/.json, out/upload/plank_3d.mp4, qa PASS both, contact sheet, QC round 2 APPROVED; [x] frames deleted; [x] PLAYBOOK
+Next: daily run packages and schedules plank_3d (19:00 ET slot, after Safe Drag).
+Status: DONE
