@@ -1,64 +1,64 @@
-# Competitor tracker 2026-12-07
-Compared with 2026-12-06 (24.4 hours earlier). Channel gain = change in total channel views (exact counts, but YouTube updates them in steps, so a single day's gain is noisy). Video gain = change in views of the listed latest uploads.
-Channels: 52 tracked, 50 with stats. Video lists: 50 from RSS (exact), 0 from the uploads page, 2 unavailable. Marks: ~ rounded by YouTube; ≈ age guessed from upload order (heuristic, used when the page shows no dates). Run took 115.0s, 110 requests.
+# Competitor tracker 2026-12-08
+Compared with 2026-12-07 (25.9 hours earlier). Channel gain = change in total channel views (exact counts, but YouTube updates them in steps, so a single day's gain is noisy). Video gain = change in views of the listed latest uploads.
+Channels: 52 tracked, 50 with stats. Video lists: 50 from RSS (exact), 0 from the uploads page, 2 unavailable. Marks: ~ rounded by YouTube; ≈ age guessed from upload order (heuristic, used when the page shows no dates). Run took 107.8s, 110 requests.
 
 ## Top 20 videos by view gain since previous snapshot
 | # | gain | views | age | channel | title | id |
 |---|---|---|---|---|---|---|
-| 1 | +1.34M | 2.22M | 41h | Grid Loops | Cherry Wood Tables Glide In Turning, Drop & Hop Into Place 🪑🟤 | hPqbi1vqh-0 |
-| 2 | +729K | 770K | 28h | Memeland | Which planet has the fastest winds? Mars starts at 60 mph 🌪️ | h0igZ6ko6TI |
-| 3 | +615K | 1.55M | 43h | Memeland | How many league titles has each English club won? Start at 2 🏆 | sfQx4V6jabc |
-| 4 | +602K new | 602K | 24h | Bounce Theory | Pink & Purple Bowling Balls Shatter One by One 🤯 #satisfying… | N9bPCUJCd8E |
-| 5 | +444K | 598K | 36h | Bounce Theory | Pink & Green Bowling Balls Shatter on a Split-Color Grid 🤯 #s… | 4ybyqlbADJ4 |
-| 6 | +396K | 396K | 25h | Memeland | Which car company is the biggest? Ferrari is just $8.1B 🚗 | bFJBB7VQxZw |
-| 7 | +391K | 85.8M | 510d | MIKAN | The Baby Factory [long] | iRdNlCdYrdA |
-| 8 | +371K | 372K | 26h | Marble Dream League | Most Argentine League Titles of All Time 🏆 River 37, Boca 29,… | PzTv9GpM8aY |
-| 9 | +337K new | 337K | 7h | Indonesia vs Dunia | 🔴 NEGARAMU MAIN LIVE! 🏆 INDONESIA JUARA, MALAYSIA NYARIS MENA… [long] | NbvFWYM9NM8 |
-| 10 | +305K new | 305K | 18h | Bounce Theory | Blue Bowling Balls Shatter Across a Neon Red Grid 🤯 #satisfyi… | YS_CHpc4B5s |
-| 11 | +296K | 340K | 37h | Indonesia vs Dunia | Negara mana yang pertama melihat matahari? Ada MALAYSIA di pe… | c5MrQAJ5eyU |
-| 12 | +289K new | 289K | 17h | Grid Loops | Long Wooden Tables Spin Half A Turn & Drop Into The Floor 🪑🟤 | mgpO4YqyrX4 |
-| 13 | +278K | 306K | 34h | The Introverted Attor… | 2026 work year wrapped | Ta9QWytUvXw |
-| 14 | +263K new | 263K | 21h | Indonesia vs Dunia | Jangan Kedip Sampai INDONESIA Lewat 👀 | rBKt0qBllCY |
-| 15 | +253K | 655K | 4d | Chessmaxxing | Magnus Carlsen Vs Gukesh Dommaraju (Magnus Ragequit?) #chess | p7lc7iCGHnE |
-| 16 | +252K new | 252K | 12h | Bounce Theory | These Basketballs Shatter, Then Fly Back Together 🤯 #satisfyi… | K6pPPxlXOeY |
-| 17 | +249K | 261K | 29h | BounceVerse | Brazil's Hunt for the 6th Star 🇧🇷 Can They Reach It? #shorts | 7MZOWs3-KiQ |
-| 18 | +246K new | 246K | 14h | Grid Loops | Satin Teal Cube Layers Spin Opposite Ways & One White Tile 🧊🌈 | GJfm7UVcl2g |
-| 19 | +229K | 1.14M | 4d | Super Balls 3000 | From a raindrop to the WORST disaster ever 💧➡️❓ #satisfying | hf-hj03DI8g |
-| 20 | +221K | 228K | 26h | Indonesia vs Dunia | Pulau INDONESIA Mana yang Paling Jago Gelinding? Sumatra, Jaw… | 8CqOi_awIpo |
+| 1 | +575K new | 575K | 19h | Grid Loops | Wedge-Shaped Wooden Tables Fly In, Flip & Hop Into Place 🪑🟤 | g5lp3vZQLa0 |
+| 2 | +321K new | 321K | 20h | Bounce Theory | Red & Green Bowling Balls Shatter in Four Bursts 🤯 #satisfyin… | 089TatJK5fg |
+| 3 | +314K | 529K | 38h | Marble Dream League | Saudi Clubs in the Champions League? 🏆 Ronaldo's Al Nassr vs… | AKAZiDzbWuE |
+| 4 | +292K | 948K | 5d | Chessmaxxing | Magnus Carlsen Vs Gukesh Dommaraju (Magnus Ragequit?) #chess | p7lc7iCGHnE |
+| 5 | +280K new | 280K | 8h | Indonesia vs Dunia | 🔴 INDONESIA VS DUNIA LIVE! 🏆 INDONESIA MENANG, MALAYSIA KEDUA… [long] | Wi67FfqffNs |
+| 6 | +279K | 1.21M | 5d | Grid Loops | Wooden Tables Slide In Upside Down, Flip Over The Edge & Drop… | dinMbCdeOJQ |
+| 7 | +252K new | 252K | 14h | Bounce Theory | Watch the Cracks Open on These Blue Bowling Balls 🤯 #satisfyi… | FE9gIx-ho90 |
+| 8 | +235K new | 235K | 24h | Chaos Loop Lab | Shallow slope or marble shelves: which side empties first? | 3OMxeXwI5d0 |
+| 9 | +234K | 86.0M | 511d | MIKAN | The Baby Factory [long] | iRdNlCdYrdA |
+| 10 | +203K new | 203K | 16h | Grid Loops | Cherry Candy Layers Of Little Eyes Pop Up & Fly Away 👀🔴 | apZffUQwUmE |
+| 11 | +194K | 245K | 39h | Elite Trivia | Can You Guess These 10 Tropical Fruits? 🍍/ Fruit Quiz #Shorts | AbeCkr3iKfA |
+| 12 | +188K | 790K | 2d | Bounce Theory | Pink & Purple Bowling Balls Shatter One by One 🤯 #satisfying… | N9bPCUJCd8E |
+| 13 | +186K new | 186K | 26h | Bounce Theory | Purple & Green Bowling Balls Shatter and Snap Back 🤯 #satisfy… | -xI0bcpr-wY |
+| 14 | +171K | 174K | 28h | Marble Dream League | What If Liga MX Joined the Champions League? 🏆 América vs Rea… | CFuMu4hWAx4 |
+| 15 | +171K new | 171K | 11h | Memeland | A banana costs 23 cents. What's the priciest fruit on Earth? 🍌 | qyVYeemp7j0 |
+| 16 | +155K new | 155K | 19h | BounceVerse | Türkiye's World Cup Journey 🇹🇷 24 Years of Waiting… #shorts | wJFYoEgHS_M |
+| 17 | +151K | 440K | 43h | Grid Loops | Long Wooden Tables Spin Half A Turn & Drop Into The Floor 🪑🟤 | mgpO4YqyrX4 |
+| 18 | +143K | 145K | 27h | Indonesia vs Dunia | Kebun tulip: dua bendera dicari, mulai dari Korea Selatan 🔎👀 | eF_TWwoqqaQ |
+| 19 | +138K | 1.02M | 5d | Grid Loops | Cherry Candy Soccer Balls Shatter On A Purple Hex Grid 💥🔴 | okjRCw4hTsw |
+| 20 | +130K | 271K | 37h | BounceVerse | Germany's World Cup Journey 🇩🇪 Can They Reach the Trophy? #sh… | MeqKTFs_wi8 |
 
 ## Channels ranked by total-view gain
 | # | channel | type | gain | total views | subs | videos | views per video | median latest 15 | uploads 7d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Memeland | merge | +5.69M | 66.1M | 141K (+7.00K) | 182 (+4) | 363K | 245K | 15+ |
-| 2 | Grid Loops | loop3d | +3.39M | 157M | 25.7K (+500) | 107 (+2) | 1.47M | 246K | 14 |
-| 3 | MIKAN | marble-flag | +3.14M | 3.07B | 3.14M (0) | 452 (+0) | 6.79M | 5.29M | 0 |
-| 4 | Bounce Theory | loop3d | +2.99M | 260M | 100K (+700) | 149 (+3) | 1.75M | 598K | 15+ |
-| 5 | Indonesia vs Dunia | marble-flag | +2.06M | 112M | 71.9K (+900) | 277 (-7) | 403K | 54.0K | 15+ |
-| 6 | S3dV | loop3d | +1.82M | 2.76B | 4.62M (0) | 450 (+0) | 6.13M | 349K | 6 |
-| 7 | Super Balls 3000 | merge | +1.80M | 37.0M | 38.9K (+1.20K) | 43 (+0) | 860K | 78.5K | 5 |
-| 8 | OddEyes | puzzle | +1.57M | 114M | 77.9K (+1.50K) | 54 (+1) | 2.12M | 1.90K | 8 |
-| 9 | BonTick | counting | +1.13M | 108M | 42.3K (+300) | 446 (+5) | 242K | 19.9K | 15+ |
-| 10 | BetOnTheColor | sim | +977K | 61.9M | 66.5K (+1.10K) | 113 (+3) | 548K | 42.8K | 14 |
-| 11 | Bouncy Physics | sim | +790K | 27.2M | 15.4K (+300) | 189 (+4) | 144K | 55.1K | 15+ |
-| 12 | Board Brawl | chess | +790K | 23.0M | 23.5K (+900) | 61 (+2) | 378K | 84.5K | 13 |
-Others: Endform TV +737K, BounceVerse +509K, Chessmaxxing +458K, CodeCraftedPhysics +414K, Marble Dream League +403K, OddlyCoded +309K, Satisfying Physics… +292K, Geography Enjoyer +284K, The Introverted Att… +284K, TitoXMaps +271K, PianoCoozz +268K, Chaos Loop Lab +241K, Elite Trivia +214K, Satisfying 2D Sims +212K, Riley Marbles +186K, Watch the Math +181K, MoreBalls +170K, Honest Maps +115K, Studio Loops +98.8K, Earclacks +88.7K, MIKAN 3D +87.7K, CHESS INCISO +49.6K, Crazy Marble Race +45.8K, True or False Maps +29.1K, Sharp Eye Test +24.1K, Riddle Rush +22.8K, Whatif Map +20.6K, Math Impressions +1.36K, Forya Studios +187, Looped Physics +29, layerloopshorts ?, Infinite Layers ?
+| 1 | Memeland | merge | +4.99M | 71.1M | 145K (+4.00K) | 188 (+6) | 378K | 107K | 15+ |
+| 2 | Bounce Theory | loop3d | +3.16M | 263M | 101K (+1.00K) | 153 (+4) | 1.72M | 433K | 15+ |
+| 3 | MIKAN | marble-flag | +2.67M | 3.07B | 3.14M (0) | 452 (+0) | 6.79M | 5.32M | 0 |
+| 4 | Grid Loops | loop3d | +2.28M | 160M | 26.1K (+400) | 109 (+2) | 1.46M | 328K | 14 |
+| 5 | OddEyes | puzzle | +1.69M | 116M | 78.9K (+1.00K) | 55 (+1) | 2.11M | 1.99K | 8 |
+| 6 | Marble Dream League | marble-flag | +1.54M | 54.2M | 23.9K (+500) | 204 (+3) | 266K | 75.4K | 15+ |
+| 7 | Super Balls 3000 | merge | +1.29M | 38.3M | 39.8K (+900) | 43 (+0) | 890K | 81.1K | 4 |
+| 8 | BetOnTheColor | sim | +1.21M | 63.1M | 67.4K (+900) | 114 (+1) | 554K | 50.6K | 12 |
+| 9 | S3dV | loop3d | +1.19M | 2.76B | 4.62M (0) | 450 (+0) | 6.14M | 366K | 5 |
+| 10 | BonTick | counting | +920K | 109M | 42.5K (+200) | 451 (+5) | 242K | 12.3K | 15+ |
+| 11 | Bouncy Physics | sim | +602K | 27.8M | 15.5K (+100) | 193 (+4) | 144K | 41.1K | 15+ |
+| 12 | Board Brawl | chess | +596K | 23.6M | 24.3K (+800) | 63 (+2) | 375K | 79.3K | 13 |
+Others: BounceVerse +584K, Chessmaxxing +516K, Chaos Loop Lab +382K, Geography Enjoyer +362K, The Introverted Att… +331K, Endform TV +311K, Elite Trivia +293K, Satisfying 2D Sims +293K, Satisfying Physics… +276K, CodeCraftedPhysics +237K, PianoCoozz +224K, OddlyCoded +212K, Riley Marbles +154K, Watch the Math +133K, MoreBalls +133K, TitoXMaps +131K, Honest Maps +85.4K, Earclacks +77.5K, MIKAN 3D +75.3K, Studio Loops +59.2K, True or False Maps +44.5K, Crazy Marble Race +33.3K, CHESS INCISO +31.5K, Riddle Rush +23.8K, Whatif Map +15.3K, Sharp Eye Test +12.3K, Forya Studios +8.28K, Math Impressions +1.13K, Looped Physics +32, Indonesia vs Dunia -1.41M, layerloopshorts ?, Infinite Layers ?
 
 ## Counter-examples (failed channels kept on purpose)
 | # | channel | type | gain | total views | subs | videos | views per video | median latest 15 | uploads 7d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Bounce Lab Simulations | sim | +19.5K | 1.05M | 344 (+7) | 435 (+11) | 2.42K | 23 | 15+ |
-| 2 | Flag Battle 2D | marble-flag | +8.75K | 455K | 395 (+3) | 487 (+0) | 935 | 1.03K | 15+ |
-| 3 | Quiz Trap | quiz | +7.19K | 162K | 228 (+11) | 643 (+8) | 252 | 88 | 15+ |
-| 4 | Data Race | map | +3.57K | 111K | 67 (+1) | 250 (+6) | 445 | 274 | 15+ |
-| 5 | Just Keep Watching | sim | +3.02K | 70.7K | 59 (0) | 437 (+2) | 162 | 1.24K | 13 |
-| 6 | FactBlink | merge | +2.28K | 51.6K | 24 (0) | 191 (+4) | 270 | 10 | 15+ |
-| 7 | Stockfish Theater | chess | +1.49K | 226K | 63 (0) | 320 (+2) | 706 | 1.16K | 9 |
-| 8 | DPSatisfyingBalls | sim | +400 | 535K | 333 (0) | 944 (+1) | 567 | 1 | 7 |
-All-time views per uploaded video: counter-examples 719 (8 channels), other tracked channels 840K (44 channels). Gain since previous snapshot: counter-examples +46.2K in total, others +32.2M.
+| 1 | Bounce Lab Simulations | sim | +33.0K | 1.09M | 346 (+2) | 446 (+11) | 2.44K | 144 | 15+ |
+| 2 | Quiz Trap | quiz | +7.40K | 169K | 237 (+9) | 651 (+8) | 260 | 240 | 15+ |
+| 3 | Stockfish Theater | chess | +3.00K | 229K | 63 (0) | 323 (+3) | 709 | 1.10K | 11 |
+| 4 | Data Race | map | +2.90K | 114K | 67 (0) | 256 (+6) | 446 | 295 | 15+ |
+| 5 | Just Keep Watching | sim | +2.87K | 73.6K | 60 (+1) | 440 (+3) | 167 | 1.28K | 15+ |
+| 6 | Flag Battle 2D | marble-flag | +1.46K | 457K | 400 (+5) | 497 (+10) | 919 | 895 | 15+ |
+| 7 | FactBlink | merge | +1.14K | 52.7K | 25 (+1) | 194 (+3) | 272 | 292 | 15+ |
+| 8 | DPSatisfyingBalls | sim | +2 | 535K | 333 (0) | 945 (+1) | 566 | 1 | 7 |
+All-time views per uploaded video: counter-examples 724 (8 channels), other tracked channels 834K (44 channels). Gain since previous snapshot: counter-examples +51.8K in total, others +25.8M.
 
 ## Most common title words (top 40 videos above, at most 6 per channel; count = titles containing the word)
-Words: bowling 4, shatter 4, indonesia 4, tables 3, drop 3, league 3, balls 3, floor 3, more 3, way 3, each 2, titles 2, purple 2, one 2, pink 2, grid 2, color 2, factory 2
-Hashtags: #satisfying 8, #chess 2, #simulation 2, #germany 1, #catmemes 1, #geography 1
+Words: balls 7, vs 7, shatter 6, bowling 5, league 4, madrid 4, real 4, one 4, wooden 3, fly 3, tables 3, green 3, champions 3, marble 3, purple 3, barça 3, each 3, flip 2
+Hashtags: #satisfying 9, #simulation 2, #chess 1, #germany 1, #catmemes 1, #mapping 1, #maps 1, #map 1, #europe 1, #geo 1
 
 ## Problems
 - RSS feed failed 2 time(s); the uploads page was used instead (rounded counts).

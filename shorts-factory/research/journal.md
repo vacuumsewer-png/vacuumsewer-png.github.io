@@ -114,3 +114,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Memeland's winning shape is a ranking with a stated starting number in the title ("start at 2", "Mars starts at 60 mph"): the anchor invites a guess.
 - Familiar heavy objects (bowling balls, tables) keep winning; our own hits agree (Balloon Lift, Toy Bricks, Watermelons: tiny vs giant).
 - Change for today's builds: two SCALE tiny-vs-giant episodes with a new object pair and physics each, and a starting anchor in the first line ("More or less than N?").
+
+## 8 Dec 2026
+- Tracker: 52 channels (2 unavailable). Grid Loops wooden tables again (+575K new in 19 h), Bounce Theory 4 new bowling-ball shatter Shorts at 186-321K each in a day, Memeland "A banana costs 23 cents. What's the priciest fruit?" +171K in 11 h.
+- Repetition with small variations keeps paying for the big loop channels: one familiar object family, a new twist each day.
+- Memeland again leads with a stated cheap anchor ("23 cents") before the big question: anchor-then-escalate is the shared shape with our SCALE hits.
+- Change for today's builds: two SCALE tiny-vs-giant episodes (new pair, new physics) with an anchor first line ("More or less than N?"), heavy familiar giant on screen from frame 0.
