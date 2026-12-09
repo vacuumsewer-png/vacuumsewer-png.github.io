@@ -1,8 +1,8 @@
 Task (predixel-night-3d, 9 Dec 2026): build + render ONE new 3D Short, do not upload.
 Done: [x] pull (up to date, branch ccr-ad511d38-c0w3z2); [x] monetization.md, strategy and PLAYBOOK read; [x] free RAM 2.1 GB (ok); [x] Voice inbox: no P1.* recording (only SCRIPT files), so no candle build tonight; [x] Remote Control not enabled (needs a person's approval, unattended run)
-Done: [ ] Blender check: D:\tools\blender-4.5\blender.exe is MISSING (D:\tools is empty; Blender 4.5.17 rendered out/3d_safedrag on 7 Dec, so the install was removed later). No Blender archive in Downloads or on D:. Nothing rendered tonight.
-Next: owner yes to download Blender 4.5 LTS portable from blender.org (~400 MB) into D:\tools\blender-4.5, then the night run continues from step 3 (new script in blender/, sim-only test, stills, full render, post, QA, mkupload, PLAYBOOK line).
-Status: WAITING ON USER (Blender 4.5 LTS missing from D:\tools; download needs the owner's yes, unattended run cannot download)
+Done: [ ] Blender check: D:\tools\blender-4.5\blender.exe is MISSING. Correction: Blender 4.5.17 LTS is installed at C:\Users\KarthikeyanSelvaraj\tools\blender\blender-4.5.17-windows-x64\blender.exe (found by search, `--version` runs). Use this path. No download needed. Nothing rendered tonight.
+Next: night run builds the new 3D Short from step 3 (new script in blender/, sim-only test, stills, full render, post, QA, mkupload, PLAYBOOK line).
+Status: IN PROGRESS (Blender located; Short not yet built)
 
 Task: predixel-daily run 9 Dec 2026.
 Done: [x] pull, tracker, journal; [x] Browser pane checked: YouTube signed out; [x] PLAYBOOK entry
