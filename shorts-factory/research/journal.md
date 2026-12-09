@@ -125,3 +125,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Tracker: Grid Loops wooden tables (+904K new in 39 h) and Bounce Theory bowling-ball shatters (4 Shorts, 270-480K each) lead again. OddlyCoded "6 hydraulic presses vs 6 balls" +235K, its 6-new-balls follow-up +194K.
 - One familiar object family, repeated with a visible change, is still the shared shape.
 - No new builds today: four finished Shorts are waiting and nothing can be uploaded.
+
+## 10 Dec 2026
+- Tracker: Indonesia vs Dunia tower-height guess ("Tebak puncak tertinggi sebelum menara berhenti") +1.46M in 32 h, the biggest gain of the day. It is a countdown-to-stop question with a visible number, the same shape as our Balloon Lift and Brick Stack hits.
+- Bounce Theory keeps the one-object family (basketballs shatter, +891K new in 16 h). Grid Loops wooden tables (+587K, +488K) still lead the loop family.
+- Shared shape again: one familiar object, a visible threshold moment, and a number question first in the title.
+- Our side: Studio is still signed out in the Browser pane (redirected to accounts.google.com), so no upload or pin today. Four finished Shorts are waiting (Safe Drag 3D, Umbrella Bus, Ice Anvil, Plank Snap 3D). No new build this run.
