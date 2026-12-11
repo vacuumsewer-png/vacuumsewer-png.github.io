@@ -36,7 +36,7 @@ def main():
     common = ["-c:v", "libx264", "-preset", "slow", "-b:v", str(vbr), "-profile:v", "high",
               "-level", "4.2", "-pix_fmt", "yuv420p", "-color_primaries", "bt709",
               "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv",
-              "-passlogfile", log]
+              "-passlogfile", log, "-force_key_frames", "expr:eq(n,0)+eq(n,%d)" % (round(dur * 30) - 1)]
     null = "NUL" if os.name == "nt" else "/dev/null"
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", src] + common +
                           ["-pass", "1", "-an", "-f", "mp4", null])

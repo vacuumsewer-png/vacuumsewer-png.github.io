@@ -1,4 +1,10 @@
-Task (predixel-night-3d, 9 Dec 2026): build + render ONE new 3D Short, do not upload.
+## Night 3D run, 11 Dec 2026 (predixel-night-3d)
+Task: build and render ONE new 3D SCALE Short (granite boulders into a 3.2 m rowboat, swamp count from buoyancy). Do not upload. CRUSH kill check failed on 6 Dec, so SCALE again.
+Done: [x] pull, RAM 4.2 GB free, no P1.* (Remote Control refused, unattended); [x] blender/boat3d.py written, sim answer 17 = formula; [x] blender/post_boat.py written; [x] full render 765 frames in background (log out/3d_boat_render.log)
+Next: post_boat.py, qa.py, mkupload.py + QA, contact sheet, delete PNG frames, PLAYBOOK line, commit, push. Upload stays blocked until the owner signs in to YouTube in the Browser pane.
+Status: IN PROGRESS
+
+Task: predixel-night-3d, 9 Dec 2026: build + render ONE new 3D Short, do not upload.
 Done: [x] pull (up to date, branch ccr-ad511d38-c0w3z2); [x] monetization.md, strategy and PLAYBOOK read; [x] free RAM 2.1 GB (ok); [x] Voice inbox: no P1.* recording (only SCRIPT files), so no candle build tonight; [x] Remote Control not enabled (needs a person's approval, unattended run)
 Done: [ ] Blender check: D:\tools\blender-4.5\blender.exe is MISSING. Correction: Blender 4.5.17 LTS is installed at C:\Users\KarthikeyanSelvaraj\tools\blender\blender-4.5.17-windows-x64\blender.exe (found by search, `--version` runs). Use this path. No download needed. Nothing rendered tonight.
 Next: night run builds the new 3D Short from step 3 (new script in blender/, sim-only test, stills, full render, post, QA, mkupload, PLAYBOOK line).
