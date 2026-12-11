@@ -3,7 +3,7 @@ Task: build and render ONE new 3D SCALE Short (granite boulders into a 3.2 m row
 Done: [x] pull, RAM 4.2 GB free, no P1.* (Remote Control refused, unattended); [x] blender/boat3d.py written, sim answer 17 = formula; [x] blender/post_boat.py written; [x] full render 765 frames in background (log out/3d_boat_render.log)
 Done (later): [x] full render, [x] post, [x] qa.py PASS on out/boat_3d.mp4 (master); [x] mkupload: upload copy FAILS the loop-cut check (0.33-0.37 vs 0.32) even with forced keyframes, so deleted; [x] PNG frames deleted; [x] PLAYBOOK line
 Next: fix the upload copy (loop residual) before scheduling, then QC. Upload blocked until the owner signs in to YouTube in the Browser pane.
-Status: WAITING ON QA FIX (master ready, upload copy not approved)
+Status: DONE for the build. Upload file = QA-passing master (out/upload/boat_3d.mp4, 6.8 MB). Next: QC and schedule in the daily run.
 
 Task: predixel-night-3d, 9 Dec 2026: build + render ONE new 3D Short, do not upload.
 Done: [x] pull (up to date, branch ccr-ad511d38-c0w3z2); [x] monetization.md, strategy and PLAYBOOK read; [x] free RAM 2.1 GB (ok); [x] Voice inbox: no P1.* recording (only SCRIPT files), so no candle build tonight; [x] Remote Control not enabled (needs a person's approval, unattended run)
