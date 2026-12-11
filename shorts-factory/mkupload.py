@@ -33,7 +33,7 @@ def main():
     dst = os.path.join(dst_dir, os.path.basename(src))
     vbr = int((target_mb * 1024 * 1024 * 8 / dur - abr) * 0.985)
     log = os.path.join(dst_dir, "_2pass_" + os.path.splitext(os.path.basename(src))[0])
-    common = ["-c:v", "libx264", "-preset", "slow", "-b:v", str(vbr), "-profile:v", "high",
+    common = ["-c:v", "libx264", "-preset", "veryslow", "-b:v", str(vbr), "-profile:v", "high",
               "-level", "4.2", "-pix_fmt", "yuv420p", "-color_primaries", "bt709",
               "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv",
               "-passlogfile", log, "-force_key_frames", "expr:eq(n,0)+eq(n,%d)" % (round(dur * 30) - 1)]
