@@ -137,3 +137,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Shared shape again: one familiar object, a visible threshold moment and a number or colour question in the title. Nothing new on the physics side.
 - Our side: Studio still redirects to the accounts.google.com sign-in in the Browser pane, the fourth day in a row (6, 9, 10, 11 Dec). Nothing uploaded, scheduled or pinned.
 - No build this run: four finished Shorts still wait (Safe Drag 3D, Umbrella Bus, Ice Anvil, Plank Snap 3D). Owner action: sign in to the Predixel Google account in the Browser pane.
+
+## 13 Dec 2026
+- Tracker (50 h window): Grid Loops wooden tables still lead (+13.0M channel, Matte Gold Cube +2.14M in 41 h). Bounce Theory basketball shatter series holds (5 new videos, 400K to 870K each). Board Brawl "8 Pawns vs 1 Queen... Who Wins?" +1.47M in 29 h: many small vs one strong, same shape as our tiny vs giant.
+- OddlyCoded "6 hydraulic presses vs 6 balls... which one survives?" keeps gaining a week later (+536K). A survival question on one familiar object ages well.
+- Our side: Studio is signed in again in the Browser pane. Jet Pull reached 37.3K views (people vs jumbo jet, tiny vs giant), Egg Car 6.0K, all other 5-9 Dec Shorts 1.0K to 1.9K. Buffer has been empty since 8 Dec 19:00 ET.
+- Change for next builds: the Jet Pull hit confirms many small things moving one famous heavy thing with a single start-to-move threshold. Next SCALE builds use a visible "it finally moves" moment, not a fill or a slow glow.
