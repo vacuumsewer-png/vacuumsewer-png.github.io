@@ -1,4 +1,4 @@
-Task: predixel-daily 13 Dec 2026: tracker, journal, upload and schedule the ready Shorts, builds, playbook, commit.
+﻿Task: predixel-daily 13 Dec 2026: tracker, journal, upload and schedule the ready Shorts, builds, playbook, commit.
 Done:
 - [x] tracker + journal
 - [x] 6 Shorts scheduled: Umbrella Bus pVcOKywkCKo (13 Dec 12:00 ET), Safe Drag 3D XyY8GjzWGRs (13 Dec 19:00), Ice Anvil JEiEkr17gDk (14 Dec 12:00), Plank Snap 3D 9YED6WuZkG4 (14 Dec 19:00), Ant Picnic HNFOWBhUbeU (15 Dec 12:00), AA Car a_yy8xr-i9M (15 Dec 19:00). Related videos and languages set. Files on H:.

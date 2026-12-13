@@ -1,0 +1,60 @@
+{
+  "title": "How Many Tennis Balls Does It Take to Stop a Bowling Ball?",
+  "description": "Comment your number ðŸ‘‡\nA 7.26 kg bowling ball rolls down a ramp at 5.3 m/s into a lane of 6.7 cm, 58 g tennis balls. The rows get closer and closer until they are packed two layers deep.\nWhy it stops: every tennis ball it hits takes a little of its momentum, and the balls it shoves pile up in front of it and rub on the lane. Each tennis ball weighs 125 times less than the bowling ball, so it takes a lot of them.\nEvery ball is a real rigid body in a Blender physics simulation, shown in slow motion. A tennis ball counts once it has moved more than 3 cm, and the count stops when the bowling ball stops.\nMade by Predixel: I picked the balls, the lane and the packing, the physics decides the rest. No footage, samples or stock media. A new How Many? test every day.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "bowling ball",
+    "tennis balls",
+    "momentum",
+    "slow motion",
+    "how many",
+    "blender",
+    "3d",
+    "satisfying",
+    "made with code"
+  ],
+  "pinned_comment": "How many tennis balls did you guess before the bowling ball stopped? Comment your number ðŸ‘‡ A new How Many? test every day.",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of a bowling ball and tennis balls. It is not realistic footage of people, places or events.",
+  "family": "CRUSH",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 25.0,
+  "answer": 986,
+  "drama": {
+    "answer_tennis_balls": 986,
+    "tennis_total": 1050,
+    "bowling_kg": 7.26,
+    "max_speed_ms": 5.32,
+    "stop_x_m": 9.09,
+    "slow_motion": 0.15,
+    "stop_s": 22.367,
+    "reveal_s": 22.667,
+    "first_recorded_frame": 183,
+    "hit_at_s": {
+      "3": 0,
+      "6": 11,
+      "10": 67,
+      "15": 532,
+      "20": 986
+    },
+    "hit_sounds": 1050,
+    "rule": "tennis balls moved more than 3 cm from their start, counted on the first frame the bowling ball's real speed stays under 0.15 m/s for 0.2 s"
+  },
+  "on_screen": {
+    "question": "HOW MANY TENNIS BALLS STOP A BOWLING BALL?",
+    "counter": "HIT: n (rounded down to 50 with + from 100, exact number only at the reveal)",
+    "physics_note": "EACH HIT TAKES A LITTLE OF ITS MOMENTUM"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 tennis 1050 frames 932 pre 278 ts 0.15 render 1\ntotal 1348.3s  mean 1.31s/frame  max 8.11s  rendered 932",
+    "post_audio_seconds": 3.1,
+    "post_video_seconds": 69.4,
+    "loudness": {
+      "lufs": -14.1,
+      "lra": 4.7,
+      "true_peak": -2.1
+    }
+  }
+}
