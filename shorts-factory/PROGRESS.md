@@ -44,3 +44,11 @@ Status: DONE (builder part)
 - Bowling 3D held (CRUSH paused until 27 Dec).
 Next: apply the QC round-1 fix list (H1, H-m1..m3, P1, P-m1, P-m3, S1-S3, human-input lines), re-render both, remake upload copies, qa, QC round 2, then once YouTube is signed in schedule Hair Hang 16 Dec 12:00 ET and Pigeon Tip 16 Dec 19:00 ET.
 Status: WAITING, resume after Quavac office hours (new owner rule 14 Dec: no non-Quavac work Mon-Fri 9:15-19:15 IST). Also needs owner sign-in to the Predixel Google account in the Browser pane.
+
+
+## Night-3D run (fired 14 Dec 22:39 IST)
+Task: build and render one 3D Short.
+Done:
+- [x] Checked pause rule: Safe Drag 3D 1.1K views after ~40 h, no 3D over 5K, so no render (PLAYBOOK log). Umbrella Bus 53K.
+Next: daily run resumes the Hair Hang / Pigeon Tip QC fixes (buffer ends 15 Dec 19:00 ET). Night-3D resumes only if Plank Snap or Safe Drag passes 5K.
+Status: DONE
