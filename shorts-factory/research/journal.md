@@ -143,3 +143,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - OddlyCoded "6 hydraulic presses vs 6 balls... which one survives?" keeps gaining a week later (+536K). A survival question on one familiar object ages well.
 - Our side: Studio is signed in again in the Browser pane. Jet Pull reached 37.3K views (people vs jumbo jet, tiny vs giant), Egg Car 6.0K, all other 5-9 Dec Shorts 1.0K to 1.9K. Buffer has been empty since 8 Dec 19:00 ET.
 - Change for next builds: the Jet Pull hit confirms many small things moving one famous heavy thing with a single start-to-move threshold. Next SCALE builds use a visible "it finally moves" moment, not a fill or a slow glow.
+
+## 14 Dec 2026
+- Tracker (23 h): Grid Loops wooden tables keep climbing (two videos +1M each, one now 5.0M). Bounce Theory bowling-ball shatters (+528K new in 20 h, +407K on the 44 h one).
+- Board Brawl follows "8 Pawns vs 1 Queen" (1.65M) with "8 Pawns vs 2 Rooks" (+218K in 28 h): a many-small vs one-strong series works when each episode changes the opponent.
+- Bouncy Physics "Snowed In: Which Carmaker Keeps Rolling Past Midnight?" +293K in 33 h: a named familiar object plus a survival question.
+- Change for next builds: keep tiny vs giant with the giant thing reacting in the middle (creak, tilt, slip back), and give the series a fixed promise in each description ("New How Many? every day").

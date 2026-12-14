@@ -1,4 +1,4 @@
-﻿Task: predixel-daily 13 Dec 2026: tracker, journal, upload and schedule the ready Shorts, builds, playbook, commit.
+Task: predixel-daily 13 Dec 2026: tracker, journal, upload and schedule the ready Shorts, builds, playbook, commit.
 Done:
 - [x] tracker + journal
 - [x] 6 Shorts scheduled: Umbrella Bus pVcOKywkCKo (13 Dec 12:00 ET), Safe Drag 3D XyY8GjzWGRs (13 Dec 19:00), Ice Anvil JEiEkr17gDk (14 Dec 12:00), Plank Snap 3D 9YED6WuZkG4 (14 Dec 19:00), Ant Picnic HNFOWBhUbeU (15 Dec 12:00), AA Car a_yy8xr-i9M (15 Dec 19:00). Related videos and languages set. Files on H:.
@@ -21,3 +21,26 @@ Done:
 - [x] Rowboat 3D dropped (PLAYBOOK inventory 38). No P1 recording for the candle video.
 Next: daily run holds Bowling 3D (CRUSH) until 27 Dec. Night-3D resumes when Safe Drag or Plank Snap passes 5K (48 h kill check 15-16 Dec).
 Status: DONE
+
+## Daily run 14 Dec (fired 09:15 IST)
+Task: predixel-daily 14 Dec: tracker, journal, publish, build 2, playbook, commit.
+Done:
+- [x] tracker + journal
+- [x] Studio check: BLOCKED, Browser pane redirects to accounts.google.com sign-in. No upload/schedule/pin.
+Next: build 2 tiny-vs-giant Shorts (builder agent), QA, QC, then commit.
+Status: IN PROGRESS
+
+## Builder agent 14 Dec (2 tiny-vs-giant Shorts)
+Task: build HAIR HANG and PIGEON TIP Shorts (SCALE), render, upload copies, qa.
+Done:
+- [x] HAIR HANG: scenes/hairhang.py, out/hairhang_seed1.mp4 + .json, out/upload/hairhang_seed1.mp4 (9.18 MB), qa PASS both, answer 4,083
+- [x] PIGEON TIP: scenes/pigeontip.py, out/pigeontip_seed1.mp4 + .json, out/upload/pigeontip_seed1.mp4 (9.04 MB), qa PASS both, answer 273
+Next: daily run: QC (iq-qc-inspector), package and schedule both.
+Status: DONE (builder part)
+
+## Daily run 14 Dec, paused ~10:10 IST
+- [x] tracker + journal. Studio BLOCKED: Browser pane signed out (accounts.google.com), nothing scheduled. Buffer ends 15 Dec 19:00 ET.
+- [x] Hair Hang (answer 4,083) and Pigeon Tip (answer 273) built, qa PASS, QC round 1 REJECTED (H1 slack chain shows few hairs holding 900 lb, P1 base tips visibly before the answer, S2 same skeleton, S3 templated prompts/pins, no 'Made by Predixel' line, Tomorrow lines point at each other). Fix round was started and stopped midway: scenes/hairhang.py and scenes/pigeontip.py may be partly edited, re-render needed.
+- Bowling 3D held (CRUSH paused until 27 Dec).
+Next: apply the QC round-1 fix list (H1, H-m1..m3, P1, P-m1, P-m3, S1-S3, human-input lines), re-render both, remake upload copies, qa, QC round 2, then once YouTube is signed in schedule Hair Hang 16 Dec 12:00 ET and Pigeon Tip 16 Dec 19:00 ET.
+Status: WAITING, resume after Quavac office hours (new owner rule 14 Dec: no non-Quavac work Mon-Fri 9:15-19:15 IST). Also needs owner sign-in to the Predixel Google account in the Browser pane.
