@@ -13,3 +13,11 @@ Done:
 - [x] BOWLING BALL vs TENNIS BALLS: out/bowling_3d.mp4 + out/bowling_3d.json, upload copy out/upload/bowling_3d.mp4 (9.37 MB), qa PASS, contact sheet checked, frames deleted. Answer 986.
 Next: daily run packages (ChatGPT title + thumbnail) and schedules it.
 Status: DONE
+
+## Night-3D run (fired 14 Dec 09:15 IST, scheduled 13 Dec 22:30)
+Task: build and render one 3D Short.
+Done:
+- [x] Read monetization, strategy, PLAYBOOK. 13 Dec scan paused 3D (unless one passes 5K) and CRUSH (until 27 Dec), so no render tonight.
+- [x] Rowboat 3D dropped (PLAYBOOK inventory 38). No P1 recording for the candle video.
+Next: daily run holds Bowling 3D (CRUSH) until 27 Dec. Night-3D resumes when Safe Drag or Plank Snap passes 5K (48 h kill check 15-16 Dec).
+Status: DONE
