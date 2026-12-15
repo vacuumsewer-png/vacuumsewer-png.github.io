@@ -211,3 +211,14 @@ Video 1 is TERRITORY BATTLE (built, scenes/territory.py). BRIDGE LOAD TEST and B
   - Inverted rule: upward leaders start from every tower toward a charged cloud band; first tower to reach the cloud wins.
 - **Audio:** Low filtered-noise wind bed. Each growth step: very quiet high click, click rate rising as the leader descends. Strike: 30 ms full-band noise crack, then thunder from brown noise through a closing low-pass plus a 40 to 60 Hz sine rumble decaying over 2 s.
 - **Risk:** Flash must respect photosensitivity guidance: one flash, softened to about 80% white, never repeated rapidly. It is a simplified stochastic model: say so, and do not claim real lightning always hits the tallest object. Changing only the tower layout would look templated. One comparable Short was found (3D, about 12K views); not saturated on that single query (heuristic). Per-step potential relaxation is the CPU cost: keep the grid near 108 by 192 and relax incrementally.
+
+## TRIES family (added 15 Dec 2026, pattern learned from a 2D sim channel's 2.6M-view Short, not a copy)
+
+Pattern: one object, one yes/no goal shown from frame 0, and a change that stays after each try, so every failed try moves it closer. The viewer predicts which try makes it ("Try 1, 2, 3 or 4?"). This keeps Predixel's basics: a prediction at frame 0, a real simulation, the deciding thing visible, no voice. It also gives the 3 visible reactions between 5 s and 15 s that the 13 Dec scan asked for. Every episode uses a different object, goal and physics, never the shape-rounding coaster, never a pink look.
+Build at most one TRIES Short every 3 uploads and never two in a row (rule 11). The kill check applies after 48 h. If the first two stay under 55%, retire the family.
+
+1. **MELT THROUGH** Hook: "Which try fits through the hole? 1, 2, 3 or 4?" An ice block slides down a ramp at a round hole in a wall. Each failed hit chips and melts the corners (the mass shown on screen drops). Physics line after the answer: melting is fastest at the corners and edges.
+2. **SLOW LEAK** Hook: "Which bounce gets it under the bar?" A balloon bounces toward a low bar. It loses a visible amount of air on each bounce, so it shrinks but also bounces lower. Close finish: it fits under one bounce before it would be too flat to reach.
+3. **LAST STRAND** Hook: "Does the rope hold on swing 4?" A weight swings across a gap on a rope. One strand snaps on each swing (strand count shown). The tension readout peaks at the bottom of each swing.
+4. **PLANK BY PLANK** Hook: "How many falls to fill the gap?" A cart fails a jump and its load drops one plank into the gap each time until it can roll across. The planks stack with real physics, so some land crooked.
+5. **SNOWBALL TUNNEL** (reverse) Hook: "Which lap gets it stuck?" A snowball rolls loops and grows each lap. It clears the tunnel at first and then jams. Predict the lap.
