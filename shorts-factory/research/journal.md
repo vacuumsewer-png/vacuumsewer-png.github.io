@@ -149,3 +149,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Board Brawl follows "8 Pawns vs 1 Queen" (1.65M) with "8 Pawns vs 2 Rooks" (+218K in 28 h): a many-small vs one-strong series works when each episode changes the opponent.
 - Bouncy Physics "Snowed In: Which Carmaker Keeps Rolling Past Midnight?" +293K in 33 h: a named familiar object plus a survival question.
 - Change for next builds: keep tiny vs giant with the giant thing reacting in the middle (creak, tilt, slip back), and give the series a fixed promise in each description ("New How Many? every day").
+
+## 15 Dec 2026
+- Tracker (43 h): Grid Loops wooden tables 4.24M (+2.48M), Bounce Theory bowling-ball shatter series keeps adding 300-600K per new episode.
+- Board Brawl "8 Pawns vs 2 Rooks" +232K and "8 Pawns vs 1 Queen" 1.67M: many-small vs one-strong keeps working when the opponent changes each episode.
+- Our side: Umbrella Bus reached 53K (second tiny-vs-giant hit after Jet Pull), Safe Drag 3D 1.1K, subscribers 210.
+- Change for next builds: stay on tiny vs giant with a familiar famous object, change the object and physics every episode, keep the 3 visible reactions in the middle.

@@ -48,12 +48,13 @@ T_TOTAL = 24.04
 
 # ---------------------------------------------------------------------- layout
 HX = 480.0
+CX = 300.0                          # counter centre, left of the backboard
 S = 220.0                           # px per metre
 XE, GY = 520.0, 1478.0              # tipping edge on screen
 HORIZON = 1150.0
 M_SLOTS = 110
 ONE_TO_ONE = 25
-WOBBLES = (2.5, 5.3, 7.5, 9.5, 11.4, 13.0, 14.6, 16.1, 17.5, 18.8, 20.0, 21.1)
+WOBBLES = (2.3, 4.4, 6.0, 8.1, 9.6, 11.6, 12.9, 14.8, 16.4, 17.9, 19.4, 20.7)
 BODY = 0.38                         # drawn pigeon length, m
 
 
@@ -376,9 +377,9 @@ def make_base():
 
 # ---------------------------------------------------------------------- scene
 class Scene(ScaleScene):
-    QUESTION = ("HOW MANY PIGEONS UNTIL IT TIPS?",)
+    QUESTION = ("HOW MANY PIGEONS", "UNTIL THE HOOP TIPS?")
     UNIT = ("PIGEON", "PIGEONS")
-    WHY = "THEIR WEIGHT SITS PAST THE BASE EDGE"
+    WHY = ("LIGHT BIRDS ON A LONG LEVER", "BEAT HEAVY WATER ON A SHORT ONE")
     T_TOTAL = T_TOTAL
     T_REV = T_REVEAL
     XFADE = (0.44, 0.06)
@@ -450,20 +451,20 @@ class Scene(ScaleScene):
         a = 0.0
         for i, t0 in enumerate(WOBBLES):
             if t0 - 0.01 < t < t0 + 1.4:
-                a += math.radians(0.8 + 4.2 * (i / (len(WOBBLES) - 1)) ** 1.2) * wob_shape(t - t0)
+                a += math.radians(0.10 + 0.30 * (i / (len(WOBBLES) - 1)) ** 1.2) * wob_shape(t - t0)
         k = self.progress(t)
-        a += math.radians(0.15 + 0.35 * k) * self.kick(t)
-        return a
+        a += math.radians(0.03 + 0.05 * k) * self.kick(t)
+        return min(a, math.radians(0.5))                    # the base stays flat on the court until the reveal
 
     def flex(self, t):
         """Springy pole: horizontal offset (m) at the top of the backboard."""
         k = self.progress(t)
         d = t - self.T_REV
         f = (0.012 + 0.03 * k ** 1.5) * math.sin(TAU * t / 1.1 + 0.7)
-        for t0 in WOBBLES:
+        for i, t0 in enumerate(WOBBLES):                    # pole, backboard and rim shudder (grows each landing)
             u = t - t0
             if 0 < u < 2.5:
-                f += 0.05 * math.sin(TAU * u / 0.55) * math.exp(-u / 0.6)
+                f += (0.06 + 0.12 * i / (len(WOBBLES) - 1)) * math.sin(TAU * u / 0.55) * math.exp(-u / 0.6)
         if d > 0:
             f = 0.10 * math.sin(TAU * d / 0.5) * math.exp(-d / 0.5)
         return f
@@ -490,7 +491,7 @@ class Scene(ScaleScene):
         th = self.tilt(t)
         fl = self.flex(t)
         zoom = 1.0 + 0.12 * (1.0 - ease_out(clamp(t / 0.9), 2)) + 0.05 * k ** 1.5
-        shake = 0.4 + 2.0 * k ** 2 + 60.0 * th * (0.3 + k) + (12.0 * math.exp(-(d - 0.72) / 0.15) if d > 0.72 else 0)
+        shake = 0.4 + 2.0 * k ** 2 + 60.0 * th * (0.3 + k) + 40.0 * abs(fl) * (0.3 + k) * (d < 0) + (12.0 * math.exp(-(d - 0.72) / 0.15) if d > 0.72 else 0)
         ctx.save()
         ctx.translate(HX + shake * math.sin(t * 61.0), 1100.0 + shake * math.cos(t * 47.0))
         ctx.scale(zoom, zoom)
@@ -708,12 +709,12 @@ class Scene(ScaleScene):
             if t < ta - 0.6:
                 continue
             px, py = self.P(sl["x"], sl["y"], th, fl)
-            if d > 0.12:                                      # everyone bolts when it tips
-                u = d - 0.12 - 0.002 * i
+            if d > 0.12:                                      # everyone bolts when it tips, right and low,
+                u = d - 0.12 - 0.002 * i                      # away from the answer text
                 if u > 0:
-                    vx = (700 + 700 * abs(sl["fx"])) * (1 if sl["fx"] > -0.2 else -1)
+                    vx = 900 + 900 * abs(sl["fx"])
                     x = px + vx * u
-                    y = py - (260 * sl["fy"] + 120) * u - 150 * u * u
+                    y = py + (80 * sl["fy"] - 40) * u + 60 * u * u
                     draw_pigeon(ctx, x, y, s, 1 if vx > 0 else -1, flap=d * 38 + sl["ph"])
                     continue
             u = (t - (ta - 0.6)) / 0.6
@@ -740,7 +741,8 @@ class Scene(ScaleScene):
             ctx.restore()
 
     # ------------------------------------------------------------ text
-    QY = 372.0
+    QY = 376.0                                              # two-line question, counter lower in the sky (CY)
+    CY = 630.0
 
     def tail(self, t):
         return 1.0 - ramp(t, self.T_TOTAL - 0.62, self.T_TOTAL - 0.42)
@@ -748,18 +750,18 @@ class Scene(ScaleScene):
     def draw_text(self, ctx, font, t, d):
         aq = 1.0 - ramp(d, 0.0, 0.12) if d > 0 else 1.0
         if aq > 0.01:
-            sz = self._fit(font, self.QUESTION, 880.0, 90.0)
+            sz = self._fit(font, self.QUESTION, 840.0, 84.0)
             font.draw(ctx, self.QUESTION[0], self.HX, self.QY, sz, CREAM, anchor="c", alpha=aq, stroke=INK,
                       stroke_w=13, shadow=7)
-        if d > 0.10:
+            font.draw(ctx, self.QUESTION[1], self.HX, self.QY + sz * 1.08, sz, hex_rgb("#FF9EC4"), anchor="c",
+                      alpha=aq, stroke=INK, stroke_w=13, shadow=7)
+        if d > 0.10:                                        # the why slides in from the left, two lines
             a = ramp(d, 0.10, 0.24) * self.tail(t)
-            sz = self._fit(font, (self.WHY,), 880.0, 80.0)
-            kk = 0.9 + 0.1 * ease_out_back(ramp(d, 0.10, 0.40))
-            ctx.save()
-            ctx.translate(self.HX, self.QY)
-            ctx.scale(kk, kk)
-            font.draw(ctx, self.WHY, 0, 0, sz, GOLD, anchor="c", alpha=a, stroke=INK, stroke_w=12, shadow=6)
-            ctx.restore()
+            sz = self._fit(font, self.WHY, 840.0, 70.0)
+            dx = -25.0 * (1.0 - ease_out(ramp(d, 0.10, 0.40), 2))
+            for j, line in enumerate(self.WHY):
+                font.draw(ctx, line, self.HX + dx, self.QY + j * sz * 1.12, sz, GOLD if j == 0 else CREAM,
+                          anchor="c", alpha=a, stroke=INK, stroke_w=12, shadow=6)
 
     def draw_count(self, ctx, font, t, d):
         n = self.count(t)
@@ -776,7 +778,7 @@ class Scene(ScaleScene):
             pop = 1.0 + 0.16 * ease_out_back(clamp(d / 0.3)) - 0.05 * ramp(d, 0.3, 0.7)
             col = GOLD
         ctx.save()
-        ctx.translate(self.HX, 500)
+        ctx.translate(CX, self.CY)
         ctx.scale(pop, pop)
         if d >= 0:
             ctx.save()
@@ -817,15 +819,15 @@ class Scene(ScaleScene):
 
     def reveal_sound(self, fx, rng):
         sr = au.SR
-        for i, t0 in enumerate(WOBBLES):                       # each rock: groan, slosh, thud back down
+        for i, t0 in enumerate(WOBBLES):                       # each landing: groan, slosh, rattle
             k = (i + 1) / len(WOBBLES)
             au.place(fx, au.glide(190 - 40 * k, 140 - 40 * k, 0.40, decay=0.2, harm=0.9), t0 + 0.02,
                      0.14 + 0.20 * k, 0.1)
             sl = au.swept_noise(rng, 0.45, 300, 900) * np.exp(-np.arange(int(0.45 * sr)) / sr / 0.2)
             au.place(fx, sl, t0 + 0.08, 0.10 + 0.12 * k, -0.3)
-            au.place(fx, au.boom(rng, 0.35, 130.0, 60.0), t0 + 0.52, 0.24 + 0.22 * k, -0.1)
-            au.place(fx, au.tick(1100, 0.06), t0 + 0.52, 0.20 + 0.40 * k, 0.2)
-            au.place(fx, au.kick(0.25), t0 + 0.52, 0.30 + 0.40 * k, 0.0)
+            for j in range(3 + int(4 * k)):                    # backboard and rim rattle at the shudder peaks
+                au.place(fx, au.tick(1400 + 900 * rng.random(), 0.05), t0 + 0.10 + 0.07 * j, 0.10 + 0.25 * k, 0.35)
+            au.place(fx, au.bell(au.hz(64 + int(4 * k)), 0.5), t0 + 0.12, 0.05 + 0.08 * k, 0.4)
         T = self.T_REV
         au.place(fx, au.glide(170, 95, 0.5, decay=0.25, harm=0.9), T, 0.30)
         au.place(fx, self.flaps(rng, 18, 0.03), T + 0.12, 0.32, 0.0)
@@ -843,16 +845,18 @@ class Scene(ScaleScene):
         title = "Pigeons Keep Landing... When Will the Basketball Hoop Tip?"
         assert len(title) <= 60
         desc = (
-            "More or less than 400 pigeons? Comment your number \U0001F447\n"
-            "City pigeons of 0.35 kg each crowd onto the rim of a portable basketball hoop, 0.85 m out past the "
-            "front edge of its base, which is held down by 35 gallons of water (132 kg, 0.55 m behind that edge) "
+            "Under or over 400 birds before it tips? \U0001F447\n"
+            "City pigeons of 0.35 kg each pile onto the rim of a portable basketball hoop and onto each other. The rim sits "
+            "0.85 m out past the front edge of the base, which is held down by 35 gallons of water (132 kg, 0.55 m behind that edge) "
             "plus the 55 kg hoop itself (0.15 m behind). "
-            "It tips once the pigeons' weight times their reach beats the base's, an ideal case with every bird "
-            "sitting still on the rim, drawn and voiced in code with no footage, samples or stock media.\n"
-            "New How Many? every day. Tomorrow: How many hairs to hold up a vending machine?\n"
+            "It tips once the pigeons' weight times their reach beats the base's, assuming every bird "
+            "sits still.\n"
+            "Made by Predixel: I filled the base to the usual 35 gallons and counted every bird right at the rim, "
+            "then wrote the birds, the hoop and every coo and thud myself in code, no clips or stock sounds.\n"
+            "New How Many? every day. Tomorrow: a new giant thing against a crowd of small ones.\n"
             "#simulation #satisfying #pigeons")
-        pinned = ("More or less than 400 pigeons? Comment your number before the hoop tips \U0001F447 "
-                  "What should the pigeons tip over next?")
+        pinned = ("Under or over 400 birds? Lock it in before the base lifts \U0001F426 "
+                  "Then tell us what the pigeons should try to tip over next.")
         for txt in (title, desc, pinned):
             assert ";" not in txt and str(ANSWER) not in txt
         return dict(
