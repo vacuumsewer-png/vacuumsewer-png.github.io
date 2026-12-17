@@ -1,5 +1,5 @@
 ﻿## Night-3D build on owner request (17 Dec 06:20 IST, owner: "do next video in 3D", overrides the 3D pause)
-Task: build and render one 3D Short now (SCALE, new mechanic: stream of baseballs from a hopper chute tips a 70 kg fridge, torque vs tipping edge).
+Task: build and render one 3D Short now (SCALE, new mechanic: surges of basketballs from a hopper chute tip a 60 kg fridge, torque vs tipping edge).
 Done:
 - [x] Blender was missing from D:\tools (folder empty): reinstalled official 4.5.18 LTS portable to D:\tools\blender-4.5 (SHA256 checked).
 - [x] blender/fridge3d.py + blender/post_fridge.py written. Switched baseballs to basketballs (2,600 bodies ran 6 s/frame). Tuned: 600 basketballs, 60 kg fridge, gate 0.30 to 0.62 m over 24 s. Tuning run: tip 25.37 s, answer 221.
@@ -7,9 +7,13 @@ Done:
 - [x] out/fridge_3d.mp4 + out/fridge_3d.json, qa PASS (25.07 s, -14.1 LUFS, -2.0 dBTP). Upload copy out/upload/fridge_3d.mp4 9.22 MB, qa PASS. Contact sheet out/3d_fridge/contact.png checked. Frames deleted.
 - [x] QC round 1 REJECTED (5 Major: mojibake emoji, "centre", "each ball hits" claim, fridge static 5-15 s, title shape like Plank Snap. 8 minor).
 - [x] Fixes: 850 balls, 4 gate surges (rocks at ~7.5 s and ~12 s), new title, description, pin, note, 84 px question, picture-only loop blend. Re-render started 07:3x (t11 config, answer about 185, tip about 24.2 s).
-- [ ] post, qa, mkupload, contact sheet, QC round 2 (last allowed, changed items + metadata only)
-Next: when render3 finishes, run post_fridge.py (default FRP_N 730), qa both files, contact sheet, QC round 2. Must stop by 09:15 IST (office hours) and checkpoint here if unfinished.
-Status: IN PROGRESS
+- [x] Re-tuned again (first-frame motion), final config = script defaults (opening surge at -1.5 s). Rendered, qa PASS both files.
+- [x] QC round 2 REJECTED: M6, the answer 201 counted only balls still past the lip at the tip. Counting every ball that ever crossed the lip gives 358. Minors open: n1 (only 1 clear rock in 5-15 s, dead stretch 3-7.5 s), n2 (hit sounds thin out in the last third), n4 (counter frozen at 150+, now 300+), n5 (fallen fridge cut at the right edge).
+- [x] M6 fixed in both scripts (ever-crossed count), pin threshold 250, n3 wording. Frames had been deleted, so re-render started about 08:40.
+- [x] Re-rendered, answer 358, qa PASS both files (no mix warnings), upload copy 9.26 MB, frames deleted, PLAYBOOK line, commit.
+Next: owner OK for QC round 3 on fridge_3d (changed items: ever-crossed count, 358, pin 250, late knock mix). NOT READY: 2 QC rounds used, so the owner decides on a third round. Do not upload until it is APPROVED. 
+Status: WAITING ON USER (OK for QC round 3)
+
 ## Night-3D run (scheduled 16 Dec 22:30, fired 17 Dec 06:12 IST, late)
 Task: build and render one 3D Short.
 Done:
