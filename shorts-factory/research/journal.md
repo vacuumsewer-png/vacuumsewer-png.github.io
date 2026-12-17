@@ -155,3 +155,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Board Brawl "8 Pawns vs 2 Rooks" +232K and "8 Pawns vs 1 Queen" 1.67M: many-small vs one-strong keeps working when the opponent changes each episode.
 - Our side: Umbrella Bus reached 53K (second tiny-vs-giant hit after Jet Pull), Safe Drag 3D 1.1K, subscribers 210.
 - Change for next builds: stay on tiny vs giant with a familiar famous object, change the object and physics every episode, keep the 3 visible reactions in the middle.
+
+## 17 Dec 2026
+- Tracker (49 h): Grid Loops wooden tables 6.22M (+1.97M) and a new episode 1.04M in 16 h, one format posted twice a day.
+- Chaos Loop Lab "Does a swaying hole drain slower than a still one?" 1.91M in 2 days: a one-question physics yes/no with a familiar comparison.
+- Bounce Theory shatter series keeps adding 200-450K per episode (bowling, basketballs vs soccer balls): one object type swapped per episode.
+- Our side: not checked in Studio (built-in browser signed out). Scheduled buffer ends with Fan Mill 17 Dec 12:00 ET.
+- Change for next builds: test a plain yes/no physics question title on a TRIES episode (Melt Through) next to the 'How Many...?' SCALE builds.
