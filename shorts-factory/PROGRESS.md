@@ -1,3 +1,16 @@
+﻿## Night-3D run (scheduled 16 Dec 22:30, fired 17 Dec 06:12 IST, late)
+Task: build and render one 3D Short.
+Done:
+- [x] git pull, read monetization, strategy, PLAYBOOK. Free RAM 2.9 GB.
+- [x] 3D pause check (13 Dec scan: 3D resumes only when one passes 5K): Plank Snap 3D 1,418 views, Safe Drag 3D 1,314. Pause holds, no render. Bowling 3D stays held (CRUSH paused until 27 Dec).
+Next: next night-3D run re-checks Plank Snap and Safe Drag (or any newer 3D) for 5K. Daily run carries on with 2D builds (MELT THROUGH next, TRIES at most 1 in 3).
+Status: DONE
+## predixel-daily run (scheduled 16 Dec 05:00, fired 16 Dec 09:47 IST, late)
+Task: predixel-daily 16 Dec 2026: tracker, journal, package and schedule bowling_3d, build MAZE FLOOD and TIPPING POINT, refill buffer, playbook, commit.
+Done: nothing started (no git pull, no Studio work).
+Next: run the full daily routine from step 0 after 19:15 IST today. Buffer is empty from 16 Dec (last scheduled slot 15 Dec 19:00 ET), so schedule bowling_3d and new builds first.
+Status: WAITING, resume after Quavac office hours (fired Wed 09:47, inside Mon-Fri 9:15-19:15).
+
 Task: predixel-daily 13 Dec 2026: tracker, journal, upload and schedule the ready Shorts, builds, playbook, commit.
 Done:
 - [x] tracker + journal
@@ -6,6 +19,12 @@ Done:
 - [x] PLAYBOOK inventory and log, commit, push
 Next: next daily run builds 2 more tiny-vs-giant Shorts (buffer is 6 of 14 slots, next free slot 16 Dec 12:00 ET). Still open: ChatGPT titles and thumbnails for all Shorts since 4 Dec, playlist "How Many Does It Take?", Community poll, rowboat fix (night-3D run).
 Status: DONE
+
+## Night-3D run (scheduled 15 Dec 22:30, fired 16 Dec 09:46 IST, late)
+Task: build and render one 3D Short (weekday, so a Short, TRIES family first).
+Done: nothing started.
+Next: run the night-3D job from step 1 (git pull) after 19:15 IST today.
+Status: WAITING, resume after Quavac office hours (fired Wed 09:46, inside Mon-Fri 9:15-19:15).
 
 ## Night-3D run (fired 13 Dec 10:57 IST, late)
 Task: build and render one 3D Short.
@@ -52,3 +71,41 @@ Done:
 - [x] Checked pause rule: Safe Drag 3D 1.1K views after ~40 h, no 3D over 5K, so no render (PLAYBOOK log). Umbrella Bus 53K.
 Next: daily run resumes the Hair Hang / Pigeon Tip QC fixes (buffer ends 15 Dec 19:00 ET). Night-3D resumes only if Plank Snap or Safe Drag passes 5K.
 Status: DONE
+
+## Daily run 15 Dec (fired 05:12 IST)
+Task: predixel-daily 15 Dec: tracker, journal, fix Hair Hang / Pigeon Tip per QC round 1, QC round 2, schedule, playbook, commit. Must stop by 09:15 IST (office hours).
+Done:
+- [x] tracker + journal. Browser pane signed out again (accounts.google.com).
+- [x] QC round-1 report saved to plan/qc_2026-12-14_hairhang_pigeontip.md
+- [x] Hair Hang fixes were already in code and rendered 14 Dec 09:54. Its upload copy was truncated, remade (9.15 MB), qa PASS.
+- [x] Pigeon Tip fixed (flat base until reveal, new rhythm, two-line question, counter left, two-line why, new prompt/pin/human line/Tomorrow line), rendered, upload copy 9.10 MB, qa PASS.
+Next: QC round 2 (iq-qc-inspector), then schedule when YouTube is signed in.
+Status: IN PROGRESS
+
+
+- [x] QC round 2: Hair Hang APPROVED, Pigeon Tip REJECTED (2 Majors). Both Majors and the minors fixed, re-rendered, qa PASS. Pigeon Tip waits for the owner's OK for QC round 3.
+- [x] Hair Hang scheduled AaUvtIM8Kow 16 Dec 12:00 ET through Chrome, Related -> Egg Car, files on H:.
+- [x] PLAYBOOK + commit 1f6b541 pushed.
+Next (15 Dec run): builder agent makes 2 new Shorts, then QC, then schedule 16 Dec 19:00 ET and 17 Dec 12:00 ET. Stop by 09:15 IST.
+Status (15 Dec run): IN PROGRESS
+
+## Builder agent 15 Dec (2 tiny-vs-giant Shorts)
+Task: build two new SCALE tiny-vs-giant Shorts with new objects, goals and physics, and separate skeletons.
+Done:
+- [x] HAMSTER BEAM: scenes/hamsterbeam.py, out/hamsterbeam_seed1.mp4, upload copy out/upload/hamsterbeam_seed1.mp4 (9.56 MB). Answer 3,334 = ceil(1000 W / (0.5 W x 0.6)). qa 0 failed, both builds INFO.
+- [x] FAN MILL: scenes/fanmill.py, out/fanmill_seed1.mp4, upload copy out/upload/fanmill_seed1.mp4 (9.69 MB). Answer 878 = ceil((4/5)^2 x 96 m2 / 0.07 m2). qa 0 failed, both builds INFO.
+- Scratch frames deleted.
+- [x] QC round 1 fixes (15 Dec, about 05:57 IST): HB1 to HB4 and HB-m1 to m3, FM1 to FM5 and FM-m1 to m4, bed ducked before late reactions in both. Re-rendered both, new upload copies (hamsterbeam 9.54 MB, fanmill 9.71 MB). qa on all 4 files: 0 failed, every mix note INFO (onset gap fixed).
+- [x] QC round 2: Fan Mill APPROVED (untouched since). Hamster Beam R2-HB1 fixed (06:0x IST): filament flickers dull red-orange on every surge from the first hamster (no beam, no halo), lantern rattle about 4.5 px plus tower shudder, lens creak 7 degrees unlit. Title kept as set by the coordinator. Re-rendered, new upload copy, qa 0 failed with all notes INFO on both Hamster Beam files.
+Next: Hamster Beam needs the owner's OK for a third QC round before it can be published. Fan Mill is ready.
+Status: WAITING ON USER (owner OK for Hamster Beam QC round 3)
+- [x] Fan Mill QC APPROVED (round 2), scheduled 0a3ov1wk9jw 17 Dec 12:00 ET, Related -> Jet Pull, files on H:. Commit 07117a1 pushed.
+- [x] Hamster Beam and Pigeon Tip both rejected on QC round 2, fixed and re-rendered, qa PASS. Each waits for the owner's OK for a third QC round.
+Next (15 Dec run): owner decides on QC round 3 for Hamster Beam (slot 16 Dec 19:00 ET, before 17 Dec 05:30 IST) and Pigeon Tip. Next daily run builds 2 more (buffer 4 of 14).
+Status (15 Dec run): WAITING ON USER (OK for QC round 3 on Hamster Beam and Pigeon Tip)
+
+## predixel-pin-comments (scheduled 16 Dec 05:40, fired 16 Dec 09:47 IST, late)
+Task: pin a prediction comment on every public Predixel Short, reply to viewer comments.
+Done: nothing started (no browser, no comments, no commit).
+Next: run the pin task from step 1 after 19:15 IST today.
+Status: WAITING, resume after Quavac office hours
