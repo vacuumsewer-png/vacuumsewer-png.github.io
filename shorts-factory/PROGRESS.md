@@ -1,4 +1,12 @@
-﻿## Night-3D run (scheduled 16 Dec 22:30, fired 17 Dec 06:12 IST, late)
+﻿## Night-3D build on owner request (17 Dec 06:20 IST, owner: "do next video in 3D", overrides the 3D pause)
+Task: build and render one 3D Short now (SCALE, new mechanic: stream of baseballs from a hopper chute tips a 70 kg fridge, torque vs tipping edge).
+Done:
+- [x] Blender was missing from D:\tools (folder empty): reinstalled official 4.5.18 LTS portable to D:\tools\blender-4.5 (SHA256 checked).
+- [x] blender/fridge3d.py + blender/post_fridge.py written. Switched baseballs to basketballs (2,600 bodies ran 6 s/frame). Tuned: 600 basketballs, 60 kg fridge, gate 0.30 to 0.62 m over 24 s. Tuning run: tip 25.37 s, answer 221.
+- [ ] full render to out/3d_fridge/ (frames 80+, FR_RFROM=80)
+Next: when the render finishes, py blender/post_fridge.py out/3d_fridge, qa, mkupload, contact sheet, QC. Must stop by 09:15 IST (office hours) and checkpoint here if unfinished.
+Status: IN PROGRESS
+## Night-3D run (scheduled 16 Dec 22:30, fired 17 Dec 06:12 IST, late)
 Task: build and render one 3D Short.
 Done:
 - [x] git pull, read monetization, strategy, PLAYBOOK. Free RAM 2.9 GB.
@@ -109,3 +117,26 @@ Task: pin a prediction comment on every public Predixel Short, reply to viewer c
 Done: nothing started (no browser, no comments, no commit).
 Next: run the pin task from step 1 after 19:15 IST today.
 Status: WAITING, resume after Quavac office hours
+
+## Daily run 17 Dec (fired 06:14 IST)
+Task: predixel-daily 17 Dec: tracker, journal, build 2, QC, schedule, playbook, commit.
+Done:
+- [x] git pull (up to date). Remote Control refused (needs approval).
+- [x] Built-in browser: YouTube signed out (accounts.google.com). Tab closed.
+- [ ] tracker running, builder agent making MELT THROUGH + one SCALE Short (deadline 08:45 IST)
+Next: journal, then QC both builds, upload via Chrome (uploads only) and schedule from 17 Dec 19:00 ET. Stop at 09:15 IST (office hours).
+Status: IN PROGRESS
+
+## Builder agent 17 Dec
+Task: build MELT THROUGH (TRIES family) and one new SCALE tiny-vs-giant Short, render, upload copies, qa.
+Done:
+- [x] MELT THROUGH: scenes/meltthrough.py, out/meltthrough_seed1.mp4 (24.1 s, fits at 23.0 s), upload copy out/upload/meltthrough_seed1.mp4 (9.08 MB). Answer TRY 5 (half-diagonal 24.75 cm vs 25 cm hole, try 4 misses by 2.3 cm, 114.6 kg -> 73.9 kg). qa 0 failed on both files, sound builds and picture builds INFO.
+- [x] BOULDER STOP (SCALE, new physics: impulse + angular momentum of a rolling sphere): scenes/boulderstop.py, out/boulderstop_seed1.mp4 (24.07 s, reveal 23.0 s), upload copy out/upload/boulderstop_seed1.mp4 (8.96 MB). Answer 26,763 tennis balls = ceil(1.4 x 11,310 kg / (0.057 kg x 1.6) x ln(35/30)). qa 0 failed on both files, all mix notes INFO. Kittens/monster truck skipped: rolling resistance + crowd moving a vehicle overlaps Jet Pull.
+- Scratch frames deleted. Renders use --workers 3 (8 workers ran the PC out of memory once).
+Next: QC (iq-qc-inspector) on both, then schedule. Not next to each other's skeleton peers: Melt Through is TRIES (counter low, one-line question), Boulder Stop has the counter under the question.
+Status: DONE (builds), waiting for QC
+- [x] QC round 1 fixes (17 Dec, about 06:55 IST), see plan/qc_2026-12-17_meltthrough_boulderstop.md:
+  - Melt Through M1: new model. Faces melt 1.3 cm per hour-long wait (about 1.1 kW/m2), edges melt 2x faces as a stated simplification (corner radius +1.84 cm per wait), hits only chip about 0.15 kg off the front corners (energy limited, no effect on fit). Answer still TRY 5 (half-diagonals 34.94, 32.34, 29.74, 27.14, 24.54 cm), kg now 114.6 -> 54.3. New prompt "Pick 2, 3, 4, 5 or 6", why "EDGES MELT TWICE AS FAST", why fades in at 23.0 s, question fit 820 px, Tomorrow line names Boulder Stop, fewer and smaller chips.
+  - Boulder Stop B1: line 1 "How many tennis balls stop a rolling 12-ton boulder? Pick 3,000, 30,000 or 300,000 👇" (11,310 kg = 12.5 US tons). Chips replaced by dust puffs, cracks static, why at 23.0 s, question fit 820 px, Tomorrow line names Melt Through, "ball machines" removed from the description.
+  - Re-rendered both (--workers 3), new upload copies, qa on all 4 files.
+Next: QC round 2 (changes only).

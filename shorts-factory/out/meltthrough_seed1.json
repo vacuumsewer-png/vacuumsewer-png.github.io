@@ -1,0 +1,123 @@
+{
+  "title": "The Ice Block Keeps Missing the Hole… Which Try Fits?",
+  "description": "Which try slides through the round hole? Pick 2, 3, 4, 5 or 6 👇\nA 50 cm (20-inch) cube of ice, 114.6 kg (253 lb), slides down a steel chute at a round hole exactly 50 cm across. A square that wide cannot pass: its corners stick out. After every miss a winch pulls it back and it sits about an hour in hot sun. In this model the flat faces melt about 1.3 cm per wait and the long edges twice as fast, because an edge takes heat from two faces at once. So the block shrinks and its edges round off. The hits only knock small chips off the front corners. The kilograms on screen are the ice that is left.\nMade by Predixel: I like that the hole never changes, only the ice does. Every slide, bang and drip is computed in code, no camera, samples or stock clips.\nNew physics question every day.\n#simulation #satisfying #ice",
+  "tags": [
+    "ice block",
+    "melting ice",
+    "square peg round hole",
+    "which try",
+    "ice",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation",
+    "melt"
+  ],
+  "pinned_comment": "Pick a try before the first bang: 2, 3, 4, 5 or 6? 🧊",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of an ice block, a chute and a wall, nothing realistic that could be mistaken for real people, places or events.",
+  "answer": 5,
+  "seed": 1,
+  "duration_seconds": 24.1,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "TRY 5",
+    "answer": 5,
+    "reveal_s": 23.0,
+    "hits_s": [
+      0.55,
+      6.16,
+      11.78,
+      17.39
+    ],
+    "fits_at_s": 23.0,
+    "tries": [
+      {
+        "n": 1,
+        "half_side_cm": 25.0,
+        "corner_radius_cm": 1.0,
+        "length_cm": 50.0,
+        "half_diagonal_cm": 34.94,
+        "mass_kg": 114.6,
+        "fits": false
+      },
+      {
+        "n": 2,
+        "half_side_cm": 23.7,
+        "corner_radius_cm": 2.84,
+        "length_cm": 47.4,
+        "half_diagonal_cm": 32.34,
+        "mass_kg": 97.4,
+        "fits": false
+      },
+      {
+        "n": 3,
+        "half_side_cm": 22.4,
+        "corner_radius_cm": 4.68,
+        "length_cm": 44.8,
+        "half_diagonal_cm": 29.74,
+        "mass_kg": 81.7,
+        "fits": false
+      },
+      {
+        "n": 4,
+        "half_side_cm": 21.1,
+        "corner_radius_cm": 6.52,
+        "length_cm": 42.2,
+        "half_diagonal_cm": 27.14,
+        "mass_kg": 67.5,
+        "fits": false
+      },
+      {
+        "n": 5,
+        "half_side_cm": 19.8,
+        "corner_radius_cm": 8.35,
+        "length_cm": 39.6,
+        "half_diagonal_cm": 24.54,
+        "mass_kg": 54.8,
+        "fits": true
+      }
+    ],
+    "hole_radius_cm": 25.0,
+    "impact_speed_ms": 1.74,
+    "slide_s": 1.26,
+    "rebound_m": 0.12,
+    "wait_in_sun_min": 66,
+    "chip_kg_per_hit": [
+      0.159,
+      0.135,
+      0.113,
+      0.094
+    ],
+    "note": "fit when (s - r) * sqrt(2) + r <= 25 cm; each hour-long wait faces - 1.3 cm, edges melt 2x faces (corner radius + 1.84 cm); hits only chip the front corners (energy limited), no effect on fit"
+  },
+  "assumptions": [
+    "hole 50 cm across (radius 25 cm), block starts as a 50 cm cube with 1 cm factory edges",
+    "fits when the half-diagonal of the rounded square (s - r) x 1.414 + r is 25 cm or less, a cradle keeps it centered",
+    "ice 917 kg/m3, so 114.6 kg at the start",
+    "each wait is about 66 min in hot sun and warm air, about 1.1 kW/m2, which melts 1.3 cm off every face (1.1 kW/m2 x 3,960 s / (917 kg/m3 x 334 kJ/kg) = 1.4 cm)",
+    "model simplification: a long edge melts twice as fast as a face (it takes heat from two faces), so the edge apex recedes 2.6 cm per wait and the corner radius grows by 1.84 cm",
+    "hits at 1.7 m/s carry about 160 J, crushing ice takes about 1 MJ/m3, so each hit chips only about 0.15 kg off the 4 front corners, which does not change the fit",
+    "chute 20 degrees bending to level, ice on wet steel friction 0.03, rebound restitution 0.15",
+    "half-diagonals by try: 34.94, 32.34, 29.74, 27.14, 24.54 cm"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 723,
+    "fps": 30,
+    "duration_seconds": 24.1,
+    "audio_seconds": 4.1,
+    "video_seconds": 35.2,
+    "total_seconds": 39.3,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 10.3,
+      "true_peak": -4.0
+    }
+  }
+}
