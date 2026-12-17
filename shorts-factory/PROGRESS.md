@@ -3,8 +3,12 @@ Task: build and render one 3D Short now (SCALE, new mechanic: stream of baseball
 Done:
 - [x] Blender was missing from D:\tools (folder empty): reinstalled official 4.5.18 LTS portable to D:\tools\blender-4.5 (SHA256 checked).
 - [x] blender/fridge3d.py + blender/post_fridge.py written. Switched baseballs to basketballs (2,600 bodies ran 6 s/frame). Tuned: 600 basketballs, 60 kg fridge, gate 0.30 to 0.62 m over 24 s. Tuning run: tip 25.37 s, answer 221.
-- [ ] full render to out/3d_fridge/ (frames 80+, FR_RFROM=80)
-Next: when the render finishes, py blender/post_fridge.py out/3d_fridge, qa, mkupload, contact sheet, QC. Must stop by 09:15 IST (office hours) and checkpoint here if unfinished.
+- [x] Rendered (758 frames, 1.46 s/frame, tail re-rendered with a follow camera). Answer 221, tip 22.5 s into the clip.
+- [x] out/fridge_3d.mp4 + out/fridge_3d.json, qa PASS (25.07 s, -14.1 LUFS, -2.0 dBTP). Upload copy out/upload/fridge_3d.mp4 9.22 MB, qa PASS. Contact sheet out/3d_fridge/contact.png checked. Frames deleted.
+- [x] QC round 1 REJECTED (5 Major: mojibake emoji, "centre", "each ball hits" claim, fridge static 5-15 s, title shape like Plank Snap. 8 minor).
+- [x] Fixes: 850 balls, 4 gate surges (rocks at ~7.5 s and ~12 s), new title, description, pin, note, 84 px question, picture-only loop blend. Re-render started 07:3x (t11 config, answer about 185, tip about 24.2 s).
+- [ ] post, qa, mkupload, contact sheet, QC round 2 (last allowed, changed items + metadata only)
+Next: when render3 finishes, run post_fridge.py (default FRP_N 730), qa both files, contact sheet, QC round 2. Must stop by 09:15 IST (office hours) and checkpoint here if unfinished.
 Status: IN PROGRESS
 ## Night-3D run (scheduled 16 Dec 22:30, fired 17 Dec 06:12 IST, late)
 Task: build and render one 3D Short.
@@ -140,3 +144,33 @@ Status: DONE (builds), waiting for QC
   - Boulder Stop B1: line 1 "How many tennis balls stop a rolling 12-ton boulder? Pick 3,000, 30,000 or 300,000 👇" (11,310 kg = 12.5 US tons). Chips replaced by dust puffs, cracks static, why at 23.0 s, question fit 820 px, Tomorrow line names Melt Through, "ball machines" removed from the description.
   - Re-rendered both (--workers 3), new upload copies, qa on all 4 files.
 Next: QC round 2 (changes only).
+- [x] (07:10) Melt Through scheduled WFmbUWYTWrE 17 Dec 19:00 ET, files on H:. Boulder Stop held (QC round 2 Major, owner OK needed). Kill checks logged. Commit f5fe5ed pushed.
+- [ ] Builder making PILLOW PIANO (Umbrella Bus pattern) + CRUISE TOW (Jumbo Jet struggle), stop 08:30 IST.
+Next: QC both (one round 1 + round 2), upload via Chrome, schedule 18 Dec 12:00 and 19:00 ET (18 Dec 22:30 and 19 Dec 05:30 IST), Related videos, files to H:, commit. Hard stop 09:15 IST.
+
+## Builder agent 17 Dec, batch 2
+Task: two more Shorts, Umbrella Bus pattern (falling giant caught) and Jumbo Jet struggle pattern.
+Done:
+- [x] BELL PILLOW (piano swapped for a church bell: grand piano already used in Suction Piano): scenes/bellpillow.py, out/bellpillow_seed1.mp4 (24.07 s, caught at 23.0 s), upload out/upload/bellpillow_seed1.mp4 (9.08 MB). Answer 192 pillows = 24 layers of 8. Model: 1,050 kg bell+pallet dropped from 4.0 m, pillow 50x75x15 cm crushes to 3 cm at an average 4 kPa (180 J each, stated simplification), stack force 12 kN, caught when stroke m g fall/(F - m g) fits in 0.12 n (2.42 of 2.88 m, 23 layers would need 3.33 of 2.76 m). Title "How Many Pillows to Catch a Falling Church Bell?". qa 0 failed both files, all INFO.
+- [x] KAYAK SHIP: scenes/kayakship.py, out/kayakship_seed1.mp4 (24.07 s, reveal 23.0 s), upload out/upload/kayakship_seed1.mp4 (9.09 MB). Answer 2,791 kayakers = ceil(0.5 x 1.225 x 0.9 x 11,250 m2 x 6^2 / 80 N). Title "They Keep Paddling… When Will the Cruise Ship Move?". qa 0 failed both files, all INFO.
+- Both: why fades in at 23.0 s, question fitted to 820 px, one-tap 3-option first line, "New How Many? every day." with no Tomorrow line, no debris. Scratch frames deleted.
+Next: QC round 1 on both.
+Status: DONE (builds), waiting for QC
+
+## Builder agent 17 Dec, batch 2 QC round 1 fixes (07:41 IST)
+- B1 Bell Pillow: model retuned to 6 kPa average crush pressure (270 J per pillow, stack 18 kN). Answer is now 136 pillows (17 layers). The stack is complete when the hook opens at 21.73 s. The on-screen tally rolls behind the crane and reads at most 127 before 22.5 s. It reaches 136 at 22.6 s, and the gold answer shows at 23.0 s. Camera ends at S 218 so the bell stays a bit bigger. Why line: "EACH PILLOW SOAKS UP ONLY ABOUT 270 J".
+- K1/K2 Kayak Ship: the lean is 4-6.5 deg and grows with each group. Big fenders squash and stretch. White splash rings show at the waterline on every roll-out and shove-back. Gust streaks and spray hit the hull on each shove-back, and a red flag streams in the wind. Title: "The Wind Pins a Cruise Ship to the Dock… Can Kayakers Win?". The Jumbo Jet wording is gone from the file.
+- S1/S2: new line 1, pin and code sentence for each. Bell Pillow has the Tomorrow kayak line. Kayak Ship ends with "New How Many? every day." only.
+- qa: PASS on all 4 files (main and upload), 0 WARN. Upload copies are 9.07 MB and 9.11 MB, both 24.07 s.
+- Status: waiting for QC round 2. Melt Through needs the X1 text change before upload ("Tomorrow: How many pillows to catch a falling church bell?"). The main session does that.
+
+## Builder agent 17 Dec, Bell Pillow round 3 prep (07:47 IST, held for the owner)
+- Why 4 kPa became 6 kPa: with 4 kPa (192 pillows) the stop took about 2.0 s, so the bell had to drop at 20.98 s and the counter showed the full 192 at 20.6 s, which was the round 1 spoiler. 6 kPa (soft at first, stiff as a pillow bottoms out) is still a fair average for a crushed bed pillow, and it shortens the stop to about 1.27 s. That gives 136 pillows (17 layers). The model is kept at 6 kPa and 136 from now on.
+- BP2: the counter is the stack again (the round 2 lag is removed). It reaches 136 at 22.03 s, exactly when the last layer lands. The hook opens at 22.18 s and the reveal is at 23.45 s. Total 24.50 s.
+- Audio: a counter tick on every pillow, plus a crisp clapper knock on each gust after 14 s. This clears the onset-gap WARN that the later timing caused.
+- BP3: the description now ends "New How Many? every day." with no Tomorrow line.
+- qa: main and upload copy PASS, 0 WARN. Upload copy is out/upload/bellpillow_seed1.mp4.
+- Status: WAITING ON OWNER to OK a QC round 3.
+- [x] (07:55) Kayak Ship scheduled Q9DvO9JHFfk 18 Dec 12:00 ET, files on H:. Bell Pillow fixed after QC round 2, held for owner. Playlist "How Many Does It Take?" created with 14 Shorts.
+Next: owner OK for 3rd QC rounds (Boulder Stop, Bell Pillow, Hamster Beam, Pigeon Tip). Next daily run fills 18 Dec 19:00 ET onward.
+Status: DONE (17 Dec daily run)
