@@ -1,4 +1,24 @@
-﻿## Night-3D build on owner request (17 Dec 06:20 IST, owner: "do next video in 3D", overrides the 3D pause)
+## Pin-comments run (scheduled 18 Dec 05:40, fired 18 Dec 09:48 IST, late)
+Task: predixel-pin-comments (pin prediction comments, heart and reply to all viewer comments on Predixel Shorts).
+Done: nothing started (no browser, no Studio, no PLAYBOOK edits).
+Next: run predixel-pin-comments from Step 0 after 19:15 IST today.
+Status: WAITING, resume after Quavac office hours (fired Fri 09:48, inside Mon-Fri 9:15-19:15).
+
+## Daily run (scheduled 18 Dec 05:00, fired 18 Dec 09:47 IST, late)
+Task: predixel-daily routine (track, build, upload, schedule, engagement).
+Done: nothing started (no git pull, no build, no Studio work, no IQ email check).
+Next: run predixel-daily from Step 0 after 19:15 IST today.
+Status: WAITING, resume after Quavac office hours (fired Fri 09:47, inside Mon-Fri 9:15-19:15).
+
+﻿## Night-3D run (fired 18 Dec 22:41 IST, also covers the 17 Dec 22:30 run that fired late at 09:47)
+Task: build and render one 3D Short.
+Done:
+- [x] git pull, read monetization, strategy, PLAYBOOK. Free RAM 7.1 GB, Blender present.
+- [x] 3D pause check (13 Dec scan: resume only when a 3D Short passes 5K): all six public 3D Shorts are at 1.1K to 1.5K. Pause holds, no render. fridge_3d still waits for the owner's OK (QC round 3). Weekday, so no candle work.
+Next: the next night-3D run re-checks for 5K. Sat 19 Dec is a weekend run, so it also checks Voice inbox for P1. The waiting daily run fills the empty buffer (from 18 Dec 19:00 ET).
+Status: DONE
+
+## Night-3D build on owner request (17 Dec 06:20 IST, owner: "do next video in 3D", overrides the 3D pause)
 Task: build and render one 3D Short now (SCALE, new mechanic: surges of basketballs from a hopper chute tip a 60 kg fridge, torque vs tipping edge).
 Done:
 - [x] Blender was missing from D:\tools (folder empty): reinstalled official 4.5.18 LTS portable to D:\tools\blender-4.5 (SHA256 checked).
