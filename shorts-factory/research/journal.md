@@ -162,3 +162,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Bounce Theory shatter series keeps adding 200-450K per episode (bowling, basketballs vs soccer balls): one object type swapped per episode.
 - Our side: not checked in Studio (built-in browser signed out). Scheduled buffer ends with Fan Mill 17 Dec 12:00 ET.
 - Change for next builds: test a plain yes/no physics question title on a TRIES episode (Melt Through) next to the 'How Many...?' SCALE builds.
+
+## 19 Dec 2026
+- Tracker (47 h, snapshot dated 18 Dec UTC): Board Brawl "Chess, But The Board Is 100 Squares Long" 3.37M in 36 h, and "Every Pawn Is A Queen" 255K in 48 h. A familiar thing with one absurd rule change, named plainly in the title.
+- OddlyCoded "The press crushed 1 ball into 2,200 pieces… then I hit rewind" 433K in 15 h, and the "zoomed out" version 431K in 38 h. The same event with a second beat after the answer.
+- Grid Loops cubes and tables (+8.22M channel) and Bounce Theory shatters (+4.62M) still lead with one format family.
+- Our side: the Browser pane is signed out, so there are no Studio numbers. Public counts from 18 Dec: Balloon Lift 447K, Umbrella Bus 73K, Jumbo Jet 48K, Melt Through 1.3K, 280 subscribers.
+- Change for next builds: keep tiny vs giant, but test one absurd scale change to a familiar object, stated in the first frame.
