@@ -222,6 +222,7 @@ Done:
 - [x] git pull, tracker, journal. Remote Control refused (needs approval). Browser pane signed out of YouTube (accounts.google.com), so no Studio work.
 - [x] DOG TUG: scenes/dogtug.py, out/dogtug_seed1.mp4, upload copy out/upload/dogtug_seed1.mp4 (8.94 MB), answer 2,887, qa PASS both files.
 - [x] ICEBERG FLIP: scenes/icebergflip.py, out/icebergflip_seed1.mp4, upload copy out/upload/icebergflip_seed1.mp4 (9.06 MB), answer 149, qa PASS both files.
-- [ ] QC round 1 running on both.
-Next: fix findings, QC round 2, playbook, commit, push. Upload when the Browser pane is signed in.
-Status: IN PROGRESS
+- [x] QC round 1 REJECTED both (false why lines, templated text), fixed, round 2 APPROVED both. Report: plan/qc_2026-12-20_dogtug_icebergflip.md. Two text-only minors applied after approval, no re-render.
+- [x] Playbook, journal, commit, push.
+Next: once the owner signs in to YouTube in the Browser pane: upload ICEBERG FLIP first and DOG TUG in the next slot (12:00 and 19:00 ET), Related videos (Iceberg -> Umbrella Bus, Dog Tug -> Balloon Lift), ChatGPT thumbnails, then move the files to H:. Also the pending kill checks and the AA Car 130-view check.
+Status: WAITING ON USER (sign in to the Predixel Google account in the Browser pane)

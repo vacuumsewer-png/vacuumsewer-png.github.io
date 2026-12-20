@@ -169,3 +169,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Grid Loops cubes and tables (+8.22M channel) and Bounce Theory shatters (+4.62M) still lead with one format family.
 - Our side: the Browser pane is signed out, so there are no Studio numbers. Public counts from 18 Dec: Balloon Lift 447K, Umbrella Bus 73K, Jumbo Jet 48K, Melt Through 1.3K, 280 subscribers.
 - Change for next builds: keep tiny vs giant, but test one absurd scale change to a familiar object, stated in the first frame.
+
+## 20 Dec 2026
+- Tracker (24 h): OddlyCoded turned one press event into a 3-part series ("then I hit rewind" +1.01M to 1.44M, "then they SORTED" 262K in 15 h). The same event with a new second beat each time keeps working.
+- Bounce Theory tried a count prompt, "How Many Bowling Balls Can You Count Before They Shatter?" (279K in 22 h). Marble Dream League "Real Madrid's Top Scorer Every Season" +1.55M leads the day.
+- Our side (public counts, signed out): Umbrella Bus 77K, Jumbo Jet 54K, Melt Through 1.5K, Hair Hang 1.5K, Fan Mill 1.3K, Kayak Ship 1K after about 31 h. AA Car shows only 130 views, check it in Studio.
+- Kayak Ship and Fan Mill did not take off, although both are tiny vs giant. The hits have a giant everybody knows that reacts at full size. New builds give the giant a face or a full-frame swing.
+- Change for next builds: two living-crowd episodes, Dog Tug (chihuahuas vs elephant) and Iceberg Flip (penguins roll an iceberg).
