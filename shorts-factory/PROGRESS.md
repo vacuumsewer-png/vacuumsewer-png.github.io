@@ -1,3 +1,12 @@
+## Night-3D run (scheduled 19 Dec 22:30, fired 20 Dec 05:30 IST, late)
+Task: build one Short. 3D pause holds (best 3D Short 1.5K, needs 5K), so per the 13 Dec scan (section C) this run builds 2D instead. No P1 recording, so no candle scenes.
+Done:
+- [x] scenes/fingerball.py (FINGER BALL: one finger swings a 3-ton wrecking ball by resonance until it reaches a glass, answer 34).
+- [x] QC round 1 REJECTED (pane drawn over the ball, unsupported glass-break claim, British spelling, safe zone). Fixed. Push changed 40 to 50 N and gap 0.90 to 0.91 m so the last miss (1.5 cm) is readable, which moved the answer from 45 to 34. Pane now stated as a very fragile model.
+- [x] QC round 2 APPROVED (0 Major, 5 optional minors). qa PASS on out/fingerball_seed1.mp4 and out/upload/fingerball_seed1.mp4 (8.83 MB). json: out/fingerball_seed1.json.
+Next: daily run makes the ChatGPT title check and thumbnail, uploads and schedules it in the first free slot once YouTube is signed in. Do not re-render (that needs a new QC). Not next to another wrecking ball look.
+Status: DONE (upload waits on the owner signing in to YouTube in the Browser pane)
+
 ## Daily run (fired 19 Dec 05:11 IST, also covers the 18 Dec run that was deferred for office hours)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
@@ -206,3 +215,13 @@ Status: DONE (builds), waiting for QC
 - [x] (07:55) Kayak Ship scheduled Q9DvO9JHFfk 18 Dec 12:00 ET, files on H:. Bell Pillow fixed after QC round 2, held for owner. Playlist "How Many Does It Take?" created with 14 Shorts.
 Next: owner OK for 3rd QC rounds (Boulder Stop, Bell Pillow, Hamster Beam, Pigeon Tip). Next daily run fills 18 Dec 19:00 ET onward.
 Status: DONE (17 Dec daily run)
+
+## Daily run 20 Dec (fired 05:30 IST, Sunday)
+Task: predixel-daily 20 Dec: tracker, journal, build 2, QC, playbook, commit.
+Done:
+- [x] git pull, tracker, journal. Remote Control refused (needs approval). Browser pane signed out of YouTube (accounts.google.com), so no Studio work.
+- [x] DOG TUG: scenes/dogtug.py, out/dogtug_seed1.mp4, upload copy out/upload/dogtug_seed1.mp4 (8.94 MB), answer 2,887, qa PASS both files.
+- [x] ICEBERG FLIP: scenes/icebergflip.py, out/icebergflip_seed1.mp4, upload copy out/upload/icebergflip_seed1.mp4 (9.06 MB), answer 149, qa PASS both files.
+- [ ] QC round 1 running on both.
+Next: fix findings, QC round 2, playbook, commit, push. Upload when the Browser pane is signed in.
+Status: IN PROGRESS
