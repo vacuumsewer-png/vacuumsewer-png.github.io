@@ -226,3 +226,10 @@ Done:
 - [x] Playbook, journal, commit, push.
 Next: once the owner signs in to YouTube in the Browser pane: upload ICEBERG FLIP first and DOG TUG in the next slot (12:00 and 19:00 ET), Related videos (Iceberg -> Umbrella Bus, Dog Tug -> Balloon Lift), ChatGPT thumbnails, then move the files to H:. Also the pending kill checks and the AA Car 130-view check.
 Status: WAITING ON USER (sign in to the Predixel Google account in the Browser pane)
+
+## Weekly scan 20 Dec (fired 06:40 IST, Sunday)
+Task: predixel-weekly-analytics, full Studio scan and report.
+Done: [x] git pull, read monetization.md and 13 Dec report. Remote Control refused (needs approval).
+Blocked: built-in browser opens studio.youtube.com and is redirected to accounts.google.com "Sign in / Email or phone". Not signed in to the Predixel Google account. No Studio data read, no report written.
+Next: owner signs in once in the Browser pane, then rerun predixel-weekly-analytics (scan, report 2026-12-20.md, rules, monetization refresh).
+Status: WAITING ON USER (sign in to the Predixel Google account in the Browser pane)
