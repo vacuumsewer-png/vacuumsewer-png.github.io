@@ -1,3 +1,12 @@
+## Night-3D run (fired 20 Dec 22:38 IST)
+Task: build one Short. 3D pause holds (best 3D Short 1.5K, needs 5K), so this run builds 2D (13 Dec scan, section C). Weekend run, but no P1 recording in Voice inbox, so no candle scenes.
+Done:
+- [x] scenes/beaveroak.py (BEAVER OAK: beavers gnaw a giant oak in a rising storm, neck fracture simulation, answer 2,661,488 bites).
+- [x] QC round 1 REJECTED (beaver claim not shown, sway too small from 5 to 15 s). Fixed: softer crown, beavers and count freeze in each gust, crown kept in view, new title and opening line.
+- [x] QC round 2 APPROVED (0 Major, 4 minors that do not block). qa PASS, no warnings, on out/beaveroak_seed1.mp4 and out/upload/beaveroak_seed1.mp4 (9.01 MB). json: out/beaveroak_seed1.json. Contact sheet: out/beaveroak_contact.jpg.
+Next: daily run makes the title check and thumbnail, uploads and schedules it once YouTube is signed in, after Finger Ball, Iceberg Flip and Dog Tug. Not next to Book Tower or Fridge 3D (fall endings). Do not re-render (that needs a new QC).
+Status: DONE (upload waits on the owner signing in to YouTube in the Browser pane)
+
 ## Night-3D run (scheduled 19 Dec 22:30, fired 20 Dec 05:30 IST, late)
 Task: build one Short. 3D pause holds (best 3D Short 1.5K, needs 5K), so per the 13 Dec scan (section C) this run builds 2D instead. No P1 recording, so no candle scenes.
 Done:
