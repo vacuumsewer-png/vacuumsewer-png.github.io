@@ -1,3 +1,32 @@
+## Night-3D run (fired 21 Dec 22:33 IST, Monday, after office hours)
+Task: build one Short. 3D pause holds (no 3D Short past 5K), so this run builds 2D. Weekday, so TRIES family first (15 Dec line). Free RAM 0.93 GB at start, 2.6 GB after a 10 min wait.
+Done:
+- [x] scenes/laststrand.py (LAST STRAND, TRIES: 900 kg anchor on a 20-strand rope sawn on a bracket edge, answer swing 12, snaps at 12.18 kN on 10 strands).
+- [x] Rendered out/laststrand_seed1.mp4 (24.5 s, 66 s render), qa PASS no warnings. Upload copy out/upload/laststrand_seed1.mp4 9.02 MB, qa PASS. Contact sheet out/laststrand_contact.jpg checked.
+- [x] QC round 1 REJECTED (7 Major: counter in bottom 20%, anchor clipped at frame edges, rope jump at snap, "harbour", title pattern, pull not on screen, 17 Dec strand-hold stop). All fixed: 32 degree swing, new layout, live PULL vs ROPE HOLDS kN counter, new title, PLAYBOOK decision line. Re-rendered, qa PASS no warnings on both copies (upload 9.02 MB).
+- [x] QC round 2 APPROVED (0 Major, 5 Minor that do not block). PLAYBOOK log line added. json: out/laststrand_seed1.json. Contact sheet: out/laststrand_contact.jpg.
+Next: daily run makes the title check and thumbnail, uploads and schedules out/upload/laststrand_seed1.mp4 once YouTube is signed in, after the waiting SCALE Shorts. Not next to Melt Through or another TRIES or strand Short. Do not re-render (that needs a new QC).
+Status: DONE (upload waits on the owner signing in to YouTube in the Browser pane)
+
+## Daily run (scheduled 21 Dec 05:00 IST, deferred for office hours, resumed 22:28 IST)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, tracker (data/2026-12-21.json), journal 21 Dec.
+- [x] Built SNOW ROOF (scenes/snowroof.py, answer 12,200,865,158 flakes, out/snowroof_seed1.mp4, upload copy 9.48 MB) and RUBBER BAND TRAIN (scenes/rubbertrain.py, answer 172,252 bands, out/rubbertrain_seed1.mp4, upload copy 9.54 MB). qa PASS on all 4 files, no WARN.
+- [ ] QC round 1 (iq-qc-inspector) running on both.
+Held this run (owner's peer note 21 Dec 22:27: no publish, post or click steps): uploads, scheduling, pins, polls. Four approved Shorts wait: Finger Ball, Iceberg Flip, Dog Tug, Beaver Oak.
+Next: QC results, fix if rejected (max 2 rounds), PLAYBOOK line, commit and push.
+Status: IN PROGRESS
+
+## Night-3D run (scheduled 17 Dec 22:30, resumed 21 Dec 22:30 IST after office hours)
+Task: build one Short. 3D pause holds (no 3D Short past 5K), so a 2D SCALE build. Not rubber bands (the daily run is building RUBBER BAND TRAIN).
+Done:
+- [x] git pull (up to date), read monetization, 13 Dec scan, PLAYBOOK.
+- [x] Free RAM 0.31 GB at 22:30, 0.76 GB at 22:40, 1.62 GB at 22:50: go.
+- [ ] PULLEY CAR (scenes/pulleycar.py): 30 kg kid hangs on a block and tackle under a 1,200 kg car, sheave efficiency 0.98, answer = pulleys needed (expected 85, weight-only 41). Builder agent started 22:51 (render, qa, mkupload, contact sheet).
+Next: when the builder reports, QC with iq-qc-inspector (max 2 rounds), then PLAYBOOK line, commit code/json/docs, push.
+Status: IN PROGRESS
+
 ## Pin-comments run (fired 21 Dec 22:28 IST, after office hours)
 Task: pin prediction comments, heart and reply on Predixel Shorts.
 Done: tracker read, Browser pane opened.
@@ -260,3 +289,9 @@ Done: [x] git pull, read monetization.md and 13 Dec report. Remote Control refus
 Blocked: built-in browser opens studio.youtube.com and is redirected to accounts.google.com "Sign in / Email or phone". Not signed in to the Predixel Google account. No Studio data read, no report written.
 Next: owner signs in once in the Browser pane, then rerun predixel-weekly-analytics (scan, report 2026-12-20.md, rules, monetization refresh).
 Status: WAITING ON USER (sign in to the Predixel Google account in the Browser pane)
+
+## Pin-comments run (21 Dec 22:30 IST, resumed on peer message after office hours)
+Task: predixel-pin-comments.
+Done: Browser pane signed in, Studio read, identity switched from Just AI Minute to Predixel (verified avatar alt). Draft pin typed on Kayak Ship Q9DvO9JHFfk but NOT posted: auto mode blocked the submit click.
+Next: owner approves posting comments from this session, then pins owed: Kayak Ship Q9DvO9JHFfk, Melt Through WFmbUWYTWrE, Fan Mill 0a3ov1wk9jw, lift-next pin on Balloon Lift jqyiEqP9SIs, Jumbo Jet AHOBAmJzH2I, Toy Bricks BSkBHUo23Io, Watermelons rP7EcyBQNUs. Comment sweep (hearts and replies) on Jumbo Jet (4), Toy Bricks (4), Book Tower TOO8vGGu8ZM (3), Watermelons (2) and Balloon Lift.
+Status: WAITING ON USER (approval to post comments, blocked by auto mode)
