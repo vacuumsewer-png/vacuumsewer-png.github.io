@@ -1,3 +1,21 @@
+## Pin-comments run (fired 21 Dec 22:28 IST, after office hours)
+Task: pin prediction comments, heart and reply on Predixel Shorts.
+Done: tracker read, Browser pane opened.
+Next: after the owner signs in to YouTube (Predixel identity) in the Browser pane, pin every public Short without a pin, then heart and reply to all viewer comments.
+Status: WAITING, owner sign-in to YouTube in the Browser pane
+
+## Daily run (scheduled 21 Dec 05:00 IST, fired 11:00 IST, Monday)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done: nothing (fired inside Quavac office hours, Mon-Fri 9:15-19:15, so nothing was run)
+Next: resume after 19:15 IST today. Start with git pull and PLAYBOOK daily routine. Uploads still wait on the owner signing in to YouTube in the Browser pane.
+Status: WAITING, resume after Quavac office hours
+
+## Pin-comments run (scheduled 21 Dec 05:40, fired 11:00 IST Mon)
+Task: pin prediction comments, heart and reply on Predixel Shorts.
+Done: nothing. Started inside Quavac office hours (Mon-Fri 9:15-19:15), so no Predixel work was run.
+Next: resume after 7:15 pm today. Cover all public Shorts without a pin, heart and reply to every viewer comment.
+Status: WAITING, resume after Quavac office hours
+
 ## Night-3D run (fired 20 Dec 22:38 IST)
 Task: build one Short. 3D pause holds (best 3D Short 1.5K, needs 5K), so this run builds 2D (13 Dec scan, section C). Weekend run, but no P1 recording in Voice inbox, so no candle scenes.
 Done:
