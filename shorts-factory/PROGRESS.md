@@ -13,19 +13,24 @@ Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
 - [x] git pull, tracker (data/2026-12-21.json), journal 21 Dec.
 - [x] Built SNOW ROOF (scenes/snowroof.py, answer 12,200,865,158 flakes, out/snowroof_seed1.mp4, upload copy 9.48 MB) and RUBBER BAND TRAIN (scenes/rubbertrain.py, answer 172,252 bands, out/rubbertrain_seed1.mp4, upload copy 9.54 MB). qa PASS on all 4 files, no WARN.
-- [ ] QC round 1 (iq-qc-inspector) running on both.
+- [x] Snow Roof: QC round 1 REJECTED (description figures, rafter load line, answer off frame edge), fixed, QC round 2 APPROVED. Decided snow-on-roof is a new sub-type, not plank-snap.
+- [x] Rubber Band Train: QC round 1 REJECTED (pin hint, title not decided by sim, show-only parts unstated, Tomorrow line), fixed, QC round 2 APPROVED.
+- [x] PLAYBOOK inventory rows 50-54 and log line, commit and push.
 Held this run (owner's peer note 21 Dec 22:27: no publish, post or click steps): uploads, scheduling, pins, polls. Four approved Shorts wait: Finger Ball, Iceberg Flip, Dog Tug, Beaver Oak.
-Next: QC results, fix if rejected (max 2 rounds), PLAYBOOK line, commit and push.
-Status: IN PROGRESS
+Next: next run with publish allowed and YouTube signed in: ChatGPT titles and thumbnails, then upload and schedule the 6 approved Shorts (Snow Roof before about 3 Jan), kill checks, pins.
+Status: WAITING, publish steps held (no upload, schedule or post this run). YouTube sign-in in the Browser pane also still needed
 
 ## Night-3D run (scheduled 17 Dec 22:30, resumed 21 Dec 22:30 IST after office hours)
 Task: build one Short. 3D pause holds (no 3D Short past 5K), so a 2D SCALE build. Not rubber bands (the daily run is building RUBBER BAND TRAIN).
 Done:
 - [x] git pull (up to date), read monetization, 13 Dec scan, PLAYBOOK.
 - [x] Free RAM 0.31 GB at 22:30, 0.76 GB at 22:40, 1.62 GB at 22:50: go.
-- [ ] PULLEY CAR (scenes/pulleycar.py): 30 kg kid hangs on a block and tackle under a 1,200 kg car, sheave efficiency 0.98, answer = pulleys needed (expected 85, weight-only 41). Builder agent started 22:51 (render, qa, mkupload, contact sheet).
-Next: when the builder reports, QC with iq-qc-inspector (max 2 rounds), then PLAYBOOK line, commit code/json/docs, push.
-Status: IN PROGRESS
+- [x] PULLEY CAR (scenes/pulleycar.py): 30 kg kid hangs on a block and tackle under a 1,200 kg car, sheave efficiency 0.98, answer = pulleys needed. Builder agent started 22:51.
+- [x] Built: answer 84 (checked, 83 gives 11,725 N, frictionless 40). out/pulleycar_seed1.mp4 + .json, qa PASS (24.2 s, -14.0 LUFS, -4.9 dBTP), upload copy out/upload/pulleycar_seed1.mp4 9.17 MB qa PASS, contact sheet out/pulleycar_contact.jpg checked (84 only at reveal). Note for the daily run: mkupload.py clears every _2pass_* file in out/upload, it ran while rubbertrain was encoding, so re-check the rubbertrain upload copy.
+- [x] QC round 1 REJECTED (3 Major: 9-word question, text in top 8%, title shape repeats "How Many" and "vs". 8 minor: kid reads as standing, bounce and rope wording, reveal on bottom-20% line, big first pulley, pegboard clutter, "...", json semicolon). Builder fixing all (started ~23:40).
+- [x] Re-rendered (190 s), qa PASS both (24.2 s, -14.0 LUFS, -4.8 dBTP, upload 9.16 MB). QC round 2 APPROVED (3 minors, pronoun one fixed in json and code). New title "Pulley After Pulley… When Will This Kid Lift the Car? 🚗". PLAYBOOK log line, commit, push.
+Next: daily run makes the title check and thumbnail, uploads and schedules out/upload/pulleycar_seed1.mp4 once YouTube is signed in and publishing is allowed. Not next to Rubber Train or Finger Ball (same "When…?" title shape). Do not re-render (needs a new QC).
+Status: DONE (upload waits on the owner signing in to YouTube in the Browser pane)
 
 ## Pin-comments run (fired 21 Dec 22:28 IST, after office hours)
 Task: pin prediction comments, heart and reply on Predixel Shorts.
