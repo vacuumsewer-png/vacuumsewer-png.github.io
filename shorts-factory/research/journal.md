@@ -176,3 +176,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Our side (public counts, signed out): Umbrella Bus 77K, Jumbo Jet 54K, Melt Through 1.5K, Hair Hang 1.5K, Fan Mill 1.3K, Kayak Ship 1K after about 31 h. AA Car shows only 130 views, check it in Studio.
 - Kayak Ship and Fan Mill did not take off, although both are tiny vs giant. The hits have a giant everybody knows that reacts at full size. New builds give the giant a face or a full-frame swing.
 - Change for next builds: two living-crowd episodes, Dog Tug (chihuahuas vs elephant) and Iceberg Flip (penguins roll an iceberg).
+
+## 21 Dec 2026
+- Tracker (41 h): Grid Loops "Long Wooden Tables Spin Half A Turn, Drop & Bounce" 4.87M in 32 h (+10.3M channel, 14 uploads in 7 days, one family). Format discipline still wins.
+- OddlyCoded runs the press as a cliffhanger: "The press almost caught the golden ball 4 times… the 5th time" 585K in 36 h. Repeated near-misses, then the answer, matches our middle rule (3 visible reactions between 5 and 15 s).
+- Bounce Theory "Would You Pick the Red or Blue Bowling Ball?" 360K in 39 h. A two-option pick in the title gives viewers a one-tap comment.
+- Our side: no Studio numbers (run started 22:28 IST after office hours, uploads held this run). Four approved Shorts wait: Finger Ball, Iceberg Flip, Dog Tug, Beaver Oak.
+- Change for next builds: say the near-miss count in the title ("almost tipped 3 times…") when the giant visibly reacts, and keep tiny vs giant.
