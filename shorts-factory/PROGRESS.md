@@ -3,9 +3,11 @@ Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
 - [x] git pull, tracker (data/2026-12-21.json), journal 22 Dec. Remote Control refused (unattended).
 - [x] YouTube: Browser pane signed out (studio and channel_switcher redirect to accounts.google.com). No Studio work. Tab closed.
-- [ ] Build LUNG LIFT (breaths into a lift bag under a monster truck) and CASTLE LEAK (pinholes vs a bouncy castle blower). Inventory 13 before these.
-Next: builder agent makes both scenes, qa, contact sheets, then QC inspector. Must stop by 09:15 IST (office hours).
-Status: IN PROGRESS
+- [x] Built LUNG LIFT (scenes/lunglift.py, answer 335 breaths, out/lunglift_seed1.mp4, upload 9.10 MB) and CASTLE LEAK (scenes/castleleak.py, answer 19,512 tacks, out/castleleak_seed1.mp4, upload 9.04 MB). qa PASS on all 4, contact sheets checked.
+- [x] QC round 1 REJECTED both, fixed, QC round 2 APPROVED both (plan/qc_2026-12-22_lunglift_castleleak.md).
+- [x] PLAYBOOK rows 55-56 and log line, commit, push. YouTube rechecked 06:30, still signed out.
+Next: once the owner signs in to YouTube in the Browser pane: ChatGPT titles and thumbnails, upload and schedule the 10 approved Shorts (Snow Roof before about 3 Jan, Lung Lift not next to Bell Pillow or Boulder Stop), kill checks, pins. No new builds until inventory drops under 14.
+Status: WAITING ON USER (sign in to YouTube, Predixel account, in the Browser pane)
 ## Night-3D run (fired 21 Dec 22:33 IST, Monday, after office hours)
 Task: build one Short. 3D pause holds (no 3D Short past 5K), so this run builds 2D. Weekday, so TRIES family first (15 Dec line). Free RAM 0.93 GB at start, 2.6 GB after a 10 min wait.
 Done:
