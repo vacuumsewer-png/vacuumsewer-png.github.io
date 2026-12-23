@@ -1,3 +1,19 @@
+﻿## Daily run (24 Dec 05:12 IST, Thursday, before office hours)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull (up to date), read monetization, PROGRESS, PLAYBOOK. Remote Control refused (unattended).
+- [x] Tracker: research/data/2026-12-23.json, latest_summary.md. Journal 24 Dec appended.
+- [x] YouTube: Browser pane signed out (accounts.google.com). No Studio work. Tab closed.
+- [x] No build (inventory 15, over the 14 cap). Box SUV render unfinished, scripts committed.
+- [x] PLAYBOOK log line, commit, push.
+Next: owner signs in to YouTube (Predixel account) in the Browser pane, then the next run uploads and schedules the 10 approved Shorts. Night-3D task can finish the Box SUV render.
+Status: WAITING ON USER (sign in to YouTube, Predixel account, in the Browser pane)## Night-3D run, continued (23 Dec 23:15 IST, owner said 'always focus on result', so building despite the cap)
+Task: build one 3D Short.
+Done:
+- [x] BOX SUV (TRIES, 3D): blender/boxsuv_sim.py (physics), blender/boxsuv3d.py (scene), blender/post_boxsuv.py (post). Answer 14 boxes (tries 2-12 crush, naive 9).
+- [ ] Full render to out/3d_boxsuv (started 23:20)
+Next: post_boxsuv.py, qa.py, mkupload.py, contact sheet, QC, commit. YouTube sign-in still needed for uploads (Browser pane showing the sign-in page).
+Status: IN PROGRESS
 ## Night-3D run (fired 23 Dec 22:58 IST, Wednesday, after office hours)
 Task: build one Short (night-3D task).
 Done:
