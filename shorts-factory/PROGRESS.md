@@ -1,4 +1,11 @@
-﻿## Night-3D run (fired 22 Dec 22:39 IST, Tuesday, after office hours)
+## Night-3D run (fired 23 Dec 22:58 IST, Wednesday, after office hours)
+Task: build one Short (night-3D task).
+Done:
+- [x] git pull (up to date), read monetization, PROGRESS, PLAYBOOK. Remote Control refused (unattended). Free RAM 5.0 GB.
+- [x] No build: nothing published since 22 Dec, inventory still 15 (over the 14 cap), 3D pause holds. PLAYBOOK log line added.
+Next: daily run uploads and schedules the 10 approved Shorts once the owner signs in to YouTube (Predixel account) in the Browser pane. Night-3D builds resume when inventory drops under 14.
+Status: DONE (no build, inventory cap)
+## Night-3D run (fired 22 Dec 22:39 IST, Tuesday, after office hours)
 Task: build one Short (night-3D task).
 Done:
 - [x] git pull (up to date), read monetization, PROGRESS, PLAYBOOK. Remote Control refused (unattended).
