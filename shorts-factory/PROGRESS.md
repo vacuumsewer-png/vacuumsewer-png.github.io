@@ -1,3 +1,12 @@
+﻿## Daily run (26 Dec 05:12 IST, Saturday)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended).
+- [x] Tracker data/2026-12-25.json (48 h), journal 26 Dec.
+- [x] YouTube: Browser pane has only miniatureworldstudio2 and karthik.avcons signed in, neither opens Predixel Studio (403). Push alert sent, pane left on Google sign-in (AddSession).
+- [ ] Build SLOW WINS and one new SCALE Short (agents), qa, contact sheets, QC.
+Next: finish the two builds, QC, PLAYBOOK, commit, push.
+Status: IN PROGRESS. YouTube WAITING ON USER (sign in to the Predixel Google account in the Browser pane).
 ## Night-3D run (fired 25 Dec 22:38 IST, Friday, after office hours)
 Task: build one Short (night-3D task). 3D pause holds, so 2D.
 Done:
@@ -17,7 +26,7 @@ Done:
 - [x] No build (inventory 16 with Box SUV, over the 14 cap).
 Next: owner signs in to YouTube (Predixel account) in the Browser pane, then the next run uploads and schedules the 10 approved Shorts.
 Status: WAITING ON USER (sign in to YouTube, Predixel account, in the Browser pane)
-﻿## Daily run (24 Dec 05:12 IST, Thursday, before office hours)
+ï»¿## Daily run (24 Dec 05:12 IST, Thursday, before office hours)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
 - [x] git pull (up to date), read monetization, PROGRESS, PLAYBOOK. Remote Control refused (unattended).
@@ -87,8 +96,8 @@ Done:
 - [x] PULLEY CAR (scenes/pulleycar.py): 30 kg kid hangs on a block and tackle under a 1,200 kg car, sheave efficiency 0.98, answer = pulleys needed. Builder agent started 22:51.
 - [x] Built: answer 84 (checked, 83 gives 11,725 N, frictionless 40). out/pulleycar_seed1.mp4 + .json, qa PASS (24.2 s, -14.0 LUFS, -4.9 dBTP), upload copy out/upload/pulleycar_seed1.mp4 9.17 MB qa PASS, contact sheet out/pulleycar_contact.jpg checked (84 only at reveal). Note for the daily run: mkupload.py clears every _2pass_* file in out/upload, it ran while rubbertrain was encoding, so re-check the rubbertrain upload copy.
 - [x] QC round 1 REJECTED (3 Major: 9-word question, text in top 8%, title shape repeats "How Many" and "vs". 8 minor: kid reads as standing, bounce and rope wording, reveal on bottom-20% line, big first pulley, pegboard clutter, "...", json semicolon). Builder fixing all (started ~23:40).
-- [x] Re-rendered (190 s), qa PASS both (24.2 s, -14.0 LUFS, -4.8 dBTP, upload 9.16 MB). QC round 2 APPROVED (3 minors, pronoun one fixed in json and code). New title "Pulley After Pulleyâ€¦ When Will This Kid Lift the Car? ðŸš—". PLAYBOOK log line, commit, push.
-Next: daily run makes the title check and thumbnail, uploads and schedules out/upload/pulleycar_seed1.mp4 once YouTube is signed in and publishing is allowed. Not next to Rubber Train or Finger Ball (same "Whenâ€¦?" title shape). Do not re-render (needs a new QC).
+- [x] Re-rendered (190 s), qa PASS both (24.2 s, -14.0 LUFS, -4.8 dBTP, upload 9.16 MB). QC round 2 APPROVED (3 minors, pronoun one fixed in json and code). New title "Pulley After PulleyÃ¢â‚¬Â¦ When Will This Kid Lift the Car? Ã°Å¸Å¡â€”". PLAYBOOK log line, commit, push.
+Next: daily run makes the title check and thumbnail, uploads and schedules out/upload/pulleycar_seed1.mp4 once YouTube is signed in and publishing is allowed. Not next to Rubber Train or Finger Ball (same "WhenÃ¢â‚¬Â¦?" title shape). Do not re-render (needs a new QC).
 Status: DONE (upload waits on the owner signing in to YouTube in the Browser pane)
 
 ## Pin-comments run (fired 21 Dec 22:28 IST, after office hours)
@@ -147,7 +156,7 @@ Done: nothing started (no git pull, no build, no Studio work, no IQ email check)
 Next: run predixel-daily from Step 0 after 19:15 IST today.
 Status: WAITING, resume after Quavac office hours (fired Fri 09:47, inside Mon-Fri 9:15-19:15).
 
-ï»¿## Night-3D run (fired 18 Dec 22:41 IST, also covers the 17 Dec 22:30 run that fired late at 09:47)
+Ã¯Â»Â¿## Night-3D run (fired 18 Dec 22:41 IST, also covers the 17 Dec 22:30 run that fired late at 09:47)
 Task: build and render one 3D Short.
 Done:
 - [x] git pull, read monetization, strategy, PLAYBOOK. Free RAM 7.1 GB, Blender present.
@@ -302,7 +311,7 @@ Next: QC (iq-qc-inspector) on both, then schedule. Not next to each other's skel
 Status: DONE (builds), waiting for QC
 - [x] QC round 1 fixes (17 Dec, about 06:55 IST), see plan/qc_2026-12-17_meltthrough_boulderstop.md:
   - Melt Through M1: new model. Faces melt 1.3 cm per hour-long wait (about 1.1 kW/m2), edges melt 2x faces as a stated simplification (corner radius +1.84 cm per wait), hits only chip about 0.15 kg off the front corners (energy limited, no effect on fit). Answer still TRY 5 (half-diagonals 34.94, 32.34, 29.74, 27.14, 24.54 cm), kg now 114.6 -> 54.3. New prompt "Pick 2, 3, 4, 5 or 6", why "EDGES MELT TWICE AS FAST", why fades in at 23.0 s, question fit 820 px, Tomorrow line names Boulder Stop, fewer and smaller chips.
-  - Boulder Stop B1: line 1 "How many tennis balls stop a rolling 12-ton boulder? Pick 3,000, 30,000 or 300,000 ðŸ‘‡" (11,310 kg = 12.5 US tons). Chips replaced by dust puffs, cracks static, why at 23.0 s, question fit 820 px, Tomorrow line names Melt Through, "ball machines" removed from the description.
+  - Boulder Stop B1: line 1 "How many tennis balls stop a rolling 12-ton boulder? Pick 3,000, 30,000 or 300,000 Ã°Å¸â€˜â€¡" (11,310 kg = 12.5 US tons). Chips replaced by dust puffs, cracks static, why at 23.0 s, question fit 820 px, Tomorrow line names Melt Through, "ball machines" removed from the description.
   - Re-rendered both (--workers 3), new upload copies, qa on all 4 files.
 Next: QC round 2 (changes only).
 - [x] (07:10) Melt Through scheduled WFmbUWYTWrE 17 Dec 19:00 ET, files on H:. Boulder Stop held (QC round 2 Major, owner OK needed). Kill checks logged. Commit f5fe5ed pushed.
@@ -313,14 +322,14 @@ Next: QC both (one round 1 + round 2), upload via Chrome, schedule 18 Dec 12:00 
 Task: two more Shorts, Umbrella Bus pattern (falling giant caught) and Jumbo Jet struggle pattern.
 Done:
 - [x] BELL PILLOW (piano swapped for a church bell: grand piano already used in Suction Piano): scenes/bellpillow.py, out/bellpillow_seed1.mp4 (24.07 s, caught at 23.0 s), upload out/upload/bellpillow_seed1.mp4 (9.08 MB). Answer 192 pillows = 24 layers of 8. Model: 1,050 kg bell+pallet dropped from 4.0 m, pillow 50x75x15 cm crushes to 3 cm at an average 4 kPa (180 J each, stated simplification), stack force 12 kN, caught when stroke m g fall/(F - m g) fits in 0.12 n (2.42 of 2.88 m, 23 layers would need 3.33 of 2.76 m). Title "How Many Pillows to Catch a Falling Church Bell?". qa 0 failed both files, all INFO.
-- [x] KAYAK SHIP: scenes/kayakship.py, out/kayakship_seed1.mp4 (24.07 s, reveal 23.0 s), upload out/upload/kayakship_seed1.mp4 (9.09 MB). Answer 2,791 kayakers = ceil(0.5 x 1.225 x 0.9 x 11,250 m2 x 6^2 / 80 N). Title "They Keep Paddlingâ€¦ When Will the Cruise Ship Move?". qa 0 failed both files, all INFO.
+- [x] KAYAK SHIP: scenes/kayakship.py, out/kayakship_seed1.mp4 (24.07 s, reveal 23.0 s), upload out/upload/kayakship_seed1.mp4 (9.09 MB). Answer 2,791 kayakers = ceil(0.5 x 1.225 x 0.9 x 11,250 m2 x 6^2 / 80 N). Title "They Keep PaddlingÃ¢â‚¬Â¦ When Will the Cruise Ship Move?". qa 0 failed both files, all INFO.
 - Both: why fades in at 23.0 s, question fitted to 820 px, one-tap 3-option first line, "New How Many? every day." with no Tomorrow line, no debris. Scratch frames deleted.
 Next: QC round 1 on both.
 Status: DONE (builds), waiting for QC
 
 ## Builder agent 17 Dec, batch 2 QC round 1 fixes (07:41 IST)
 - B1 Bell Pillow: model retuned to 6 kPa average crush pressure (270 J per pillow, stack 18 kN). Answer is now 136 pillows (17 layers). The stack is complete when the hook opens at 21.73 s. The on-screen tally rolls behind the crane and reads at most 127 before 22.5 s. It reaches 136 at 22.6 s, and the gold answer shows at 23.0 s. Camera ends at S 218 so the bell stays a bit bigger. Why line: "EACH PILLOW SOAKS UP ONLY ABOUT 270 J".
-- K1/K2 Kayak Ship: the lean is 4-6.5 deg and grows with each group. Big fenders squash and stretch. White splash rings show at the waterline on every roll-out and shove-back. Gust streaks and spray hit the hull on each shove-back, and a red flag streams in the wind. Title: "The Wind Pins a Cruise Ship to the Dockâ€¦ Can Kayakers Win?". The Jumbo Jet wording is gone from the file.
+- K1/K2 Kayak Ship: the lean is 4-6.5 deg and grows with each group. Big fenders squash and stretch. White splash rings show at the waterline on every roll-out and shove-back. Gust streaks and spray hit the hull on each shove-back, and a red flag streams in the wind. Title: "The Wind Pins a Cruise Ship to the DockÃ¢â‚¬Â¦ Can Kayakers Win?". The Jumbo Jet wording is gone from the file.
 - S1/S2: new line 1, pin and code sentence for each. Bell Pillow has the Tomorrow kayak line. Kayak Ship ends with "New How Many? every day." only.
 - qa: PASS on all 4 files (main and upload), 0 WARN. Upload copies are 9.07 MB and 9.11 MB, both 24.07 s.
 - Status: waiting for QC round 2. Melt Through needs the X1 text change before upload ("Tomorrow: How many pillows to catch a falling church bell?"). The main session does that.
@@ -365,3 +374,4 @@ Done: 10 approved Shorts uploaded and scheduled, 25 Dec 12:00 ET to 29 Dec 19:00
 Done: 4 held Shorts passed QC round 3 and are scheduled, 14 in total to 1 Jan 12:00 ET
 Next: daily run adds Related video, language, thumbnails and pins, and builds a new Short for the open slot 31 Dec 19:00 ET
 Status: DONE (upload fix)
+
