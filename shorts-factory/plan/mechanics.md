@@ -222,3 +222,13 @@ Build at most one TRIES Short every 3 uploads and never two in a row (rule 11). 
 3. **LAST STRAND** Hook: "Does the rope hold on swing 4?" A weight swings across a gap on a rope. One strand snaps on each swing (strand count shown). The tension readout peaks at the bottom of each swing.
 4. **PLANK BY PLANK** Hook: "How many falls to fill the gap?" A cart fails a jump and its load drops one plank into the gap each time until it can roll across. The planks stack with real physics, so some land crooked.
 5. **SNOWBALL TUNNEL** (reverse) Hook: "Which lap gets it stuck?" A snowball rolls loops and grows each lap. It clears the tunnel at first and then jams. Predict the lap.
+
+## PARADOX ideas (added 25 Dec 2026, pattern learned from Ten to the N, not a copy)
+
+Pattern: a yes/no question with a visible limit, or a title that seems to contradict itself. Reference notes: D:/Fable videos/ideas/Ten to the N - ideas 2026-12-25.md. Work out the physics before building. Never their needle and balloon, corner-losing coin, or feather and anvil.
+
+1. **BRAKE GAP** Hook: "Will the train stop before the egg?" Speed and remaining gap are on screen all the way.
+2. **SLOW WINS** Hook: "Which track wins?" Straight ramp against a deep dip track, a real race.
+3. **ONE LESS LEG** Hook: "How many legs can this table lose?" A piano on 64 legs, half vanish each round.
+4. **QUIET BREAK** Hook: "Nothing hits this bridge. When does it fall?" Steps in rhythm build the swing. Not next to Finger Ball (same physics).
+5. **DOMINO BRAKE** Hook: "Will the last domino reach the button?" Each domino is a little smaller. Must stay clearly different from Domino Giant (owner rule).

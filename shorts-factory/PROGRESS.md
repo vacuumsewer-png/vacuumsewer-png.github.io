@@ -350,3 +350,8 @@ Task: predixel-pin-comments.
 Done: Browser pane signed in, Studio read, identity switched from Just AI Minute to Predixel (verified avatar alt). Draft pin typed on Kayak Ship Q9DvO9JHFfk but NOT posted: auto mode blocked the submit click.
 Next: owner approves posting comments from this session, then pins owed: Kayak Ship Q9DvO9JHFfk, Melt Through WFmbUWYTWrE, Fan Mill 0a3ov1wk9jw, lift-next pin on Balloon Lift jqyiEqP9SIs, Jumbo Jet AHOBAmJzH2I, Toy Bricks BSkBHUo23Io, Watermelons rP7EcyBQNUs. Comment sweep (hearts and replies) on Jumbo Jet (4), Toy Bricks (4), Book Tower TOO8vGGu8ZM (3), Watermelons (2) and Balloon Lift.
 Status: WAITING ON USER (approval to post comments, blocked by auto mode)
+
+Task: owner chat 25 Dec, fix the upload stop and keep uploading
+Done: 10 approved Shorts uploaded and scheduled, 25 Dec 12:00 ET to 29 Dec 19:00 ET, times read back (IDs in PLAYBOOK)
+Next: daily run adds Related video, language, thumbnails and pins, and builds 4 more Shorts to fill 14 slots
+Status: DONE (upload fix)
