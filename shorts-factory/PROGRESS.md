@@ -1,3 +1,12 @@
+## Night-3D run (fired 25 Dec 22:38 IST, Friday, after office hours)
+Task: build one Short (night-3D task). 3D pause holds, so 2D.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended). Free RAM 3.6 GB.
+- [x] BRAKE GAP: scenes/brakegap.py, out/brakegap_seed1.mp4 (24.23 s), out/brakegap_seed1.json, out/brakegap_contact.jpg. Answer: stops 15 in short.
+- [x] Upload copy out/upload/brakegap_seed1.mp4 (9.08 MB). qa PASS on both files, no warnings.
+- [x] QC round 2 APPROVED, 0 open. PLAYBOOK row and log line.
+Next: daily run makes the title check and thumbnail, uploads out/upload/brakegap_seed1.mp4 and schedules it for the open slot 31 Dec 19:00 ET. Next build: SLOW WINS (plan/mechanics.md). Do not re-render without a new QC.
+Status: DONE
 ## Daily run (25 Dec 06:27 IST, Friday, before office hours)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
