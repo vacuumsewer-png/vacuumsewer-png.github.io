@@ -1,0 +1,59 @@
+{
+  "title": "A Giant Vise Squeezes One Pumpkin… How Many Pieces Escape?",
+  "description": "Comment your number 👇\nA 2 m pumpkin, cut into 72 natural-looking cracks plus its stem, goes into a giant bench vise. The jaws close from 214 cm to 34 cm, faster and faster.\nEvery piece is a real rigid body in a Blender physics simulation and nothing is scripted: a piece counts as squeezed out when it ends up outside the spot where the pumpkin stood. The number is measured from the simulation.\nMade by Predixel: I picked the pumpkin and how fast the vise closes, the physics decides where every piece goes. No footage, samples or stock media.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "pumpkin",
+    "vise",
+    "crush",
+    "blender",
+    "3d",
+    "how many",
+    "satisfying",
+    "rigid body",
+    "made with code",
+    "oddly satisfying"
+  ],
+  "pinned_comment": "Comment your number 👇 How many pumpkin pieces got squeezed out of the vise?",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of a pumpkin in a vise; not realistic footage of people, places or events.",
+  "family": "CRUSH",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 26.0,
+  "answer": 41,
+  "drama": {
+    "answer_pieces_out": 41,
+    "pieces_total": 73,
+    "gap_start_m": 2.14,
+    "gap_end_m": 0.34,
+    "close_s": 18.5,
+    "reveal_s": 23.8,
+    "out_at_s": {
+      "5": 0,
+      "10": 0,
+      "15": 14,
+      "20": 40,
+      "22": 40
+    },
+    "crack_sounds": 73,
+    "landing_sounds": 34,
+    "rule": "piece centre ends outside the pumpkin's original footprint (more than 1.0 m from its axis)"
+  },
+  "on_screen": {
+    "question": "HOW MANY PIECES GET SQUEEZED OUT?",
+    "counter": "GAP: n CM",
+    "physics_note": "Squeezed flesh has only one way to go: out"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 pieces 73 frames 780 render 1\ntotal 2018.8s  mean 2.50s/frame  max 6.17s  rendered 780",
+    "post_audio_seconds": 4.1,
+    "post_video_seconds": 98.8,
+    "loudness": {
+      "lufs": -14.1,
+      "lra": 6.7,
+      "true_peak": -2.0
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Wood Plank vs 16 kg Kettlebells: How Many Until It Snaps?",
+  "description": "Comment your number 👇\nTwo spruce scaffold boards (225 x 38 mm) span 3.6 m between two concrete piers. A 20 kg crate sits on a block in the middle and 16 kg kettlebells drop into it, faster and faster.\nThe plank bends by the textbook beam formula and snaps when the bending stress in the middle passes 40 MPa, a typical average test strength for spruce (stiffness 10 GPa). It sagged 23 cm before it went.\nEvery kettlebell is a real rigid body in a Blender physics simulation and lands where the physics puts it. Only kettlebells resting in the crate count toward the load. The jolt of a landing is not counted, only the weight at rest, so a real plank would break noticeably sooner.\nMade by Predixel: I picked the plank, the crate and the kettlebells, the physics decides the rest. No footage, samples or stock media. A new How Many? test every day.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "kettlebell",
+    "wood",
+    "plank",
+    "beam bending",
+    "how many",
+    "blender",
+    "3d",
+    "satisfying",
+    "made with code",
+    "engineering"
+  ],
+  "pinned_comment": "How many kettlebells did you guess before it snapped? Comment your number 👇 A new How Many? test every day.",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of a plank, a crate and kettlebells. It is not realistic footage of people, places or events.",
+  "family": "SCALE",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 24.2,
+  "answer": 29,
+  "drama": {
+    "answer_kettlebells": 29,
+    "by_formula": 29,
+    "break_load_kg": 476.8,
+    "kettlebell_kg": 16.0,
+    "crate_kg": 20.0,
+    "span_m": 3.6,
+    "strength_MPa": 40.0,
+    "E_GPa": 10.0,
+    "bend_at_break_mm": 230.7,
+    "cross_s": 21.533,
+    "land_s": 21.933,
+    "reveal_s": 21.833,
+    "in_crate_at_s": {
+      "5": 4,
+      "10": 9,
+      "15": 15,
+      "20": 25,
+      "21": 27
+    },
+    "landing_sounds": 30,
+    "creaks": 28,
+    "rule": "settled kettlebells (inside the crate walls, under 0.5 m/s) on the first frame their weight plus the 20 kg crate, at mid-span, makes the bending moment pass the boards' strength. Landing jolts are not counted"
+  },
+  "on_screen": {
+    "question": "HOW MANY KETTLEBELLS TO SNAP THE PLANK?",
+    "counter": "IN THE CRATE: n",
+    "physics_note": "BENDING STRESS PEAKS AT THE MIDDLE"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 kettlebells 32 frames 726 pre 45 render 1\ntotal 1431.2s  mean 1.83s/frame  max 7.00s  rendered 726",
+    "post_audio_seconds": 11.0,
+    "post_video_seconds": 225.4,
+    "loudness": {
+      "lufs": -14.5,
+      "lra": 7.4,
+      "true_peak": -1.2
+    }
+  }
+}

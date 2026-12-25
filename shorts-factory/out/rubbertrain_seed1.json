@@ -1,0 +1,109 @@
+{
+  "title": "Rubber Bands vs a 50-Ton Steam Train\u2026 When Does It Stop? \ud83d\ude82",
+  "description": "How many office rubber bands does it take to stop a 50-ton steam train? Comment your number \ud83d\udc47\nA moving train carries kinetic energy, half its mass times its speed squared. This one weighs 50 metric tons (110,000 lb) and rolls at 20 mph. A rubber band takes energy out only by being stretched: a standard #64 office band (3.5 in long) stretches about 22 in before it snaps, and its pull climbs to about 10 lb (45 N) at the break. Each band soaks up the area under that pull curve. The bands come in bundles that get bigger along the track, every bundle before the last one stretches and snaps, and the train keeps only the energy that is left. Worst case: no brakes and no rolling resistance, both would only help. The bands are drawn across the track and their stretch is drawn about twice as long, so you can see it on a phone. Playback is slowed down. The track shows a sample of each bundle, the counter has every band. The buffer stop at the end is there for show, the bands keep coming until the train stops.\nMade by Predixel: my favorite part is the cab gauge needle kicking back on every big bundle. I drew the engine and built the whistle and the snaps from plain math, with no footage, samples or stock media.\nNew How Many? every day.\n#simulation #physics #satisfying #train",
+  "tags": [
+    "rubber bands",
+    "steam train",
+    "train",
+    "locomotive",
+    "how many rubber bands",
+    "kinetic energy",
+    "elastic energy",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation",
+    "scale comparison"
+  ],
+  "pinned_comment": "Before the end: more or less than 10,000 bands? \ud83d\ude82",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon of a generic steam engine and rubber bands, nothing realistic that could be mistaken for real footage or events.",
+  "answer": 172252,
+  "seed": 1,
+  "duration_seconds": 24.1,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "172,252",
+    "answer": 172252,
+    "events": 84,
+    "last_count_before_reveal": 169349,
+    "reveal_s": 23.0,
+    "first_counts": [
+      1,
+      2,
+      8,
+      27,
+      64,
+      123,
+      209,
+      326
+    ],
+    "locomotive_kg": 50000.0,
+    "speed_mph": 20.0,
+    "speed_m_s": 8.941,
+    "kinetic_energy_j": 1998448.0,
+    "band_break_force_n": 45.0,
+    "band_stretch_to_break_m": 0.55,
+    "band_energy_j": 11.602,
+    "exact_bands": 172251.4,
+    "bundles": 84,
+    "stop_bundle_index": 83,
+    "speed_mph_at_s": {
+      "5.0": 19.9,
+      "10.0": 19.2,
+      "15.0": 17.2,
+      "20.0": 11.9,
+      "22.0": 7.6
+    },
+    "reactions_s": [
+      5.48,
+      8.26,
+      10.8,
+      13.13,
+      15.01,
+      16.51,
+      17.92,
+      19.23,
+      20.26,
+      21.24,
+      21.98,
+      22.52
+    ],
+    "reactions_5_15_s": [
+      5.48,
+      8.26,
+      10.8,
+      13.13
+    ],
+    "stop_gap_px": 58.0,
+    "stop_gap_m": 0.75,
+    "bands_before_reveal_pct": 98.3,
+    "note": "E_band = trapezoid integral of F(s), bundles fed in order until KE is used up, bands drawn are a sample, counter exact"
+  },
+  "assumptions": [
+    "generic steam tank locomotive, 50,000 kg (110,000 lb), rolling at 20 mph (8.94 m/s): KE = 1/2 m v^2",
+    "#64 office rubber band (3.5 x 1/4 in): about 0.55 m of stretch to break, pull rising to about 45 N",
+    "force curve F(s) = 45 N x (0.35 (1 - e^(-8u)) + 0.65 u^3), u = s / 0.55 m, integrated numerically: 11.60 J per band",
+    "bands = 1,998,448 J / 11.60 J = 172,251.4, the train stops inside the last bundle",
+    "no brakes, no rolling resistance (worst case), every band in a bundle stretched to its break"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 723,
+    "fps": 30,
+    "duration_seconds": 24.1,
+    "audio_seconds": 37.2,
+    "video_seconds": 408.6,
+    "total_seconds": 445.9,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 9.5,
+      "true_peak": -5.5
+    }
+  }
+}

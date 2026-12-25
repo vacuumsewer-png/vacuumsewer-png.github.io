@@ -1,0 +1,76 @@
+{
+  "title": "One Hand Is Losing to a Pickup Truck. Then the Rope Bites",
+  "description": "Over or under 5 wraps? Call it before the truck hits the cake \ud83d\udc47\nA pickup hangs nose-up from a rope that goes around a fixed steel drum, and one gloved hand holds the loose end. The rope keeps winding on. The truck keeps slipping toward a birthday cake until the pull the hand has to give drops to what one hand can give. The gauge shows that pull falling.\nThe physics is the capstan equation: load = hand pull x e^(friction x wrap angle). Assumptions: a 5,500 lb (2,500 kg) truck, a hand pull of 45 lb (200 N), rope on steel friction of 0.30, a drum that does not turn, and a rope that does not stretch or break. That needs 2.55 turns of contact, so it takes 3 full wraps. With 2 wraps the hand would need about 127 lb (565 N). With 3 it needs only about 19 lb (86 N). Even if you count an extra half turn where both ends hang down, 2 wraps still need about 49 lb. The slipping is shown slowed down. Do not try this with a real load.\nMade by Predixel: I picked the truck, the one-hand limit and the cake underneath. A coded 2D animation of a physics calculation. No footage, samples or stock media.\n#physics #simulation #satisfying",
+  "tags": [
+    "capstan equation",
+    "rope friction",
+    "pickup truck",
+    "rope wraps",
+    "how many wraps",
+    "friction",
+    "euler eytelwein",
+    "mechanical advantage",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation"
+  ],
+  "pinned_comment": "Over or under 5 wraps? \ud83d\udc47 Bonus points if you can say what 4 wraps would let you hold with one hand.",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon pickup, rope, drum, glove and cake; nothing realistic that could be mistaken for real people, places or events.",
+  "answer": 3,
+  "seed": 1,
+  "duration_seconds": 24.2,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "3",
+    "answer": 3,
+    "events": 21,
+    "last_count_before_reveal": 47,
+    "reveal_s": 22.4,
+    "first_counts": [
+      3433,
+      3433,
+      2315,
+      1659,
+      1208,
+      880,
+      657,
+      491
+    ],
+    "truck_lb": 5500.0,
+    "hand_lb": 45.0,
+    "mu": 0.3,
+    "exact_turns": 2.55,
+    "grip_gain_per_turn": 6.59,
+    "need_lb_by_wraps": {
+      "0": 5500.0,
+      "1": 835.1,
+      "2": 126.8,
+      "3": 19.3,
+      "4": 2.9
+    },
+    "need_lb_at_2p5_turns": 49.4,
+    "truck_stops_s": 22.0,
+    "note": "capstan equation; answer = ceil(ln(W / T_hold) / (mu 2 pi)); slipping shown slowed down"
+  },
+  "seed_search": null,
+  "render": {
+    "frames": 726,
+    "fps": 30,
+    "duration_seconds": 24.2,
+    "audio_seconds": 3.1,
+    "video_seconds": 45.2,
+    "total_seconds": 48.3,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 7.8,
+      "true_peak": -5.0
+    }
+  }
+}

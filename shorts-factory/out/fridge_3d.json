@@ -1,0 +1,72 @@
+{
+  "title": "This Fridge Is Getting Pelted With Basketballs. When Does It Fall?",
+  "description": "Comment your number 👇\nAn empty 60 kg fridge (1.80 m tall, 0.65 m deep) stands at the end of a steel chute. A hopper above it lets 620 g basketballs roll down in surges, and the later surges are bigger.\nWhy it tips: the balls that reach it hit high up (most between 1.0 and 1.6 m), and each hit turns the fridge about its far bottom edge while its own weight pulls it back. Past 20 degrees its center of mass is over that edge and gravity pulls it the rest of the way. (The fridge is modeled as a uniform box.)\nHow it was made: each basketball is its own rigid body in Blender's physics engine. The number counts every ball that had left the chute when the fridge passed that point of no return, including the ones that missed.\nMy part: the fridge, the chute and the timing of the surges. The physics decides the rest. Built by Predixel from scratch, with no footage, samples or stock media.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "basketball",
+    "fridge",
+    "torque",
+    "tipping point",
+    "how many",
+    "blender",
+    "3d",
+    "satisfying",
+    "made with code"
+  ],
+  "pinned_comment": "More or less than 250 basketballs to knock this fridge over? 👇 Exact guess = ✅",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of basketballs and a fridge. It is not realistic footage of people, places or events.",
+  "family": "SCALE",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 24.333,
+  "answer": 358,
+  "drama": {
+    "answer_basketballs": 358,
+    "balls_total": 850,
+    "fridge_kg": 60.0,
+    "tip_deg": 19.86,
+    "max_tilt_before_tip_deg": 19.42,
+    "max_slide_m": 2.006,
+    "gate": [
+      0.3,
+      0.55,
+      24.0
+    ],
+    "tip_s": 22.0,
+    "land_s": 22.667,
+    "reveal_s": 22.25,
+    "first_recorded_frame": 62,
+    "balls_at_s": {
+      "3": 46,
+      "6": 51,
+      "10": 81,
+      "15": 145,
+      "20": 269
+    },
+    "hit_sounds": 122,
+    "answer_rule_note": "every ball that crossed the chute lip at any frame up to the tip frame",
+    "raw_balls_past_lip_at_tip": 358,
+    "hit_height_m_p10_p90_top": [
+      1.0,
+      1.6
+    ],
+    "rule": "balls that had left the chute on the first frame the fridge tilts past atan(depth/height), where its center of mass is over the bottom edge"
+  },
+  "on_screen": {
+    "question": "HOW MANY BASKETBALLS TO TIP OVER A FRIDGE?",
+    "counter": "BALLS: n (rounded down to 50 with + from 100, exact number only at the reveal)",
+    "physics_note": "HIGH HITS TIP IT, ITS WEIGHT PULLS IT BACK UNTIL IT LEANS PAST 20 DEGREES"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 balls 850 frames 791 pre 75 render 1\ntotal 762.3s  mean 0.96s/frame  max 2.36s  rendered 737",
+    "post_audio_seconds": 2.4,
+    "post_video_seconds": 53.8,
+    "loudness": {
+      "lufs": -14.0,
+      "lra": 11.2,
+      "true_peak": -2.1
+    }
+  }
+}

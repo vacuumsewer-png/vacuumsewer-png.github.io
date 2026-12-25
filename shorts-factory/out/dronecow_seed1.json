@@ -1,0 +1,73 @@
+{
+  "title": "How Many Toy Drones Until a Cow Lifts Off?",
+  "description": "Over or under 1,000 drones? Lock in your number before her hooves leave the grass \ud83d\udc47\nA dairy cow stands in a pasture at dawn, wearing a lifting harness with a steel ring above her back. Small toy quadcopters fly in, wave after wave, and clip their tethers to the ring. The swarm hums louder and the rotor wash flattens the grass, but her hooves only leave the ground when the drones' spare lift beats her weight plus the harness.\nAssumptions: a 700 kg (1,543 lb) dairy cow, 12 kg (26 lb) of harness, ring and tethers, and 55 g (about 2 oz) of spare lift per toy drone after it carries itself and its tether. All drones pull straight up together, no wind, no downwash losses and no safety margin. Real toy drones could not fly this close together. The drones are drawn larger than life, and the swarm on screen is thinned out while the counter shows every drone.\nMade by Predixel: I picked the dairy cow, the toy quadcopters and the 55 g of spare lift each. A coded 2D animation of a physics calculation with synthesized sound. No footage, samples or stock media.\n#physics #simulation #satisfying",
+  "tags": [
+    "drones",
+    "toy drones",
+    "drone swarm",
+    "quadcopter",
+    "cow",
+    "flying cow",
+    "how many drones",
+    "lift",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation"
+  ],
+  "pinned_comment": "Over or under 1,000 drones? \ud83d\udc47 And what should the swarm lift next?",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon cow and toy drones; nothing realistic that could be mistaken for real people, places or events.",
+  "answer": 12946,
+  "seed": 1,
+  "duration_seconds": 25.0,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "12,946",
+    "answer": 12946,
+    "events": 70,
+    "last_count_before_reveal": 11415,
+    "reveal_s": 22.4,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cow_kg": 700.0,
+    "harness_kg": 12.0,
+    "lift_kg": 712.0,
+    "cow_lb": 1543,
+    "drone_spare_lift_g": 55.0,
+    "drone_spare_lift_oz": 1.94,
+    "exact_drones": 12945.45,
+    "short_with_one_fewer_g": 25.0,
+    "drones_drawn_max": 380,
+    "far_specks_max": 900,
+    "cow_lifts_s": 22.4,
+    "note": "answer = ceil((cow + harness) / spare lift per drone); the cow lifts when the summed lift passes the load; the drawn swarm is thinned out (1:1 up to 60, then log-scaled); the counter is exact"
+  },
+  "seed_search": null,
+  "render": {
+    "frames": 750,
+    "fps": 30,
+    "duration_seconds": 25.0,
+    "audio_seconds": 5.9,
+    "video_seconds": 84.0,
+    "total_seconds": 89.9,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 7.1,
+      "true_peak": -5.3
+    }
+  }
+}

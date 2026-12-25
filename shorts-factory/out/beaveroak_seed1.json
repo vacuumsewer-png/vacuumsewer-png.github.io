@@ -1,0 +1,108 @@
+{
+  "title": "Beavers vs a Giant Oak\u2026 How Many Bites Until It Falls?",
+  "description": "How many bites would you give it? \ud83d\udc47\nThis oak is 3.4 m (11 ft) thick where the beavers chew, and each bite takes out one teaspoon of wood (5 mL). For a long time the trunk hardly cares. Then it does, because the bending strength of a round trunk depends on its thickness cubed: half as thick is 8 times weaker. A storm is building too, with gusts growing from 12 to 30 m/s (27 to 67 mph). The simulation splits the last neck of wood into 120 strips of green oak, and the tree is lost once half of them have snapped. The chewing is a time-lapse that slows down near the end, the swaying and the fall run at 2x speed.\nMade by Predixel: I like that the beavers stop chewing and look up in every big gust. I wrote the tree physics and the artwork in code, nothing was filmed and no tree was harmed.\nNew How Many? every day.\n#physics #simulation #beaver",
+  "tags": [
+    "beaver",
+    "giant tree",
+    "oak tree",
+    "tree falling",
+    "how many bites",
+    "storm",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "simulation",
+    "made with code"
+  ],
+  "pinned_comment": "Is one million bites enough? \ud83e\uddab Yes, no, or your own number \ud83d\udc47",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon, nothing that could be mistaken for real people, places or events.",
+  "answer": 2661488,
+  "seed": 1,
+  "duration_seconds": 25.03,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "2,661,488",
+    "answer": 2661488,
+    "events": 72,
+    "last_count_before_reveal": 2661488,
+    "reveal_s": 23.0,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "trunk_diameter_m": 3.4,
+    "bite_ml": 5,
+    "wood_removed_m3": 13.31,
+    "neck_at_break_m": 0.551,
+    "gusts_ms": [
+      12.0,
+      16.0,
+      20.0,
+      23.0,
+      25.0,
+      27.0,
+      28.0,
+      30.0
+    ],
+    "crown_lean_peak_deg": [
+      1.23,
+      2.65,
+      4.42,
+      6.18,
+      7.67,
+      9.25,
+      11.42,
+      12.33
+    ],
+    "neck_lean_peak_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.03,
+      0.14,
+      1.02,
+      5.49
+    ],
+    "first_strip_snaps_s": 22.75,
+    "break_s": 23.003,
+    "lean_at_break_deg": 5.59,
+    "lands_s": 24.08,
+    "note": "answer = whole 5 mL bites made when half of the neck's strips have snapped"
+  },
+  "assumptions": [
+    "one bite removes 5 mL of wood (assumed), bites = volume of the gnawed ring / 5 mL",
+    "trunk 3.4 m thick at the cut, ring with a parabolic profile that opens as it gets deeper",
+    "green oak: stiffness 8.3 GPa, crushing strength 24.5 MPa, a strip snaps at 80 MPa tension (assumed)",
+    "above the cut: trunk 34 t, crown 25 t, crown sway 0.22 Hz with 10% damping (assumed)",
+    "wind drag on a 200 m2 crown with Cd 0.35, eight gusts from 12 to 30 m/s",
+    "answer = bites made when half of the neck's strips have snapped",
+    "no bites during the peak of a gust (the beavers stop)",
+    "chewing shown as a time-lapse that slows near the end, swaying and fall at 2x speed"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 751,
+    "fps": 30,
+    "duration_seconds": 25.033333333333335,
+    "audio_seconds": 8.1,
+    "video_seconds": 162.9,
+    "total_seconds": 172.1,
+    "premaster_loudness": {
+      "lufs": -14.5,
+      "lra": 6.0,
+      "true_peak": -5.4
+    }
+  }
+}
