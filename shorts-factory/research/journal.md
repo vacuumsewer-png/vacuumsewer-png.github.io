@@ -204,3 +204,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Bounce Theory "What If Bowling Balls Were Made of Glass?" 185K in 20 h: a what-if about one familiar heavy object.
 - Our side: ten approved Shorts still unpublished, buffer empty since 18 Dec. Box SUV 3D render did not finish overnight (preview sheet only).
 - Change for next builds: when a Short hits, post a follow-up episode within 24-48 h, as OddlyCoded did.
+
+## 25 Dec 2026 (daily run, 06:30 IST)
+- Tracker (25 h): Grid Loops took 3 of the top 4 (tables tumbling into place 4.85M, glossy bowling balls shattering 1.01M in 13 h). Satisfying loops with one familiar object still rule the feed.
+- Bowling balls shattering is this week's shared theme (Grid Loops, Bounce Theory x2). We stay off it: CRUSH is paused for us until the 27 Dec review and copying the trend would not be original.
+- Chaos Loop Lab "Shelf Baffles vs. Steep Funnel: Which Drains Faster?" 292K in 24 h: a one-question A vs B physics test still works.
+- Our side: Box SUV 3D render did finish (24 Dec 00:00), qa PASS, waits for QC and the 3D pause. YouTube still signed out, buffer empty since 18 Dec, 10 approved Shorts unpublished. That gap is now the biggest loss.

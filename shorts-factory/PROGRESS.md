@@ -1,3 +1,13 @@
+## Daily run (25 Dec 06:27 IST, Friday, before office hours)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended). Gmail: nothing in 24 h.
+- [x] Tracker data/2026-12-25.json, journal 25 Dec.
+- [x] YouTube: Browser pane signed out (studio redirected to accounts.google.com). No Studio work. Tab closed.
+- [x] Box SUV 3D: render finished 24 Dec, qa PASS on full and upload copy (mix warning only). Not QC inspected (3D pause, inventory cap).
+- [x] No build (inventory 16 with Box SUV, over the 14 cap).
+Next: owner signs in to YouTube (Predixel account) in the Browser pane, then the next run uploads and schedules the 10 approved Shorts.
+Status: WAITING ON USER (sign in to YouTube, Predixel account, in the Browser pane)
 ﻿## Daily run (24 Dec 05:12 IST, Thursday, before office hours)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
