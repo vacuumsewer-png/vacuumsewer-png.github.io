@@ -761,7 +761,7 @@ class Scene(ScaleScene):
             "Made by Predixel: I picked the 60% dynamo because good small dynamos sit around there, and I gave "
             "every hamster its own wheel so nobody gets squashed. No camera or sound library was used. The "
             "hamsters, the sea and every buzz are generated line by line in code.\n"
-            "New How Many? every day. Tomorrow: How many desk fans to turn a windmill?\n"
+            "New How Many? every day.\n"
             "#simulation #hamster #lighthouse")
         pinned = "Write your guess, then scrub back to the counter and see how close you got \U0001F439"
         for txt in (title, desc, pinned):

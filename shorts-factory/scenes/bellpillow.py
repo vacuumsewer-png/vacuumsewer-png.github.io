@@ -500,7 +500,7 @@ class Scene(ScaleScene):
             "involved, every pillow, brick and bell note comes out of a Python script.\n"
             "New How Many? every day.\n"
             "#simulation #satisfying #physics")
-        pinned = "Under 100 pillows or over? \U0001F514"
+        pinned = "Would 100 pillows be enough? \U0001F514"
         for txt in (title, desc, pinned):
             assert ";" not in txt and str(ANSWER) not in txt.replace("1,050", "")
         return dict(

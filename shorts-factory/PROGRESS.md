@@ -353,5 +353,6 @@ Status: WAITING ON USER (approval to post comments, blocked by auto mode)
 
 Task: owner chat 25 Dec, fix the upload stop and keep uploading
 Done: 10 approved Shorts uploaded and scheduled, 25 Dec 12:00 ET to 29 Dec 19:00 ET, times read back (IDs in PLAYBOOK)
-Next: daily run adds Related video, language, thumbnails and pins, and builds 4 more Shorts to fill 14 slots
+Done: 4 held Shorts passed QC round 3 and are scheduled, 14 in total to 1 Jan 12:00 ET
+Next: daily run adds Related video, language, thumbnails and pins, and builds a new Short for the open slot 31 Dec 19:00 ET
 Status: DONE (upload fix)

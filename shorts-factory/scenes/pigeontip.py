@@ -853,7 +853,7 @@ class Scene(ScaleScene):
             "sits still.\n"
             "Made by Predixel: I filled the base to the usual 35 gallons and counted every bird right at the rim, "
             "then wrote the birds, the hoop and every coo and thud myself in code, no clips or stock sounds.\n"
-            "New How Many? every day. Tomorrow: a new giant thing against a crowd of small ones.\n"
+            "New How Many? every day.\n"
             "#simulation #satisfying #pigeons")
         pinned = ("Under or over 400 birds? Lock it in before the base lifts \U0001F426 "
                   "Then tell us what the pigeons should try to tip over next.")
