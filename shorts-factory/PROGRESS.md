@@ -4,9 +4,9 @@ Done:
 - [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended).
 - [x] Tracker data/2026-12-25.json (48 h), journal 26 Dec.
 - [x] YouTube: Browser pane has only miniatureworldstudio2 and karthik.avcons signed in, neither opens Predixel Studio (403). Push alert sent, pane left on Google sign-in (AddSession).
-- [ ] Build SLOW WINS and one new SCALE Short (agents), qa, contact sheets, QC.
-Next: finish the two builds, QC, PLAYBOOK, commit, push.
-Status: IN PROGRESS. YouTube WAITING ON USER (sign in to the Predixel Google account in the Browser pane).
+- [x] Built KITTEN TRUCK (out/upload/kittentruck_seed1.mp4) and SLOW WINS (out/upload/slowwins_seed1.mp4), qa PASS, both QC round 2 APPROVED. PLAYBOOK rows 58, 59.
+Next: when signed in, package (ChatGPT title check + thumbnail) and schedule Brake Gap 31 Dec 19:00 ET, Kitten Truck 1 Jan 19:00 ET, Slow Wins 2 Jan 12:00 ET, then pins and Related videos for the 25 Dec batch.
+Status: DONE for builds. YouTube WAITING ON USER (sign in to the Predixel Google account in the Browser pane).
 ## Night-3D run (fired 25 Dec 22:38 IST, Friday, after office hours)
 Task: build one Short (night-3D task). 3D pause holds, so 2D.
 Done:
