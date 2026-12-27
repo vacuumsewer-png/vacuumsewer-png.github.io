@@ -1,4 +1,22 @@
-﻿## Daily run (26 Dec 05:12 IST, Saturday)
+## Daily run (27 Dec 08:00 IST, Sunday)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended).
+- [x] Tracker data/2026-12-27.json, journal 27 Dec.
+- [x] YouTube: Predixel opens under the 3rd signed-in account (authuser=2), 404 subscribers. Related videos set: Snow Roof -> Balloon Lift, Finger Ball -> Jumbo Jet, Iceberg Flip -> Balloon Lift, Rubber Train -> Umbrella Bus.
+- [x] Upload of Brake Gap blocked again: built-in file_upload refused (unattended run), Chrome fallback denied by auto mode. Nothing uploaded.
+- [ ] Building FRIDGE MAGNET and DRYER BRIDGE (2 agents).
+Next: when the builds return, update PLAYBOOK rows 60-61, commit, push. Owner: approve uploads in an attended session (Brake Gap 31 Dec 19:00 ET, Kitten Truck 1 Jan 19:00 ET, Slow Wins 2 Jan 12:00 ET).
+Status: IN PROGRESS
+## Night-3D run (scheduled 26 Dec 22:30, fired 27 Dec 07:58 IST, Sunday)
+Task: build one Short (night-3D task). 3D pause holds, so 2D. No candle recording in Voice inbox.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended). Free RAM 5.3 GB.
+- [x] SPAGHETTI TANK: scenes/spaghettitank.py, out/spaghettitank_seed1.mp4 (24.0 s), .json, contact sheet. Answer 12,615 strands. Upload copy out/upload/spaghettitank_seed1.mp4 9.07 MB. qa PASS on both, no warnings.
+- [x] QC round 2 APPROVED. PLAYBOOK row 60, decision line and log line.
+Next: daily run uploads Brake Gap, Kitten Truck and Slow Wins first. Spaghetti Tank only for a slot that would stay empty, or from 10 Jan on. Do not re-render without a new QC.
+Status: DONE
+## Daily run (26 Dec 05:12 IST, Saturday)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
 - [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended).
