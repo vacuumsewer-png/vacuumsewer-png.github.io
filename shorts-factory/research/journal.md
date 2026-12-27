@@ -222,3 +222,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Bounce Theory "shatter chain reaction" pair 116-121K in a day: shatter still sells for them, but our CRUSH review (due today) has 5 under 2K, so keep CRUSH paused for us.
 - Indonesia vs Dunia tiny-vs-giant animal ("13 cm tarsier on a polar bear's head", 400K) fits our SCALE tiny-vs-giant lane: tiny + famous giant + a visible struggle.
 - Change: next SCALE titles lead with the tiny thing and the giant thing side by side, and the giant reacts on screen at least 3 times between 5 and 15 s.
+
+## 2026-12-28
+- Board Brawl "100 Rooks vs 100 Bishops... Who Wins?" 1.17M in 12 h: big-number A vs B match-ups with a clear "who wins" still explode for others.
+- Grid Loops again +9.55M in 48 h with 4 more uploads of the same wooden-table family: one consistent daily family with small variations keeps compounding.
+- Memeland "How fast can Lightning McQueen get?" 1.68M in 46 h: speed/limit questions on a famous thing work, same logic as our "how many to move the giant".
+- Change: keep the straining-giant struggle (Jumbo Jet, Umbrella Bus) as our one daily family, and test one A vs B crowd match-up with a struggling giant in the middle.
