@@ -5,9 +5,9 @@ Done:
 - [x] Tracker data/2026-12-27.json, journal 27 Dec.
 - [x] YouTube: Predixel opens under the 3rd signed-in account (authuser=2), 404 subscribers. Related videos set: Snow Roof -> Balloon Lift, Finger Ball -> Jumbo Jet, Iceberg Flip -> Balloon Lift, Rubber Train -> Umbrella Bus.
 - [x] Upload of Brake Gap blocked again: built-in file_upload refused (unattended run), Chrome fallback denied by auto mode. Nothing uploaded.
-- [ ] Building FRIDGE MAGNET and DRYER BRIDGE (2 agents).
-Next: when the builds return, update PLAYBOOK rows 60-61, commit, push. Owner: approve uploads in an attended session (Brake Gap 31 Dec 19:00 ET, Kitten Truck 1 Jan 19:00 ET, Slow Wins 2 Jan 12:00 ET).
-Status: IN PROGRESS
+- [x] Built DRYER BRIDGE (out/upload/dryerbridge_seed1.mp4, 757) and FRIDGE MAGNET (out/upload/fridgemagnet_seed1.mp4, 2,486), both QC APPROVED round 2. PLAYBOOK rows 61, 62.
+Next: attended session uploads and schedules from 31 Dec 19:00 ET: Brake Gap, Kitten Truck, Slow Wins, Dryer Bridge, Fridge Magnet, Spaghetti Tank (lowest). Owner: approve uploads in an attended session (Brake Gap 31 Dec 19:00 ET, Kitten Truck 1 Jan 19:00 ET, Slow Wins 2 Jan 12:00 ET).
+Status: DONE for builds. Uploads WAITING ON USER (approve file uploads in an attended session).
 ## Night-3D run (scheduled 26 Dec 22:30, fired 27 Dec 07:58 IST, Sunday)
 Task: build one Short (night-3D task). 3D pause holds, so 2D. No candle recording in Voice inbox.
 Done:

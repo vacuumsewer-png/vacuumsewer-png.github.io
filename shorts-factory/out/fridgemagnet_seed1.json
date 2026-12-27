@@ -1,0 +1,145 @@
+{
+  "title": "Magnets Keep Slapping On... When Will the Motorcycle Stop Sliding?",
+  "description": "Over or under 1,000 magnets? \ud83d\udc47\nA 380 kg (838 lb) touring motorcycle is sliding down a painted steel wall, and fridge magnets are being slapped in between its steel crash bars and the wall. The trick: a magnet does not hold the bike up with its pull. Its pull only presses the bike against the wall, and friction carries the weight. So each magnet holds only friction x pull. Model: a strong ceramic fridge magnet with a 5 N pull (about 0.5 kgf, 1.1 lbf), friction 0.3 between a magnet and painted steel (assumed, same at both faces), so each magnet carries 1.5 N, and the bike weighs 3,728 N. Simplified: there is room for every magnet, each sits flat and pulls its full 5 N, the pulls just add up, and the painted steel wall and the frame are clean and dry. The slides on the way are slowed down for the camera, and a magnet that pops off is replaced in the next batch. The wall shows a sample of the magnets, the counter has every one.\nMade by Predixel: I chose friction instead of pull because that is the part almost everyone gets wrong. The wall, the bike and every clack are drawn and synthesized from plain math, with no footage, samples or stock media.\nNew How Many? every day. Tomorrow: another giant vs tiny question.\n#physics #magnets #motorcycle #simulation",
+  "tags": [
+    "fridge magnets",
+    "magnets",
+    "motorcycle",
+    "friction",
+    "how many magnets",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation",
+    "scale comparison"
+  ],
+  "pinned_comment": "Guess the number of magnets \ud83d\udc47 Closest guess gets a \u2705",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon of a motorcycle and magnets on a wall, nothing realistic that could be mistaken for a real event.",
+  "answer": 2486,
+  "seed": 1,
+  "duration_seconds": 24.07,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "2,486",
+    "answer": 2486,
+    "events": 76,
+    "last_count_before_reveal": 2393,
+    "reveal_s": 23.0,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "bike_kg": 380.0,
+    "weight_N": 3727.8,
+    "magnet_pull_N": 5.0,
+    "friction_mu": 0.3,
+    "hold_per_magnet_N": 1.5,
+    "exact_magnets": 2485.2,
+    "pack_before_reveal_pct": 96.3,
+    "magnets_drawn_max": 170,
+    "events_s": [
+      0.85,
+      2.35,
+      3.85,
+      4.75,
+      5.6,
+      6.85,
+      7.9,
+      9.05,
+      10.25,
+      11.0,
+      12.75,
+      13.8,
+      14.8,
+      15.85,
+      16.9,
+      17.8,
+      19.35,
+      20.2,
+      20.9,
+      21.55
+    ],
+    "reactions_5_to_15s_px": [
+      [
+        "slip",
+        36.5
+      ],
+      [
+        "pop",
+        22.2
+      ],
+      [
+        "tilt",
+        47.1
+      ],
+      [
+        "slip",
+        33.1
+      ],
+      [
+        "pop",
+        22.4
+      ],
+      [
+        "slip",
+        25.1
+      ],
+      [
+        "slip",
+        45.4
+      ],
+      [
+        "tilt",
+        40.4
+      ],
+      [
+        "pop",
+        19.9
+      ]
+    ],
+    "reactions_5_to_15s": 9,
+    "pops_s": [
+      4.75,
+      6.85,
+      10.25,
+      14.8,
+      17.8,
+      20.9
+    ],
+    "note": "answer = ceil(m g / (mu N)); slides slowed for the camera; magnets thinned on screen, counter exact"
+  },
+  "assumptions": [
+    "touring motorcycle 380 kg (838 lb), weight m g = 3,727.8 N (g = 9.81 m/s^2)",
+    "strong ceramic fridge magnet, pull-off force N = 5 N (about 0.5 kgf), each magnet seated flat",
+    "friction mu = 0.3 between a magnet and painted steel, assumed the same at both faces (stated simplification), the pull presses, friction holds",
+    "hold per magnet = mu x N = 1.5 N, pulls add up with no losses",
+    "magnets = 3,727.8 N / 1.5 N = 2,485.2, rounded up",
+    "the slides on the way are slowed down for the camera and are for show, not part of the math"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 722,
+    "fps": 30,
+    "duration_seconds": 24.066666666666666,
+    "audio_seconds": 4.3,
+    "video_seconds": 34.4,
+    "total_seconds": 39.2,
+    "premaster_loudness": {
+      "lufs": -14.2,
+      "lra": 7.1,
+      "true_peak": -4.6
+    }
+  }
+}

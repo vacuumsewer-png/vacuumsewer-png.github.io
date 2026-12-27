@@ -216,3 +216,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Chaos Loop Lab's A vs B drain test held (303K in 47 h). Bouncy Physics "Which Carmaker Gets Through the City After the Rain?" 178K in 2 days: a brand roster with one question.
 - Our side: 14 Shorts are scheduled to 1 Jan 12:00 ET, but the Browser pane is signed in to two other Google accounts, not Predixel's, so Brake Gap (31 Dec 19:00 ET slot), pins and Related videos wait.
 - Change for next builds: keep the A vs B and paradox questions coming (Brake Gap, Slow Wins), they are the format still growing for other sim channels.
+
+## 2026-12-27
+- Grid Loops +4.38M in 27 h (14 uploads/7d, one shape family daily); Memeland +3.83M with famous-character "how fast / can X outrun" questions (Lightning McQueen 1.09M in 25 h).
+- Bounce Theory "shatter chain reaction" pair 116-121K in a day: shatter still sells for them, but our CRUSH review (due today) has 5 under 2K, so keep CRUSH paused for us.
+- Indonesia vs Dunia tiny-vs-giant animal ("13 cm tarsier on a polar bear's head", 400K) fits our SCALE tiny-vs-giant lane: tiny + famous giant + a visible struggle.
+- Change: next SCALE titles lead with the tiny thing and the giant thing side by side, and the giant reacts on screen at least 3 times between 5 and 15 s.
