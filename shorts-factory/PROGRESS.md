@@ -1,3 +1,11 @@
+## Night-3D run (27 Dec 22:42 IST, Sunday)
+Task: build one Short (night-3D task). 3D pause holds, so 2D. No candle recording in Voice inbox.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK, 27 Dec scan read. Remote Control refused (unattended). Free RAM 6.8 GB.
+- [x] LOOP TRUCK: scenes/looptruck.py, out/looptruck_seed1.mp4 (24.9 s), .json, contact sheet. Answer 70 ft, try 5. Upload copy out/upload/looptruck_seed1.mp4 9.09 MB. qa PASS on both, no warnings.
+- [x] QC round 2 APPROVED. PLAYBOOK row 63 and log line.
+Next: an attended session uploads Brake Gap, Kitten Truck, Slow Wins, Dryer Bridge, Fridge Magnet, Loop Truck and Spaghetti Tank (Loop Truck not next to Slow Wins). Do not re-render without a new QC.
+Status: DONE for the build. Uploads WAITING ON USER (approve file uploads in an attended session).
 ## Daily run (27 Dec 08:00 IST, Sunday)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
