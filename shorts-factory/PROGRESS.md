@@ -1,3 +1,11 @@
+## Night-3D run (28 Dec 22:39 IST, Monday, after office hours)
+Task: build one Short (night-3D task). 3D pause holds, so 2D (TRIES, weekday, no candle work).
+Done:
+- [x] git pull, monetization, strategy, PLAYBOOK, 27 Dec scan read. Remote Control refused (unattended). Free RAM 1.06 GB at start, 1.85 GB before the render.
+- [x] HIPPO FLING: scenes/hippofling.py, out/hippofling_seed1.mp4 (24.1 s), .json, contact sheet. Answer 5 hippos. Upload copy out/upload/hippofling_seed1.mp4 9.04 MB. qa PASS on both, no warnings.
+- [x] QC round 2 APPROVED. PLAYBOOK row 66 and log line.
+Next: an attended session uploads the 10 waiting Shorts by Wed 30 Dec night IST, Brake Gap first for the open slot 31 Dec 19:00 ET (1 Jan 05:30 IST), then from 1 Jan 19:00 ET. Hippo Fling at least two uploads away from Loop Truck. Do not re-render without a new QC.
+Status: DONE for the build. Uploads WAITING ON USER (approve file uploads in an attended session).
 ## Daily run (28 Dec 05:12 IST, Monday, must stop by 09:15 IST office hours)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:

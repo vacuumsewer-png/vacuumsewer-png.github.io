@@ -1,0 +1,127 @@
+{
+  "title": "One More Hippo Every Throw\u2026 Can the Piano Clear the Castle? \ud83e\udd9b",
+  "description": "How many hippos will it take? Comment your number \ud83d\udc47\nA trebuchet has no engine. The only push comes from the basket falling, so every hippo that climbs in makes the arm swing harder. My favorite throw is the third one, because the piano comes right back down on the machine that threw it.\nThe wall is 60 ft tall. The first throw that carries the whole piano over it wins. The first throw is cut short because one hippo mostly drags the piano and never sends it toward the castle. A new piano is loaded after each crash, and nothing else on the machine changes between throws.\nNumbers used: 1,200 kg (2,650 lb) per hippo, 480 kg (1,060 lb) grand piano, 300 kg basket, 800 kg beam with arms of 6.0 m and 2.35 m on a pivot 5.6 m up, a 3.4 m sling and a castle face 9 m from the pivot. The piano rubs along the ground (friction 0.3) and feels air drag in flight (2.5 m\u00b2 drag area). The sling always lets go at the same angle to the beam. A piano that comes within 0.8 m of the arm smashes on it. Simplified: the pivot has no friction, the center of the basket load stays put as hippos are added, a crash does not slow the arm or damage the machine, and the bending wood, the tumbling and the flying piano parts are drawn for show.\nThe swing equations, the castle and each piano smash were built from scratch by Predixel: no footage, samples or stock media. No hippos were flung, only pianos.\n#trebuchet #physics #hippo",
+  "tags": [
+    "trebuchet",
+    "hippo",
+    "piano",
+    "castle",
+    "how many",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation"
+  ],
+  "pinned_comment": "Which piano had the worst day: the backward one, the one that hit its own launcher or the castle one? \ud83c\udfb9",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon simulation, nothing realistic.",
+  "answer": 5,
+  "seed": 1,
+  "duration_seconds": 24.1,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "5 hippos",
+    "answer": 5,
+    "reveal_s": 22.666666666666668,
+    "tries_hippos": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "outcomes": [
+      "stall",
+      "ground",
+      "arm",
+      "wall",
+      "over"
+    ],
+    "wall_ft": 60,
+    "drop_weight_kg": [
+      1500.0,
+      2700.0,
+      3900.0,
+      5100.0,
+      6300.0
+    ],
+    "release_mph": [
+      null,
+      17.7,
+      16.3,
+      32.6,
+      42.1
+    ],
+    "release_deg": [
+      null,
+      100.6,
+      39.7,
+      44.1,
+      38.0
+    ],
+    "top_of_flight_ft": [
+      0.0,
+      25.7,
+      47.2,
+      59.7,
+      66.1
+    ],
+    "lands_or_hits_x_m": [
+      null,
+      -12.1,
+      3.53,
+      8.4,
+      null
+    ],
+    "closest_to_beam_m": [
+      null,
+      3.58,
+      0.8,
+      4.19,
+      4.71
+    ],
+    "hit_height_ft": 57.8,
+    "clearance_center_over_wall_ft": 5.16,
+    "hits_at_s": [
+      null,
+      7.4,
+      12.99,
+      18.07,
+      null
+    ],
+    "cuts_at_s": [
+      2.33,
+      7.97,
+      13.83,
+      18.8
+    ],
+    "note": "answer = first number of hippos whose throw carries the center of the piano at least 0.8 m over the wall"
+  },
+  "assumptions": [
+    "pivot 5.6 m, long arm 6.0 m, short arm 2.35 m, sling 3.4 m, basket hangs 1.8 m, beam 800 kg, basket 300 kg",
+    "hippo 1200 kg each, piano 480 kg, friction 0.3, drag area 2.5 m2, air 1.2 kg/m3",
+    "sling opens 22 deg short of lining up with the beam",
+    "wall face 9 m from the pivot, 60 ft = 18.29 m tall, 3 m thick, piano needs 0.8 m under its center",
+    "a piano within 0.8 m of the beam smashes on it, the kick to the beam is left out",
+    "frictionless pivot, fixed basket center of mass, spin after release and break-up are drawn"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 723,
+    "fps": 30,
+    "duration_seconds": 24.1,
+    "audio_seconds": 8.4,
+    "video_seconds": 70.4,
+    "total_seconds": 79.0,
+    "premaster_loudness": {
+      "lufs": -14.1,
+      "lra": 5.1,
+      "true_peak": -3.3
+    }
+  }
+}
