@@ -1,3 +1,13 @@
+## Daily run (28 Dec 05:12 IST, Monday, must stop by 09:15 IST office hours)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PROGRESS, PLAYBOOK read. Remote Control refused (unattended).
+- [x] Tracker data/2026-12-27.json, journal 28 Dec (pushed).
+- [x] Studio opens on Predixel. Upload of Brake Gap refused again: built-in file_upload not available in an unattended run. Buffer ends 1 Jan 12:00 ET.
+- [x] Related video loop: Balloon Lift -> Jumbo Jet (already), Jumbo Jet -> Umbrella Bus (was None), Umbrella Bus -> Balloon Lift (was Jumbo Jet). Read back after reload. Browser tab closed.
+- [x] Built SNOWBALL HILL (out/upload/snowballhill_seed1.mp4, 1,511) and FLOOD DOOR (out/upload/flooddoor_seed1.mp4, 300), both QC APPROVED round 2. PLAYBOOK rows 64, 65 and log line.
+Next: attended session uploads and schedules from 1 Jan 19:00 ET: Brake Gap, Kitten Truck, Slow Wins, Dryer Bridge, Fridge Magnet, Loop Truck, Snowball Hill, Flood Door (not on neighbouring days), Spaghetti Tank lowest. Fill TOMORROW_PLACEHOLDER in new descriptions.
+Status: DONE for builds. Uploads WAITING ON USER (approve file uploads in an attended session).
 ## Night-3D run (27 Dec 22:42 IST, Sunday)
 Task: build one Short (night-3D task). 3D pause holds, so 2D. No candle recording in Voice inbox.
 Done:
