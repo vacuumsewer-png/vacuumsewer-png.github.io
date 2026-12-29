@@ -1,0 +1,86 @@
+{
+  "title": "A Train, Icy Rails and One Snowman. Does It Stop in Time?",
+  "description": "Stop or smash? Call it before the second patch of ice \ud83d\udc47\nA train doing 40 mph (64 km/h) slams on its emergency brakes with a snowman on the track 656 feet (200 m) ahead. Steel wheels on snowy steel rails have very little grip, and four icy stretches cut that grip roughly in half. In this model every wheel brakes, so the train's weight cancels out: slowing down depends on grip and gravity, not on how heavy the train is. Grip is 0.088 on snow and 0.045 on ice, plus a little rolling resistance. With steady grip, stopping distance grows with the square of the speed, so twice the speed needs four times the room.\nMade by Predixel: I picked the starting gap to make it close and let the math decide the rest. The snowman's hat was my favorite thing to animate. The scene and every squeal and horn blast are written in code, with no filmed or borrowed clips. The wobbling and the jumping snowman are for show.\nTomorrow there is another physics question to call.\n#physics #train #simulation",
+  "tags": [
+    "train",
+    "snowman",
+    "train braking",
+    "stopping distance",
+    "icy rails",
+    "physics",
+    "physics simulation",
+    "will it stop",
+    "prediction",
+    "friction",
+    "simulation",
+    "winter"
+  ],
+  "pinned_comment": "Be honest, did you trust the brakes or feel sorry for the snowman? \u26c4",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon train and snowman, nothing realistic that could be mistaken for real people, places or events.",
+  "answer": "yes, 15 inches short",
+  "seed": 1,
+  "duration_seconds": 24.23,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "STOPS 15 IN SHORT",
+    "answer": "15 inches short",
+    "reveal_s": 22.195,
+    "start_gap_ft": 656.5,
+    "start_speed_mph": 40.0,
+    "stopping_distance_ft": 655.2,
+    "gap_left_m": 0.385,
+    "ice_hits": [
+      {
+        "t": 4.76,
+        "gap_ft": 410.1,
+        "mph_in": 30.6,
+        "mph_out": 29.3
+      },
+      {
+        "t": 9.1,
+        "gap_ft": 236.2,
+        "mph_in": 23.2,
+        "mph_out": 22.0
+      },
+      {
+        "t": 12.8,
+        "gap_ft": 124.7,
+        "mph_in": 17.1,
+        "mph_out": 16.1
+      },
+      {
+        "t": 16.72,
+        "gap_ft": 44.3,
+        "mph_in": 10.2,
+        "mph_out": 9.7
+      }
+    ],
+    "note": "grip 0.088 on snow, 0.045 on ice, all wheels braked, the train's weight cancels out"
+  },
+  "assumptions": [
+    "40 mph (17.88 m/s) and 200.10 m to the snowman on frame 0, brakes already fully on",
+    "all wheels braked: a = grip x g + 0.015 + 0.0003 v (m/s2), the train's weight cancels out",
+    "grip 0.088 on snowy rail, 0.045 on ice (assumed, slippery end of the steel-on-steel range)",
+    "icy stretches at [(410, 354), (236, 197), (125, 102), (44, 36)] ft from the snowman",
+    "stopping distance 655.2 ft, 0.385 m left. The start gap was chosen by the author, the stopping distance is computed",
+    "train size, fishtail, snowman jumps and spray are display only"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 727,
+    "fps": 30,
+    "duration_seconds": 24.233333333333334,
+    "audio_seconds": 20.9,
+    "video_seconds": 125.1,
+    "total_seconds": 146.1,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 5.9,
+      "true_peak": -4.8
+    }
+  }
+}

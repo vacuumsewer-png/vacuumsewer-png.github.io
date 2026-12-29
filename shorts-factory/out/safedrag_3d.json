@@ -1,0 +1,64 @@
+{
+  "title": "How Many Soda Bottles to Drag a 200 kg Safe?",
+  "description": "More or less than 100 bottles? 👇\nA 200 kg steel safe stands on a concrete dock. A rope runs from the safe over a pulley to a 15 kg steel tub hanging off the edge. 2-liter soda bottles (2.1 kg each, soda plus bottle) drop into the tub, faster and faster.\nThe safe will not budge until the hanging weight beats static friction: 0.6 x its weight, so 120 kg of pull. Steel on concrete was measured at 0.57 to 0.70 (Rabbat and Russell, ASCE 1985), so we used 0.6. Once it slides, friction drops and it speeds up.\nEvery bottle is a real rigid body in a Blender physics simulation and lands where the physics puts it. Only bottles resting in the tub count toward the pull. The jolt of a bottle landing is not counted, only the weight at rest. When the tub hits the floor the rope goes slack and the safe coasts to a stop on friction alone.\nMade by Predixel: I picked the safe, the bottles and how fast they fall, the physics decides the rest. No footage, samples or stock media.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "friction",
+    "safe",
+    "soda bottles",
+    "pulley",
+    "how many",
+    "blender",
+    "3d",
+    "satisfying",
+    "made with code",
+    "static friction"
+  ],
+  "pinned_comment": "More or less than 100 soda bottles to drag the safe? Comment your guess 👇",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of bottles, a tub and a safe. It is not realistic footage of people, places or events.",
+  "family": "SCALE",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 25.467,
+  "answer": 51,
+  "drama": {
+    "answer_bottles": 51,
+    "by_formula": 51,
+    "safe_kg": 200.0,
+    "mu_s": 0.6,
+    "mu_k": 0.45,
+    "tub_kg": 15.0,
+    "bottle_kg": 2.1,
+    "friction_kg": 120.0,
+    "cross_s": 22.467,
+    "land_s": 23.4,
+    "reveal_s": 22.767,
+    "in_tub_at_s": {
+      "5": 6,
+      "10": 14,
+      "15": 25,
+      "20": 39,
+      "22": 48,
+      "23": 54
+    },
+    "landing_sounds": 108,
+    "rule": "settled bottles (inside the tub wall, below the rim, under 0.5 m/s) on the first frame their weight plus the 15 kg tub beats static friction (0.6 x 200 kg). Impact pulls of falling bottles are not counted"
+  },
+  "on_screen": {
+    "question": "HOW MANY SODA BOTTLES TO DRAG THE SAFE?",
+    "counter": "IN THE TUB: n",
+    "physics_note": "FRICTION HOLDS 0.6 x ITS WEIGHT"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 bottles 64 frames 764 pre 45 render 1\ntotal 631.4s  mean 0.77s/frame  max 2.52s  rendered 764",
+    "post_audio_seconds": 3.3,
+    "post_video_seconds": 47.8,
+    "loudness": {
+      "lufs": -14.9,
+      "lra": 8.6,
+      "true_peak": -1.6
+    }
+  }
+}

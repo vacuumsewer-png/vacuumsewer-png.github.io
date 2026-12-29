@@ -1,0 +1,2 @@
+engine BLENDER_EEVEE_NEXT samples 16 pieces 73 frames 780 render 1
+total 2018.8s  mean 2.50s/frame  max 6.17s  rendered 780

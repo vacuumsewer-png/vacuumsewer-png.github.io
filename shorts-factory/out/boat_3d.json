@@ -1,0 +1,62 @@
+{
+  "title": "How Many 31 kg Boulders Sink a Rowboat?",
+  "description": "Comment your number 👇\nA 3.2 m wooden rowboat (40 kg) sits on a calm lake. 31 kg granite boulders drop into it, faster and faster.\nThe boat sinks lower as the load rises. It swamps when the water it pushes aside at the gunwale (546 kg of water, Archimedes' law) is no longer enough for the boulders and the boat together.\nEvery boulder is a real rigid body in a Blender physics simulation and lands where the physics puts it. Only boulders resting inside the hull count. Real rowboats swamp sooner, because waves and sloshing water are not modelled.\nMade by Predixel: I picked the boat, the rocks and the lake, the physics decides the rest. No footage, samples or stock media. A new How Many? test every day.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "boat",
+    "rowboat",
+    "buoyancy",
+    "boulder",
+    "how many",
+    "blender",
+    "3d",
+    "satisfying",
+    "made with code",
+    "engineering"
+  ],
+  "pinned_comment": "How many boulders did you guess before the boat swamped? Comment your number 👇 A new How Many? test every day.",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of a rowboat, boulders and a lake. It is not realistic footage of people, places or events.",
+  "family": "SCALE",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 25.5,
+  "answer": 17,
+  "drama": {
+    "answer_boulders": 17,
+    "by_formula": 17,
+    "boulder_kg": 31.03,
+    "boat_kg": 40.0,
+    "displacement_at_swamp_kg": 546.0,
+    "payload_kg": 506.0,
+    "draft_at_swamp_mm": 412.6,
+    "cross_s": 22.867,
+    "land_s": 23.267,
+    "reveal_s": 23.167,
+    "in_boat_at_s": {
+      "5": 2,
+      "10": 5,
+      "15": 9,
+      "20": 14,
+      "21": 14
+    },
+    "landing_sounds": 19,
+    "rule": "boulders resting inside the hull (under 0.45 m/s) on the first frame boat mass plus their weight passes the water displaced at the gunwale (rho x length x beam x block coefficient x depth). Splashes are not counted"
+  },
+  "on_screen": {
+    "question": "HOW MANY ROCKS SINK THIS BOAT?",
+    "counter": "IN THE BOAT: n",
+    "physics_note": "WATER COMES IN OVER THE GUNWALE"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 boulders 20 frames 765 pre 45 render 1\ntotal 583.1s  mean 0.75s/frame  max 7.23s  rendered 765",
+    "post_audio_seconds": 3.6,
+    "post_video_seconds": 117.9,
+    "loudness": {
+      "lufs": -14.5,
+      "lra": 12.2,
+      "true_peak": -1.7
+    }
+  }
+}

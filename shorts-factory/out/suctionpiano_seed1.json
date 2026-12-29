@@ -1,0 +1,71 @@
+{
+  "title": "Will One More Suction Cup Finally Lift This Grand Piano?",
+  "description": "Higher or lower than 20 cups? Lock in your number before the piano moves \ud83d\udc47\nA concert grand stands on stage under a crane. Suction cups come down on their own hoses and slap onto the closed lid, one at a time. A pump draws the air out of each one, the crane scale climbs, the keys start to rattle, and the piano stays on the boards until the cups together out-pull its weight.\nThe physics is air pressure times area. Assumptions: a 1,060 lb (480 kg) concert grand, cups 3.15 in (8 cm) across, 80% of a full vacuum (about 11.8 psi, 81 kPa, at sea level), perfect seals, a smooth lid strong enough to carry the load, a straight vertical pull and no safety factor. Each cup then pulls about 92 lb (407 N). The piano needs 11.57 cups, so it takes 12. With 11 it is still about 52 lb (24 kg) short. The cups are drawn larger than life. Real lifting needs a big safety margin, and real pianos are not moved by the lid.\nMade by Predixel: I picked the concert grand, the palm-size cups and the 80% vacuum. A coded 2D animation of a physics calculation. No footage, samples or stock media.\n#physics #simulation #satisfying",
+  "tags": [
+    "suction cups",
+    "grand piano",
+    "air pressure",
+    "vacuum",
+    "how many suction cups",
+    "lifting a piano",
+    "crane",
+    "vacuum lifter",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation"
+  ],
+  "pinned_comment": "Higher or lower than 20 suction cups? \ud83d\udc47 And what should the cups try to lift next?",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon piano, crane scale and suction cups; nothing realistic that could be mistaken for real people, places or events.",
+  "answer": 12,
+  "seed": 1,
+  "duration_seconds": 24.2,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "12",
+    "answer": 12,
+    "events": 14,
+    "last_count_before_reveal": "not shown (the dial shows pull, never a cup count)",
+    "reveal_s": 22.4,
+    "first_counts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "piano_lb": 1060.0,
+    "piano_n": 4715,
+    "cup_d_cm": 8.0,
+    "vacuum_share": 0.8,
+    "pull_per_cup_n": 407.5,
+    "pull_per_cup_lb": 91.6,
+    "exact_cups": 11.572,
+    "lb_with_one_fewer": 1008,
+    "short_with_one_fewer_lb": 52,
+    "note": "answer = ceil(weight / (vacuum x area)); the lift starts when the summed pull passes the weight"
+  },
+  "seed_search": null,
+  "render": {
+    "frames": 726,
+    "fps": 30,
+    "duration_seconds": 24.2,
+    "audio_seconds": 6.0,
+    "video_seconds": 52.2,
+    "total_seconds": 58.2,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 9.8,
+      "true_peak": -4.0
+    }
+  }
+}

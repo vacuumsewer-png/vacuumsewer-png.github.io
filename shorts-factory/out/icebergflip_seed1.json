@@ -1,0 +1,78 @@
+{
+  "title": "One Penguin Too Many Flips This Iceberg\u2026 Which One? \ud83d\udc27",
+  "description": "Guess the penguin that tips it: before 100 or after 100? \ud83d\udc47\nMost of an iceberg hides under water, and a tall one is only just stable. This one weighs about 359 metric tons. Each emperor penguin weighs 30 kg (66 lb) and they all want the same edge. As the berg leans they scramble back, then crowd the edge again. The further it leans the harder the water pushes back. Once the edge dips under, that push grows more slowly, and soon it cannot keep up with the crowd. Then no lean balances and the ice rolls. For every lean I solve how deep the drawn shape floats (ice 900, sea water 1,025 kg per cubic meter). The answer is the first crowd too heavy to come to rest on that edge. Every penguin you see is counted, and time runs faster than real life.\nMade by Predixel: real icebergs do roll over, usually with no penguin to blame. Sea, ice and squawks are all original here, with no camera and no borrowed sound.\nNew How Many? every day.\n#simulation #penguin #physics",
+  "tags": [
+    "iceberg",
+    "penguin",
+    "iceberg flip",
+    "how many penguins",
+    "buoyancy",
+    "stability",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation"
+  ],
+  "pinned_comment": "Which penguin would you blame? Drop its number \ud83d\udc27",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon of an iceberg and penguins, nothing realistic that could be mistaken for real animals or events.",
+  "answer": 149,
+  "seed": 1,
+  "duration_seconds": 24.03,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "149",
+    "answer": 149,
+    "events": 28,
+    "reveal_s": 22.333333333333332,
+    "last_penguin_lands_s": 20.97,
+    "ice_tonnes": 358.7,
+    "penguin_kg": 30.0,
+    "ice_density": 900.0,
+    "sea_density": 1025.0,
+    "depth_m": 8.0,
+    "resting_lean_deg": {
+      "37": 5.75,
+      "74": 10.5,
+      "111": 13.75,
+      "148": 16.75
+    },
+    "edge_under_at_deg": 14.75,
+    "lean_range_5_to_15s": [
+      -1.69,
+      14.75
+    ],
+    "playback_speed": [
+      11.0,
+      50.0,
+      22.0
+    ],
+    "note": "answer = first count with no balancing lean for the drawn outline, every penguin is drawn"
+  },
+  "assumptions": [
+    "iceberg outline about 6.5 m wide and 8 m tall, 8 m deep, 49.8 m2 x 8 m x 900 kg/m3 = 359 t",
+    "emperor penguin 30 kg, center of mass 0.45 m above the snow, huddle of 8 per m2 from the right edge",
+    "sea water 1,025 kg/m3, calm water, penguins keep their grip on the leaning snow",
+    "answer = first count for which no lean balances (weights x lever against buoyancy x lever)",
+    "motion: same model in time, 1.5x inertia for the water that moves along, linear damping, sped up"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 721,
+    "fps": 30,
+    "duration_seconds": 24.033333333333335,
+    "audio_seconds": 3.6,
+    "video_seconds": 280.9,
+    "total_seconds": 285.0,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 7.1,
+      "true_peak": -4.1
+    }
+  }
+}

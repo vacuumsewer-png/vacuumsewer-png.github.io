@@ -1,0 +1,72 @@
+{
+  "title": "Each Book Sticks Out a Little More… How Many Until It Falls?",
+  "description": "Comment your number 👇\nGiant 48 cm books, 2.4 kg each, stacked so every book sticks out 2.5 cm further than the one below. The tower leans more with every book.\nEvery book is a real rigid body in a Blender physics simulation and nothing is scripted to fall: the tower comes down when the balance point of the books above passes the edge of the bottom book. The count is measured from the simulation, and simple statics predicts the same number.\nMade by Predixel: I picked the overhang, the physics decides when it tips. No footage, samples or stock media.\n#simulation #physics #satisfying",
+  "tags": [
+    "simulation",
+    "physics",
+    "leaning tower",
+    "books",
+    "center of mass",
+    "blender",
+    "3d",
+    "how many",
+    "satisfying",
+    "balance",
+    "made with code",
+    "oddly satisfying"
+  ],
+  "pinned_comment": "Comment your number 👇 How many books until the leaning tower fell?",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly animated 3D simulation of a stack of books; not realistic footage of people, places or events.",
+  "family": "SCALE",
+  "format": "3D (Blender 4.5 EEVEE)",
+  "duration_seconds": 25.0,
+  "answer": 20,
+  "drama": {
+    "answer_books": 20,
+    "statics_prediction": 20,
+    "start_stack": 7,
+    "offset_cm": 2.46,
+    "book_m": [
+      0.48,
+      0.34,
+      0.08
+    ],
+    "release_frames": [
+      8,
+      81,
+      148,
+      212,
+      271,
+      327,
+      378,
+      427,
+      472,
+      515,
+      554,
+      591,
+      626
+    ],
+    "collapse_frame": 658,
+    "collapse_s": 21.9,
+    "reveal_s": 22.6,
+    "landing_sounds": 10,
+    "rule": "books let go when any released book first tilts more than 8 degrees"
+  },
+  "on_screen": {
+    "question": "HOW MANY BOOKS UNTIL IT FALLS?",
+    "counter": "BOOKS: n",
+    "physics_note": "Its balance point passed the bottom book's edge"
+  },
+  "render": {
+    "blender": "engine BLENDER_EEVEE_NEXT samples 16 books 22 frames 750 render 1\ntotal 679.7s  mean 0.90s/frame  max 2.99s",
+    "post_audio_seconds": 3.0,
+    "post_video_seconds": 112.6,
+    "loudness": {
+      "lufs": -14.1,
+      "lra": 6.1,
+      "true_peak": -1.8
+    }
+  }
+}

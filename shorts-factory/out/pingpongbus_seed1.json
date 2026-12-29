@@ -1,0 +1,100 @@
+{
+  "title": "How Many Ping Pong Balls to Fill a School Bus? \ud83d\ude8c",
+  "description": "Comment your number \ud83d\udc47\nPing pong balls pour from a hopper through a hatch in the roof of a school bus, one at a time at first, then in bigger and bigger batches. The counter shows every ball inside.\nThe physics: a full-size school bus is about 2.3 m wide, 1.9 m high and 10.5 m long inside (45.9 m\u00b3); we take off 10% for the seats, wheel wells and driver area, leaving 41.3 m\u00b3. A regulation ball is 40 mm across (33.5 cm\u00b3). Poured spheres never fill a space completely: they settle at random close packing and fill only about 64% of it, the rest is gaps. So the answer is 41.3 m\u00b3 x 0.64 / 33.5 cm\u00b3. The heap in the bus holds exactly the counted balls at every moment. The kid, the basketball and the car show the real size.\nMade by Predixel: a coded 2D physics simulation. No footage, samples or stock media.\n#simulation #satisfying #physics",
+  "tags": [
+    "ping pong balls",
+    "table tennis balls",
+    "school bus",
+    "how many balls",
+    "fill a bus",
+    "random close packing",
+    "sphere packing",
+    "volume",
+    "scale",
+    "physics simulation",
+    "exponential growth",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation",
+    "physics"
+  ],
+  "pinned_comment": "Comment your number \ud83d\udc47 How many ping pong balls fill a school bus?",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon bus, balls, a kid and a car; nothing realistic that could be mistaken for real people, places or events.",
+  "seed": 1,
+  "duration_seconds": 25.0,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "788,705",
+    "answer": 788705,
+    "events": 70,
+    "last_count_before_reveal": 715795,
+    "reveal_s": 22.2,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ball_d_mm": 40.0,
+    "interior_m": [
+      2.3,
+      1.9,
+      10.5
+    ],
+    "interior_m3": 45.88,
+    "seat_allowance": 0.1,
+    "free_m3": 41.3,
+    "packing": 0.64,
+    "ball_cm3": 33.51,
+    "visible_part_full_s": 21.59,
+    "note": "answer = round(2.3*1.9*10.5 * 0.9 * 0.64 / (pi/6 * 0.04^3))"
+  },
+  "seed_search": {
+    "seeds_scored": 50,
+    "seconds": 0.9,
+    "top5": [
+      {
+        "seed": 1,
+        "score": 1.0
+      },
+      {
+        "seed": 2,
+        "score": 1.0
+      },
+      {
+        "seed": 3,
+        "score": 1.0
+      },
+      {
+        "seed": 4,
+        "score": 1.0
+      },
+      {
+        "seed": 5,
+        "score": 1.0
+      }
+    ]
+  },
+  "render": {
+    "frames": 750,
+    "fps": 30,
+    "duration_seconds": 25.0,
+    "audio_seconds": 6.0,
+    "video_seconds": 85.0,
+    "total_seconds": 91.9,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 9.8,
+      "true_peak": -3.9
+    }
+  }
+}

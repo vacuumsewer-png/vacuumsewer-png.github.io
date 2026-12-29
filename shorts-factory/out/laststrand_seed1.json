@@ -1,0 +1,103 @@
+{
+  "title": "A Sharp Edge Saws Through This Anchor Rope, Swing by Swing",
+  "description": "Comment the swing you think snaps it \ud83d\udc47\nA 900 kg (1,980 lb) ship anchor swings on an old 20-strand rope from a harbor crane. Where the rope leaves the crane it rubs over the sharp edge of a steel bracket, and every swing saws through a little more of it. Each strand holds about 1.2 kN. The pull on a swinging rope is highest at the bottom of the swing, because the rope has to hold the anchor's weight and also bend its path into a circle: T = m (g + v\u00b2/L), where L is the 3.5 m from the crane to the anchor's center. Here that is about 11.5 kN at the bottom against 8.8 kN hanging still. The rope's strength on screen drops by 1.2 kN with every strand the edge cuts. The rope fails on the first swing where that peak pull is more than the strands that are left can hold.\nMade by Predixel: ropes usually fail where they rub or bend, not in the middle, so I put the fight right at the edge. Every swing, cut and splash is computed in code, no camera, samples or stock clips.\nNew physics question every day.\n#simulation #physics #anchor",
+  "tags": [
+    "anchor",
+    "rope",
+    "rope snap",
+    "which swing",
+    "pendulum",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code",
+    "simulation",
+    "tension"
+  ],
+  "pinned_comment": "Which swing snaps it? Lock in your number before the first strand goes \u2693",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D animation of a cartoon crane, rope and anchor, nothing realistic that could be mistaken for real people, places or events.",
+  "answer": 12,
+  "seed": 1,
+  "duration_seconds": 24.63,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "SWING 12",
+    "answer": 12,
+    "reveal_s": 21.83,
+    "snap_tension_kN": 11.07,
+    "strands_left_at_snap": 9,
+    "holding_capacity_at_snap_kN": 10.8,
+    "cut_times_s": [
+      1.87,
+      3.91,
+      5.92,
+      7.92,
+      9.91,
+      11.89,
+      13.88,
+      15.86,
+      17.85,
+      19.84,
+      21.83
+    ],
+    "swing_starts_s": [
+      -0.35,
+      1.56,
+      3.48,
+      5.39,
+      7.3,
+      9.22,
+      11.13,
+      13.04,
+      14.96,
+      16.87,
+      18.78,
+      20.69
+    ],
+    "peak_pull_per_bottom_kN": [
+      11.51,
+      11.5,
+      11.49,
+      11.48,
+      11.47,
+      11.46,
+      11.45,
+      11.44,
+      11.43,
+      11.43,
+      11.42,
+      11.41
+    ],
+    "friction_work_J": 1045.0,
+    "fall_to_sea_s": 0.69,
+    "note": "snaps on the first swing whose pull is more than strands left x 1.2 kN; one strand sawn per 95 J of edge friction work (0.4 x pull x 2 cm per radian)"
+  },
+  "assumptions": [
+    "anchor 900 kg, pivot to center of mass 3.5 m, released at 32 degrees, 0.35 s before the clip starts",
+    "air drag 0.5 x 1.225 kg/m3 x Cd 1.1 x 0.9 m2 x v^2, pendulum integrated at 2,400 steps per second",
+    "rope pull T = m (g cos(theta) + L omega^2), about 8.8 kN hanging still, about 11.5 kN at the bottom",
+    "20 strands, each breaks at 1.2 kN, rope snaps when T > strands left x 1.2 kN",
+    "edge friction work = 0.4 x T x 2 cm of rope slip per radian of swing, 95 J saws through one strand",
+    "snapped on swing 12 at 11.07 kN with 9 strands left (10.8 kN)",
+    "rope stretch drawn as 6% of its length at full load (display only)"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 739,
+    "fps": 30,
+    "duration_seconds": 24.633333333333333,
+    "audio_seconds": 5.9,
+    "video_seconds": 72.0,
+    "total_seconds": 77.9,
+    "premaster_loudness": {
+      "lufs": -14.1,
+      "lra": 6.7,
+      "true_peak": -3.3
+    }
+  }
+}

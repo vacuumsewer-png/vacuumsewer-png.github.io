@@ -1,0 +1,87 @@
+{
+  "title": "One Finger vs a 3-Ton Wrecking Ball\u2026 When Does It Hit?",
+  "description": "Comment your number before the ball gets there \ud83d\udc47\nOne push is 50 N (about 11 lbf) for two seconds, and the first one swings this 3,000 kg (6,600 lb) ball only about 5 cm (2 in). The trick is timing: the ball hangs on a 25 m (82 ft) cable and takes about 10 seconds per swing, and every push lands just as it starts to move away. The swings add up. This is resonance, the same way you get a playground swing going. The simulation lets each swing lose 1% to friction, and the glass stands 91 cm (3 ft) from the resting ball. In this model the pane is very fragile and counts as broken at the first touch. Playback is a time-lapse.\nMade by Predixel: my favorite part is the worker having to back away from their own pushes. I coded the pendulum and drew every frame in Python, no filmed footage.\nNew How Many? every day.\n#physics #simulation #satisfying",
+  "tags": [
+    "wrecking ball",
+    "resonance",
+    "pendulum",
+    "one finger",
+    "how many pushes",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "glass break",
+    "simulation",
+    "made with code"
+  ],
+  "pinned_comment": "Under or over 50 pushes? \ud83d\udc47",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon, nothing that could be mistaken for real people, places or events.",
+  "answer": 34,
+  "seed": 1,
+  "duration_seconds": 24.33,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "34",
+    "answer": 34,
+    "events": 34,
+    "last_count_before_reveal": 34,
+    "reveal_s": 23.0,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ball_kg": 3000.0,
+    "ball_radius_m": 0.45,
+    "cable_m": 25.0,
+    "period_s": 10.03,
+    "push_n": 50.0,
+    "push_s": 2.0,
+    "swing_kept": 0.99,
+    "gap_m": 0.91,
+    "real_time_to_contact_s": 328.6,
+    "contact_speed_ms": 0.065,
+    "first_peaks_m": [
+      0.0497,
+      0.0881,
+      0.123
+    ],
+    "last_peaks_m": [
+      0.852,
+      0.8735,
+      0.8948
+    ],
+    "note": "pendulum integrated at 1 ms, answer = pushes made when the ball's edge reaches the glass"
+  },
+  "assumptions": [
+    "solid steel ball 3,000 kg at 7,850 kg/m3, radius 0.450 m, on a 25 m cable (point pendulum)",
+    "one push = constant 50 N for 2 s, starting as the ball turns at the worker's side",
+    "each full swing keeps 99% of its size (assumed air and cable losses)",
+    "glass 0.91 m beyond the ball's resting edge, modeled as very fragile: it counts as broken at the first touch",
+    "contact after 329 s of real time, shown as a time-lapse"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 730,
+    "fps": 30,
+    "duration_seconds": 24.333333333333332,
+    "audio_seconds": 5.7,
+    "video_seconds": 93.8,
+    "total_seconds": 99.5,
+    "premaster_loudness": {
+      "lufs": -14.1,
+      "lra": 12.0,
+      "true_peak": -2.7
+    }
+  }
+}

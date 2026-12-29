@@ -1,0 +1,128 @@
+{
+  "title": "How Many Snowflakes Until the Barn Roof Caves In?",
+  "description": "How many snowflakes does it take? Comment your number \ud83d\udc47\nThis old barn roof stands on 2x6 rafters (38 x 140 mm) set 24 inches (0.61 m) apart, each 4.3 m (14 ft) long at an 8/12 pitch. Each rafter is a simply supported beam: the snow on it makes a bending moment M = w L\u00b2 / 8, and the roof caves in when the bending stress reaches 30 MPa, the strength of old, weathered wood. Settled snow weighs 180 kg per cubic meter and one snowflake weighs about 3 mg. The wind drops 10% more snow on the leeward side. A slab of snow slides off when its downhill pull beats its grip on the roof, and in this model, each slide leaves an icy edge that grips 1.3 times harder next time. When the stress passes 55%, 68% and 82% of the strength, a knot cracks and the rafter loses 5% of its section. The rafters are springs with mass, so they bounce when a slab lets go. The counter counts every flake that landed on the 12 m (40 ft) roof, slid snow included. The drawn flakes are only a sample, the snowfall is a time-lapse and the sag is drawn 6 times larger.\nMade by Predixel: my favorite part is the roof bouncing back after each slide, it looks like it is catching its breath. I wrote the physics and drew everything in code, no footage, samples or stock media. The barn is empty, nobody was inside.\nNew How Many? every day.\n#physics #simulation #snow #barn #howmany",
+  "tags": [
+    "snow",
+    "snowflakes",
+    "barn",
+    "roof collapse",
+    "snow load",
+    "how many",
+    "winter",
+    "physics",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "simulation",
+    "made with code"
+  ],
+  "pinned_comment": "Over or under 10 billion snowflakes? \u2744\ufe0f Comment your guess \ud83d\udc47",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon, nothing that could be mistaken for real people, places or events.",
+  "answer": 12200865158,
+  "seed": 1,
+  "duration_seconds": 24.1,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "12,200,865,158",
+    "answer": 12200865158,
+    "events": 72,
+    "last_count_before_reveal": 12180294061,
+    "reveal_s": 23.0,
+    "first_counts": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      14,
+      22
+    ],
+    "rafter": "2x6 (38 x 140 mm) every 0.61 m, 4.3 m span, 8/12 pitch",
+    "mor_mpa": 30,
+    "snow_density": 180.0,
+    "flake_mg": 3,
+    "calibrated_rate_kg_m2_s": 6.904,
+    "slides": [
+      [
+        2.14,
+        "L"
+      ],
+      [
+        6.71,
+        "R"
+      ],
+      [
+        11.26,
+        "L"
+      ],
+      [
+        15.4,
+        "R"
+      ],
+      [
+        19.36,
+        "L"
+      ]
+    ],
+    "cracks": [
+      [
+        6.24,
+        "R"
+      ],
+      [
+        14.16,
+        "R"
+      ],
+      [
+        16.91,
+        "L"
+      ],
+      [
+        19.26,
+        "L"
+      ],
+      [
+        21.03,
+        "R"
+      ]
+    ],
+    "fail_side": "R",
+    "depth_at_fail_m": [
+      0.873,
+      1.342
+    ],
+    "sag_at_fail_mm": 99.2,
+    "rafter_load_lb": 1600,
+    "note": "answer = every 3 mg flake that landed on the roof (slid snow included) when a rafter breaks"
+  },
+  "assumptions": [
+    "rafters 2x6 (38 x 140 mm) every 0.61 m, 4.3 m between wall and ridge, 8/12 pitch, simply supported",
+    "old weathered timber: E 9 GPa, bending strength 30 MPa, roof boards and shingles 350 Pa (assumed)",
+    "settled snow 180 kg/m3, one snowflake 3 mg, leeward side +10% snow, windward -10%",
+    "0.5 m of snow already on the roof at the start (counted)",
+    "a slab slides when rho g d (sin a - mu cos a) > grip, mu 0.5, grip 141 / 200 Pa, x1.3 after each slide",
+    "a slide carries off 38% of that side's snow",
+    "knot cracks at 55%, 68% and 82% of the strength remove 5% of the section each",
+    "answer = flakes landed on both roof sides (12 m barn, slid snow included) when a rafter breaks",
+    "time-lapse snowfall, rafter ringing at 2.2 Hz (video clock), sag drawn 6x"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 723,
+    "fps": 30,
+    "duration_seconds": 24.1,
+    "audio_seconds": 7.1,
+    "video_seconds": 233.0,
+    "total_seconds": 241.9,
+    "premaster_loudness": {
+      "lufs": -14.5,
+      "lra": 5.1,
+      "true_peak": -4.8
+    }
+  }
+}
