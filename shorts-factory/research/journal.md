@@ -228,3 +228,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Grid Loops again +9.55M in 48 h with 4 more uploads of the same wooden-table family: one consistent daily family with small variations keeps compounding.
 - Memeland "How fast can Lightning McQueen get?" 1.68M in 46 h: speed/limit questions on a famous thing work, same logic as our "how many to move the giant".
 - Change: keep the straining-giant struggle (Jumbo Jet, Umbrella Bus) as our one daily family, and test one A vs B crowd match-up with a struggling giant in the middle.
+
+## 2026-12-29
+- Bouncy Physics "Which Planet Can Reach the Black Hole?" +3.86M in 38 h and a Part 2 at 278K in 13 h: a famous goal (black hole) plus a roster of famous contenders, and a numbered Part 2 rides the wave the same day.
+- Board Brawl "100 Rooks vs 100 Bishops" passed 2.16M: big-number crowd match-ups keep compounding for a second day.
+- Grid Loops +4.57M with 2 more same-family uploads: one family, daily, small variations still wins.
+- Change: when one of our struggle Shorts passes 20K in 48 h, ship its follow-up episode within 24 h (new object, same struggle shape), and keep the tiny-vs-giant crowd count as the daily family.
