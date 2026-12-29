@@ -355,3 +355,4 @@ All four: regenerated on the owner's Windows computer 17 Nov and QA clean. Revie
 - 29 Dec (upload session): scheduled flooddoor kjjmDz5_13U for 5 Jan 22:30 IST (5 Jan 12:00 ET). Files moved to H (cmp checked).
 - 29 Dec (upload session): scheduled hippofling vAC74vF3Wm4 for 6 Jan 05:30 IST (5 Jan 19:00 ET). Files moved to H (cmp checked).
 - 29 Dec (upload session): scheduled spaghettitank P3DT_Eh5qSE for 6 Jan 22:30 IST (6 Jan 12:00 ET). Files moved to H (cmp checked).
+- 29 Dec (upload session, 07:36 to 08:00 IST, attended): all 10 waiting Shorts scheduled with the built-in file_upload (works in attended sessions). Not for kids, altered content No, Science & Technology, Video language Not applicable, title/description language English (US), Related video set. Buffer now ends 6 Jan 12:00 ET. Pins owed when each goes public.
