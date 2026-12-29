@@ -353,3 +353,4 @@ All four: regenerated on the owner's Windows computer 17 Nov and QA clean. Revie
 - 29 Dec (upload session): scheduled looptruck jDtD25-lq5M for 4 Jan 22:30 IST (4 Jan 12:00 ET). Files moved to H (cmp checked).
 - 29 Dec (upload session): scheduled snowballhill 0Gv_eXFfneI for 5 Jan 05:30 IST (4 Jan 19:00 ET). Files moved to H (cmp checked).
 - 29 Dec (upload session): scheduled flooddoor kjjmDz5_13U for 5 Jan 22:30 IST (5 Jan 12:00 ET). Files moved to H (cmp checked).
+- 29 Dec (upload session): scheduled hippofling vAC74vF3Wm4 for 6 Jan 05:30 IST (5 Jan 19:00 ET). Files moved to H (cmp checked).
