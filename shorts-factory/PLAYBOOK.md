@@ -349,3 +349,4 @@ All four: regenerated on the owner's Windows computer 17 Nov and QA clean. Revie
 - 29 Dec (upload session): scheduled kittentruck zJIOnDTtGKs for 2 Jan 22:30 IST (2 Jan 12:00 ET). Files moved to H (cmp checked).
 - 29 Dec (upload session): scheduled slowwins pQxiJr0wbMU for 3 Jan 05:30 IST (2 Jan 19:00 ET). Files moved to H (cmp checked).
 - 29 Dec (upload session): scheduled dryerbridge OlwI3vAxh9M for 3 Jan 22:30 IST (3 Jan 12:00 ET). Files moved to H (cmp checked).
+- 29 Dec (upload session): scheduled fridgemagnet nsfx5WMMIoQ for 4 Jan 05:30 IST (3 Jan 19:00 ET). Files moved to H (cmp checked).
