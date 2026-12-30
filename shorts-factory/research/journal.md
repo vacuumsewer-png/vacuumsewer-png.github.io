@@ -234,3 +234,10 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Board Brawl "100 Rooks vs 100 Bishops" passed 2.16M: big-number crowd match-ups keep compounding for a second day.
 - Grid Loops +4.57M with 2 more same-family uploads: one family, daily, small variations still wins.
 - Change: when one of our struggle Shorts passes 20K in 48 h, ship its follow-up episode within 24 h (new object, same struggle shape), and keep the tiny-vs-giant crowd count as the daily family.
+
+## 2026-12-30
+- Bouncy Physics "Which Planet Can Reach the Black Hole? Part 2" +1.77M in 39 h, now 2.05M: the numbered Part 2 overtook day-one pace, so a same-day sequel works when the goal and roster are new.
+- Memeland "Each mountain dwarfs the one before" +258K in 48 h: escalating scale of one famous thing type still compounds.
+- Marble Dream League "How High Does the Rope Go?" +457K: a famous-name goal plus a rising measure is the same "how much until" shape as ours.
+- Grid Loops keeps 3-4 uploads a day in one family (+6.77M channel gain): volume in one family beats variety.
+- Change: keep the straining-giant crowd count as the daily family, and title the next one with a rising-measure question ("How High...?" / "How Far...?") instead of "How Many...?" for variety.

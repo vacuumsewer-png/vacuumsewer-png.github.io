@@ -1,3 +1,21 @@
+## Daily run (30 Dec 22:02 IST, Wednesday, after office hours, scheduled)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PLAYBOOK read. Remote Control refused (unattended).
+- [x] Tracker data/2026-12-30.json, journal 30 Dec.
+- [x] Studio signed in on Predixel. Schedule read back: 16 Shorts scheduled to 6 Jan 12:00 ET, matches the 29 Dec log. Tab closed.
+- [ ] 29 Dec builds MUD TRUCK and ROCKET SHED never produced files (agents did not finish). Rebuilding both now with one builder agent.
+Next: QA + QC both builds, PLAYBOOK rows and log line, commit and push. Uploads need an attended session.
+Status: IN PROGRESS
+## Daily run (29 Dec 22:21 IST, Tuesday, after office hours, scheduled 21:50)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PLAYBOOK read. Remote Control refused (unattended). Tracker and journal already done in the 06:55 run today.
+- [x] Studio schedule per the 29 Dec upload session: 16 slots to 6 Jan 12:00 ET (open slot 31 Dec 19:00 ET). Buffer target met.
+- [x] Moved 14 uploaded Shorts (full + upload copies) from D: to H:\My Drive\Predixel videos (cmp verified).
+- [ ] Build MUD TRUCK and ROCKET SHED (two builder agents running).
+Next: QA + QC both builds, PLAYBOOK rows and log line, commit and push.
+Status: IN PROGRESS
 ## Night-3D run (28 Dec 22:39 IST, Monday, after office hours)
 Task: build one Short (night-3D task). 3D pause holds, so 2D (TRIES, weekday, no candle work).
 Done:
