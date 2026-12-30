@@ -1,6 +1,6 @@
 {
   "title": "This Cement Truck Is Stuck Up to Its Hubs. Count the Goats.",
-  "description": "Over or under 500 goats? Comment your number \ud83d\udc47\nA loaded cement mixer truck has sunk into a mud hole right up to its wheel hubs, and goats on ropes are pulling it out. Deep mud grips a stuck vehicle hard: the usual winching rule of thumb is that a vehicle sunk to its axles takes a pull of about its own full weight, before any slope. On top of that the truck has to climb the lip of the rut, a 10% grade. Pull needed = weight x (mud factor 1.0 x cos(grade) + sin(grade)). Model: a 30,000 kg (66,100 lb) truck, 12,000 kg of truck plus 7.5 cubic meters of concrete at 2,400 kg per cubic meter, and g = 9.81 m/s2. That is about 322 kN (72,400 lbf) of pull. Each goat weighs 60 kg (132 lb) and its hooves grip dry grass at 0.6, so each one can pull at most 0.6 times its own weight, about 353 N (79 lbf). Ideal case: every goat pulls at full grip at the same time, the ropes pull along the slope, the truck's spinning wheels add nothing and no pulleys are used. The bank and the rope angles are drawn steeper for show, the math puts the goats on level dry grass with the ropes pulling along the 10% rut lip. The little surges before the end are for show, not part of the math, and they always slide back. At exactly that many goats the truck would only just start to creep, so the climb out is sped up for show. The picture shows a sample of the herd, the counter has every goat.\nNew How Many? every day. Tomorrow: TOMORROW_PLACEHOLDER\nCoded simulation, no footage, samples or stock media.",
+  "description": "Over or under 500 goats? Comment your number 👇\nA loaded cement mixer truck has sunk into a mud hole right up to its wheel hubs, and goats on ropes are pulling it out. Deep mud grips a stuck vehicle hard: the usual winching rule of thumb is that a vehicle sunk to its axles takes a pull of about its own full weight, before any slope. On top of that the truck has to climb the lip of the rut, a 10% grade. Pull needed = weight x (mud factor 1.0 x cos(grade) + sin(grade)). Model: a 30,000 kg (66,100 lb) truck, 12,000 kg of truck plus 7.5 cubic meters of concrete at 2,400 kg per cubic meter, and g = 9.81 m/s2. That is about 322 kN (72,400 lbf) of pull. Each goat weighs 60 kg (132 lb) and its hooves grip dry grass at 0.6, so each one can pull at most 0.6 times its own weight, about 353 N (79 lbf). Ideal case: every goat pulls at full grip at the same time, the ropes pull along the slope, the truck's spinning wheels add nothing and no pulleys are used. The bank and the rope angles are drawn steeper for show, the math puts the goats on level dry grass with the ropes pulling along the 10% rut lip. The little surges before the end are for show, not part of the math, and they always slide back. At exactly that many goats the truck would only just start to creep, so the climb out is sped up for show. The picture shows a sample of the herd, the counter has every goat.\nNew How Many? every day. Tomorrow: TOMORROW_PLACEHOLDER\nCoded simulation, no footage, samples or stock media.",
   "tags": [
     "goats",
     "cement truck",
@@ -15,7 +15,7 @@
     "simulation",
     "scale comparison"
   ],
-  "pinned_comment": "More or fewer than 500 goats? Drop your guess \ud83d\udc47",
+  "pinned_comment": "More or fewer than 500 goats? Drop your guess 👇",
   "made_for_kids": false,
   "synthetic_media_disclosure": false,
   "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon of goats and a cement truck, nothing realistic that could be mistaken for real animals or events.",
@@ -29,7 +29,7 @@
     "winner": "913",
     "answer": 913,
     "events": 76,
-    "last_count_before_reveal": 883,
+    "last_count_before_reveal": 877,
     "reveal_s": 23.0,
     "first_counts": [
       1,
