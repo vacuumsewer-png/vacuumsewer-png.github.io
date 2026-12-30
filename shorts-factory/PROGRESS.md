@@ -3,8 +3,10 @@ Task: build one Short (night-3D task). 3D pause holds, so 2D (TRIES, weekday, no
 Done:
 - [x] git pull, monetization, strategy, PLAYBOOK, 27 Dec scan read. Remote Control refused (unattended). Free RAM 3.4 GB.
 - [x] ELEPHANT BOUNCE taken over from the 29 Dec night run, which was interrupted after the stills (scenes/elephantbounce.py, answer 11, same answer at 4 time steps).
-Next: render, qa, upload copy, QC, PLAYBOOK row and log line, commit and push.
-Status: IN PROGRESS
+- [x] out/elephantbounce_seed1.mp4 (24.1 s), .json, upload copy out/upload/elephantbounce_seed1.mp4 9.09 MB. qa PASS on both, no warnings.
+- [x] QC round 2 APPROVED. PLAYBOOK row 69 and log line.
+Next: an attended session uploads Elephant Bounce after 6 Jan 12:00 ET, not next to Hippo Fling or Loop Truck. Do not re-render without a new QC.
+Status: DONE for the build. Upload WAITING ON USER (approve file uploads in an attended session).
 ## Daily run (30 Dec 22:02 IST, Wednesday, after office hours, scheduled)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
