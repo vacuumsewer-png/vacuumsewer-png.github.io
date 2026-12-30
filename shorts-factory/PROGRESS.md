@@ -13,8 +13,8 @@ Done:
 - [x] Studio signed in on Predixel. Schedule read back: 16 Shorts scheduled to 6 Jan 12:00 ET, matches the 29 Dec log. Tab closed.
 - [x] 29 Dec builds MUD TRUCK and ROCKET SHED had no files, rebuilt both. ROCKET SHED: out/upload/rocketshed_seed1.mp4, QC APPROVED round 2. MUD TRUCK: out/upload/mudtruck_seed1.mp4, QC REJECTED round 2 (goats in bottom 20%).
 - [x] Upload of Rocket Shed refused (unattended). PLAYBOOK rows 67, 68 and log line.
-Next: attended session uploads Rocket Shed into 31 Dec 19:00 ET (1 Jan 05:30 IST). Mud Truck: round 3 REJECTED, fixes applied, owner OK needed for a 4th QC check.
-Status: WAITING ON USER (attended upload, Mud Truck round 3 OK)
+Next: attended session uploads Rocket Shed into 31 Dec 19:00 ET (1 Jan 05:30 IST). Mud Truck QC APPROVED round 4. Upload refused again in this session (it stays flagged as a scheduled run even after the owner replied). An attended session uploads Rocket Shed (31 Dec 19:00 ET) and Mud Truck (6 Jan 19:00 ET).
+Status: WAITING ON USER (uploads in an attended session)
 ## Daily run (29 Dec 22:21 IST, Tuesday, after office hours, scheduled 21:50)
 Task: predixel-daily: tracker, journal, build, schedule, engagement.
 Done:
