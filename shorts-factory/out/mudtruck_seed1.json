@@ -1,6 +1,6 @@
 {
   "title": "This Cement Truck Is Stuck Up to Its Hubs. Count the Goats.",
-  "description": "Over or under 500 goats? Comment your number \ud83d\udc47\nA loaded cement mixer truck has sunk into a mud hole right up to its wheel hubs, and goats on ropes are pulling it out. Deep mud grips a stuck vehicle hard: the usual winching rule of thumb is that a vehicle sunk to its axles takes a pull of about its own full weight, before any slope. On top of that the truck has to climb the lip of the rut, a 10% grade. Pull needed = weight x (mud factor 1.0 x cos(grade) + sin(grade)). Model: a 30,000 kg (66,100 lb) truck, 12,000 kg of truck plus 7.5 cubic meters of concrete at 2,400 kg per cubic meter, and g = 9.81 m/s2. That is about 322 kN (72,400 lbf) of pull. Each goat weighs 60 kg (132 lb) and its hooves grip dry grass at 0.6, so each one can pull at most 0.6 times its own weight, about 353 N (79 lbf). Ideal case: every goat pulls at full grip at the same time, the ropes pull along the slope, the truck's spinning wheels add nothing and no pulleys are used. The little surges before the end are for show, not part of the math, and they always slide back. At exactly that many goats the truck would only just start to creep, so the climb out is sped up for show. The picture shows a sample of the herd, the counter has every goat.\nNew How Many? every day. Tomorrow: TOMORROW_PLACEHOLDER\nCoded simulation, no footage, samples or stock media.",
+  "description": "Over or under 500 goats? Comment your number \ud83d\udc47\nA loaded cement mixer truck has sunk into a mud hole right up to its wheel hubs, and goats on ropes are pulling it out. Deep mud grips a stuck vehicle hard: the usual winching rule of thumb is that a vehicle sunk to its axles takes a pull of about its own full weight, before any slope. On top of that the truck has to climb the lip of the rut, a 10% grade. Pull needed = weight x (mud factor 1.0 x cos(grade) + sin(grade)). Model: a 30,000 kg (66,100 lb) truck, 12,000 kg of truck plus 7.5 cubic meters of concrete at 2,400 kg per cubic meter, and g = 9.81 m/s2. That is about 322 kN (72,400 lbf) of pull. Each goat weighs 60 kg (132 lb) and its hooves grip dry grass at 0.6, so each one can pull at most 0.6 times its own weight, about 353 N (79 lbf). Ideal case: every goat pulls at full grip at the same time, the ropes pull along the slope, the truck's spinning wheels add nothing and no pulleys are used. The bank and the rope angles are drawn steeper for show, the math puts the goats on level dry grass with the ropes pulling along the 10% rut lip. The little surges before the end are for show, not part of the math, and they always slide back. At exactly that many goats the truck would only just start to creep, so the climb out is sped up for show. The picture shows a sample of the herd, the counter has every goat.\nNew How Many? every day. Tomorrow: TOMORROW_PLACEHOLDER\nCoded simulation, no footage, samples or stock media.",
   "tags": [
     "goats",
     "cement truck",
@@ -55,7 +55,7 @@
     "goat_pull_N": 353.16,
     "exact_goats": 912.12,
     "pack_before_reveal_pct": 96.8,
-    "goats_drawn_max": 66,
+    "goats_drawn_max": 96,
     "surges_s": [
       -0.1,
       2.2,
@@ -105,14 +105,14 @@
       0.93
     ],
     "truck_reaction_px_5_to_15s": [
-      43.6,
-      46.9,
-      50.6,
-      54.1,
-      57.8,
-      64.4,
-      65.5,
-      71.9
+      41.7,
+      44.9,
+      48.4,
+      51.9,
+      55.4,
+      62.0,
+      62.8,
+      69.4
     ],
     "note": "answer = ceil(W (mud cos(theta) + sin(theta)) / (mu m g)); goats thinned on screen, counter exact"
   },
@@ -125,6 +125,7 @@
     "goat 60 kg, hoof grip on dry grass 0.6: max pull = 353.16 N",
     "goats = 322,123 / 353.16 = 912.1, rounded up",
     "all goats pull at once at full grip, ropes along the grade, the truck's own drive adds nothing",
+    "the bank and the rope angles are drawn steeper for show, the math puts the goats on level dry grass with the ropes pulling along the 10% rut lip",
     "the small surges before the end are for show, not part of the math, and they always slide back",
     "at exactly the answer the net force is tiny, the climb out at the reveal is sped up for show"
   ],
@@ -133,13 +134,13 @@
     "frames": 720,
     "fps": 30,
     "duration_seconds": 24.0,
-    "audio_seconds": 14.3,
-    "video_seconds": 79.7,
-    "total_seconds": 94.2,
+    "audio_seconds": 7.9,
+    "video_seconds": 36.9,
+    "total_seconds": 45.0,
     "premaster_loudness": {
-      "lufs": -14.0,
-      "lra": 10.8,
-      "true_peak": -3.4
+      "lufs": -14.1,
+      "lra": 10.3,
+      "true_peak": -3.8
     }
   }
 }

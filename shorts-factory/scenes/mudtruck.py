@@ -15,7 +15,8 @@ Physics (constants stated here and in the description, the answer is computed fr
   * goat 60 kg (132 lb), hoof grip on dry grass 0.6: the most a goat can pull is 0.6 x its weight = 353.16 N;
   * goats = 322,124 / 353.16 = 912.1 -> ANSWER = 913.
 Ideal case: every goat pulls at full grip at the same time, the ropes pull along the grade, the truck's own spinning
-wheels add nothing, and no pulleys are used. The herd on screen is thinned (1:1 up to 10, then log-scaled), the counter
+wheels add nothing, and no pulleys are used. The bank and the rope angles are drawn steeper for show, the
+math puts the goats on level dry grass with the ropes pulling along the 10% rut lip. The herd on screen is thinned (1:1 up to 10, then log-scaled), the counter
 shows every goat. The small surges before the end are for show, not part of the math, and they always slide back.
 At exactly the answer the truck would only just start to creep, so the climb out at the reveal is sped up for show.
 Deterministic, the seed changes nothing.
@@ -46,17 +47,20 @@ assert M_TRUCK == 30000.0 and ANSWER == 913 and round(PULL_LBF, -2) == 72400
 T_REVEAL = 23.0
 T_TOTAL = 24.0
 
-S = 140.0                        # px per metre
-X0 = 282.0                      # front hub x on screen at rest
-HUBY = 1480.0                   # hub height on screen at rest (the mud surface)
-GY = 1468.0                     # firm ground line
+S = 130.0                        # px per metre
+X0 = 557.0                      # front hub x on screen at rest
+HUBY = 1470.0                   # hub height on screen at rest (the mud surface)
+GY = 1458.0                     # firm ground line
 HX = 475.0                      # text center
 R = 0.53                        # tire radius, m
 REAR_AX = (4.9, 6.25)           # rear tandem axles, m behind the front axle
 PIVOT = 5.6                     # the body pitches about the middle of the tandem
 BUMPER = -1.32
 ONE_TO_ONE = 10
-ROWS, COLS = 11, 6
+ROWS, COLS = 6, 16
+BANK_P0 = (392.0, 1486.0)       # foot of the rising bank in front of the cab (screen px)
+BANK_D = (-0.677, -0.736)       # up the bank toward the top left
+ROW_OFF = (4.0, -44.0)          # each row further back sits this much higher on the bank top
 LURCHES = (-0.10, 2.2, 4.1, 5.6, 7.2, 8.5, 9.9, 11.0, 12.3, 13.2, 14.4, 15.2, 16.2, 17.0, 17.7, 18.5, 19.1, 19.8,
            20.4, 21.1, 21.7, 22.3)
 ORANGE_HI, ORANGE, ORANGE_LO = hex_rgb("#FFB347"), hex_rgb("#F07F1A"), hex_rgb("#9A4A08")
@@ -138,6 +142,7 @@ class Scene(ScaleScene):
     T_REV = T_REVEAL
     XFADE = (0.36, 0.05)
     ROOT = 45
+    CEILING_DB = -3.9
     EQ = ((50, -16.0), (120, -11.0), (250, -6.0), (500, 0.0), (900, 0.5), (3000, 1.0), (8000, 0.5), (14000, -6.0))
 
     def __init__(self, seed):
@@ -145,16 +150,12 @@ class Scene(ScaleScene):
         self.ev_t, self.ev_c = schedule(self.answer, self.T_REV, dt0=0.5, dt1=0.17)
         rng = np.random.default_rng(41)
         slots = []
-        for r in range(ROWS):
-            y = HUBY - 40 + r * 44
-            sc = self.depth_scale(y)
-            for j in range(COLS):                                          # nearer rows sit further right
-                x = (X0 + BUMPER * S - 0.62 * S * sc - 14 + 0.85 * (y - (HUBY - 40)) - j * 0.56 * S * sc
-                     + (22 if r % 2 else 0) + rng.uniform(-6, 6))
-                slots.append(dict(x=x, y=y, r=r, j=j, sc=sc, ph=TAU * rng.random(), coat=int(rng.integers(0, 5))))
-        # fill order: the front of each rope first, nearest rows a little earlier
-        order = sorted(range(len(slots)), key=lambda i: (slots[i]["j"] + 0.25 * abs(slots[i]["r"] - 4.5)
-                                                         + 0.2 * rng.random()))
+        for r in range(ROWS):                                              # rows following the slope of the bank
+            sc = 0.66 - 0.032 * r
+            for j in range(COLS):
+                u = 70.0 + j * 0.60 * S * sc + (24.0 if r % 2 else 0.0) + rng.uniform(-4, 4)
+                slots.append(dict(u=u, r=r, j=j, sc=sc, ph=TAU * rng.random(), coat=int(rng.integers(0, 5))))
+        order = sorted(range(len(slots)), key=lambda i: slots[i]["j"] + 0.35 * slots[i]["r"] + 0.2 * rng.random())
         self.m = len(slots)
         prev = 0
         for te, c in zip(self.ev_t, self.ev_c):
@@ -218,8 +219,8 @@ class Scene(ScaleScene):
         d = t - self.T_REV
         if d < 0:
             v, f, drop, idx = self.tug(t)
-            fwd = f * 0.42 * max(0.0, v) - 0.10 * f * max(0.0, -v)
-            pitch = f * 0.085 * max(0.0, v)
+            fwd = f * 0.25 * max(0.0, v) - 0.06 * f * max(0.0, -v)
+            pitch = f * 0.095 * max(0.0, v)
             if drop >= 0:                                              # thump and rock as it slides back in
                 k = (idx + 1) / len(LURCHES)
                 pitch -= (0.012 + 0.02 * k) * math.exp(-drop / 0.25) * math.sin(drop * 22.0)
@@ -227,9 +228,9 @@ class Scene(ScaleScene):
             return fwd, lift, pitch, v
         f = self.f[-1]
         e = ease_in_out(clamp(d / 0.85))
-        fwd = f * 0.42 + 0.30 * e
-        lift = 0.10 * f + (R + 0.02 - 0.10 * f) * ease_out(clamp(d / 0.6), 2)
-        pitch = 0.10 * math.sin(math.pi * clamp(d / 0.8)) + 0.02 * math.exp(-d / 0.3) * math.sin(d * 20)
+        fwd = f * 0.25 + 0.55 * e
+        lift = 0.10 * f + (R + 0.25 - 0.10 * f) * ease_out(clamp(d / 0.7), 2)
+        pitch = 0.12 * ease_out(clamp(d / 0.5), 2) + 0.02 * math.exp(-d / 0.3) * math.sin(d * 20)
         return fwd, lift, pitch, 1.0
 
     def body_xform(self, ctx, t):
@@ -258,10 +259,10 @@ class Scene(ScaleScene):
         ctx.set_line_cap(cairo.LINE_CAP_ROUND)
         ctx.set_line_join(cairo.LINE_JOIN_ROUND)
         fwd, lift, pitch, v = self.pose(t)
-        zoom = (1.0 + 0.10 * (1.0 - ease_out(clamp(t / 5.0), 2)) + 0.08 * k ** 2
-                + 0.05 * (1 - ease_out(clamp(t / 0.6), 2)))
+        # hold the opening framing to the reveal (truck stays about 26% of the height), slow push-in on top
+        zoom = 1.125 + 0.06 * k ** 2 + 0.04 * (1 - ease_out(clamp(t / 0.4), 2))
         shake = 1.5 * k * k + 6.0 * max(0.0, v) * k + (12.0 * math.exp(-d / 0.25) if d > 0 else 0.0)
-        cx, cy = 330.0, 1250.0
+        cx, cy = 950.0, 1500.0
         ctx.save()
         ctx.translate(cx + shake * math.sin(t * 53.0), cy + shake * math.cos(t * 41.0))
         ctx.scale(zoom, zoom)
@@ -269,7 +270,7 @@ class Scene(ScaleScene):
         self.draw_sky(ctx, t, k)
         self.draw_field(ctx, t, k)
         self.draw_pit(ctx, t, k)
-        self.draw_herd(ctx, t, k, v, d, back=True)
+        self.draw_bank(ctx, t, k)
         self.draw_truck(ctx, t, k, d)
         self.draw_mud_front(ctx, t, k, d)
         self.draw_splash(ctx, t, k, d)
@@ -392,7 +393,7 @@ class Scene(ScaleScene):
         ctx.fill_preserve()
         ink(ctx, lw)
         # drum pedestals
-        for xa, h in ((1.75, 1.15), (5.95, 1.8)):
+        for xa, h in ((1.6, 1.15), (4.5, 1.6)):
             poly(ctx, ((xa - 0.28, -0.68), (xa - 0.12, -0.68 - h), (xa + 0.12, -0.68 - h), (xa + 0.28, -0.68)))
             ctx.set_source(lin(xa - 0.28, 0, xa + 0.28, 0, ((0, ORANGE_LO), (0.4, ORANGE), (1, ORANGE_LO))))
             ctx.fill_preserve()
@@ -404,9 +405,9 @@ class Scene(ScaleScene):
         ink(ctx, lw * 0.8)
         # the drum: tilted, rear end up, with turning spiral stripes
         ctx.save()
-        ctx.translate(3.95, -2.05)
+        ctx.translate(3.0, -2.05)
         ctx.rotate(-0.16)
-        ctx.scale(0.8, 1.0)
+        ctx.scale(0.6, 1.0)
         outline = [(-2.75, -0.35), (-1.9, -1.08), (0.6, -1.25), (2.2, -0.95), (3.0, -0.55), (3.0, 0.55),
                    (2.2, 0.95), (0.6, 1.25), (-1.9, 1.08), (-2.75, 0.35)]
         poly(ctx, outline)
@@ -544,11 +545,53 @@ class Scene(ScaleScene):
         ink(ctx, 2.5 / S)
         ctx.restore()
 
+    def bank_pt(self, u, r=0):
+        return BANK_P0[0] + BANK_D[0] * u + ROW_OFF[0] * r, BANK_P0[1] + BANK_D[1] * u + ROW_OFF[1] * r
+
+    def draw_bank(self, ctx, t, k):
+        """The rut lip rising to the left in front of the cab, climbing into a steep grassy bank."""
+        e0, e1 = self.bank_pt(-40), self.bank_pt(1000)
+        top = [self.bank_pt(u, ROWS + 0.6) for u in (1000, -40)]
+        poly(ctx, (e0, e1, top[0], top[1]))                                # the bank top, where the herd stands
+        ctx.set_source(lin(0, top[1][1], 0, e0[1], ((0, mix(hex_rgb("#86C46A"), hex_rgb("#6E7A4A"), k)),
+                                                   (1, mix(hex_rgb("#5FA04A"), hex_rgb("#4E5A34"), k)))))
+        ctx.fill_preserve()
+        ink(ctx, 4)
+        for q in range(26):                                                # grass tufts on the bank top
+            h1 = (q * 0.618034) % 1.0
+            h2 = (q * 0.754877) % 1.0
+            x, y = self.bank_pt(-20 + 900 * h1, (ROWS + 0.3) * h2)
+            for w_ in (-1, 0, 1):
+                ctx.move_to(x + 4 * w_, y)
+                ctx.line_to(x + 7 * w_, y - 10)
+            ctx.set_source_rgba(0.12, 0.3, 0.1, 0.5)
+            ctx.set_line_width(2.5)
+            ctx.stroke()
+        poly(ctx, (e0, e1, (e1[0], 1580), (e0[0] + 40, 1580)))             # earth face of the bank
+        ctx.set_source(lin(e1[0], 0, e0[0], 0, ((0, mix(hex_rgb("#7A5636"), hex_rgb("#5A4030"), k)),
+                                                (1, mix(hex_rgb("#A57A4C"), hex_rgb("#7A5C44"), k)))))
+        ctx.fill_preserve()
+        ink(ctx, 4)
+        for q in range(9):                                                 # stones and roots in the face
+            h1 = (q * 0.618034) % 1.0
+            h2 = (q * 0.754877) % 1.0
+            x, y = self.bank_pt(30 + 520 * h1)
+            ell(ctx, x - 10, y + 40 + 140 * h2, 10 + 6 * h2, 6 + 4 * h2)
+            ctx.set_source_rgba(0, 0, 0, 0.18)
+            ctx.fill()
+        ctx.move_to(*e0)                                                   # wet lip where the mud meets the bank
+        ctx.line_to(*self.bank_pt(160))
+        ctx.set_source_rgba(*MUD_C, 0.9)
+        ctx.set_line_width(16)
+        ctx.stroke()
+
     def draw_mud_front(self, ctx, t, k, d):
-        """Mud in front of the wheels: covers them up to the hubs and fills the rut toward the camera."""
-        x0 = X0 - 1.0 * S - 25
+        """The mud hole: tires sunk to the hubs with mud bulging round them, then a deep rutted band below."""
         yb = H + 80
-        ctx.move_to(x0 + 0.9 * (yb - HUBY), yb)
+        x0 = BANK_P0[0] + 20
+        ctx.move_to(-300, yb)
+        ctx.line_to(-300, 1548)
+        ctx.line_to(x0 - 40, 1540)
         ctx.line_to(x0, HUBY + 2)
         xi = x0
         while xi < W + 220:
@@ -556,37 +599,85 @@ class Scene(ScaleScene):
             xi += 12
         ctx.line_to(W + 220, yb)
         ctx.close_path()
-        ctx.set_source(lin(0, HUBY - 10, 0, yb, ((0, MUD_HI), (0.2, MUD_C), (1, MUD_LO))))
+        ctx.set_source(lin(0, HUBY - 10, 0, yb, ((0, MUD_HI), (0.15, MUD_C), (0.6, MUD_LO), (1, hex_rgb("#1E120A")))))
         ctx.fill_preserve()
         ink(ctx, 4)
-        for q, (y0, a0) in enumerate(((HUBY + 120, 0.30), (HUBY + 250, 0.34), (HUBY + 380, 0.38))):   # deep ruts
-            xa = x0 + 0.9 * (y0 - HUBY) + 40
+        ell(ctx, 760, HUBY + 70, 420, 60)                                  # the dark hole under the truck
+        ctx.set_source(rad(760, HUBY + 70, 420, ((0, hex_rgb("#1A0F08")), (1, MUD_C))))
+        ctx.save()
+        ctx.scale(1, 1)
+        ctx.fill()
+        ctx.restore()
+        for q, y0 in enumerate((HUBY + 150, HUBY + 250, HUBY + 340, HUBY + 420)):   # deep ruts toward the camera
+            xa = -100 + 60 * q
             ctx.move_to(xa, y0)
-            ctx.curve_to(xa + 200, y0 - 18, xa + 500, y0 + 14, W + 200, y0 - 6)
-            ctx.set_source_rgba(0.12, 0.07, 0.03, a0)
-            ctx.set_line_width(26 + 8 * q)
+            ctx.curve_to(xa + 300, y0 - 22, xa + 700, y0 + 18, W + 200, y0 - 8)
+            ctx.set_source_rgba(0.08, 0.04, 0.02, 0.35 + 0.05 * q)
+            ctx.set_line_width(24 + 10 * q)
             ctx.stroke()
-            ctx.move_to(xa + 10, y0 - 16 - 4 * q)
-            ctx.curve_to(xa + 210, y0 - 34 - 4 * q, xa + 510, y0 - 2 - 4 * q, W + 200, y0 - 22 - 4 * q)
-            ctx.set_source_rgba(1.0, 0.85, 0.65, 0.12)
+            ctx.move_to(xa + 10, y0 - 18 - 5 * q)
+            ctx.curve_to(xa + 310, y0 - 40 - 5 * q, xa + 710, y0 - 2 - 5 * q, W + 200, y0 - 26 - 5 * q)
+            ctx.set_source_rgba(1.0, 0.85, 0.65, 0.13)
             ctx.set_line_width(5)
             ctx.stroke()
-        # the rut lip: a ramp of churned mud just ahead of the front wheel
-        fx = X0 - 0.75 * S
-        poly(ctx, ((fx - 70, HUBY + 60), (fx - 40, GY - 20), (fx + 10, HUBY - 16), (fx + 40, HUBY + 60)))
-        ctx.set_source(lin(fx - 70, 0, fx + 40, 0, ((0, MUD_LO), (0.6, MUD_HI), (1, MUD_C))))
-        ctx.fill_preserve()
-        ink(ctx, 3.5)
-        for j in range(10):                                                # bubbles popping
+        for q in range(7):                                                 # puddles catching the sky
+            h1 = (q * 0.618034) % 1.0
+            h2 = (q * 0.754877) % 1.0
+            x, y = 40 + 980 * h1, HUBY + 110 + 330 * h2
+            rx = 50 + 50 * h2
+            ell(ctx, x, y, rx, rx * 0.22)
+            ctx.set_source(lin(0, y - rx * 0.22, 0, y + rx * 0.22, ((0, mix(hex_rgb("#9CC8F0"), hex_rgb("#E08AA0"), k)),
+                                                                     (1, hex_rgb("#3A2A22")))))
+            ctx.fill_preserve()
+            ctx.set_source_rgba(0, 0, 0, 0.45)
+            ctx.set_line_width(3)
+            ctx.stroke()
+            ctx.move_to(x - rx * 0.5, y - rx * 0.08)
+            ctx.line_to(x + rx * 0.1, y - rx * 0.12)
+            ctx.set_source_rgba(1, 1, 1, 0.55)
+            ctx.set_line_width(3)
+            ctx.stroke()
+        for j in range(12):                                                # bubbles popping
             h1 = (j * 0.618034) % 1.0
             u = (t * (0.6 + 0.5 * h1) + h1) % 1.0
             yy = HUBY + 20 + 380 * ((j * 0.754877) % 1.0)
-            ell(ctx, x0 + 0.9 * (yy - HUBY) + 60 + (600 - 0.9 * (yy - HUBY)) * h1, yy, 6 + 9 * u, 3 + 5 * u)
+            ell(ctx, 80 + 980 * h1, yy, 6 + 9 * u, 3 + 5 * u)
             ctx.set_source_rgba(0.75, 0.55, 0.38, 0.5 * (1 - u))
+            ctx.fill()
+        # mud bulging round each tire at the mud surface (stays put when the truck climbs out)
+        for xa in (0.0,) + REAR_AX:
+            wx, _ = self.to_scr(min(t, self.T_REV - 0.001), xa, 0.0)
+            if wx > W + 120:
+                continue
+            rr = R * S
+            for side, sz in ((-1, 1.0), (1, 0.8)):
+                ell(ctx, wx + side * rr * 0.95, HUBY - 2, rr * 0.55 * sz, 20 * sz)
+                ctx.set_source(lin(0, HUBY - 22, 0, HUBY + 18, ((0, MUD_HI), (1, MUD_C))))
+                ctx.fill_preserve()
+                ink(ctx, 3)
+            ell(ctx, wx, HUBY + 8, rr * 1.15, 16)
+            ctx.set_source(lin(0, HUBY - 8, 0, HUBY + 24, ((0, MUD_HI), (1, MUD_LO))))
             ctx.fill()
 
     def draw_splash(self, ctx, t, k, d):
         """Mud flung back by the spinning wheels in every surge, and a big burst on the way out."""
+        for i, t0 in enumerate(LURCHES):                                   # big clumps thrown toward the camera
+            kk = (i + 1) / len(LURCHES)
+            for j in range(5):
+                h = ((i * 7 + j * 5) * 0.618034) % 1.0
+                u = (t - t0 - 0.08 - 0.06 * j) / 0.9
+                if not (0 <= u < 1) or t >= self.T_REV:
+                    continue
+                x0_, y0_ = 520 + 500 * h, HUBY + 30
+                x = x0_ + (60 + 140 * h) * u * (1 if j % 2 else -0.6)
+                y = y0_ - (260 + 200 * kk) * u + 620 * u * u
+                rr = (14 + 14 * h) * (0.7 + 0.6 * kk) * (1 + 0.6 * u)
+                ell(ctx, x, y, rr, rr * 0.8, 0.5 * j)
+                ctx.set_source_rgba(*MUD_C, 1 - u ** 4)
+                ctx.fill_preserve()
+                ctx.set_source_rgba(*INK, 0.7 * (1 - u ** 4))
+                ctx.set_line_width(2.5)
+                ctx.stroke()
         for i, t0 in enumerate(LURCHES):
             kk = (i + 1) / len(LURCHES)
             for xa in (0.0,) + REAR_AX:
@@ -623,7 +714,7 @@ class Scene(ScaleScene):
                 ctx.fill()
 
     # ------------------------------------------------------------ goats
-    def draw_goat(self, ctx, x, y, s, sl, t, pull, skid, won):
+    def draw_goat(self, ctx, x, y, s, sl, t, pull, skid, won, slope=0.0):
         """Goat seen from the side, facing left (away from the truck), metres with y down from the hooves."""
         coat, light, dark = COATS[sl["coat"]]
         ph = sl["ph"]
@@ -637,7 +728,7 @@ class Scene(ScaleScene):
         ctx.fill()
         if won:
             ctx.translate(0, -0.10 * abs(math.sin(t * 10 + ph)))
-        lean = -0.20 * pull + 0.12 * skid
+        lean = -0.20 * pull + 0.12 * skid + slope
         ctx.rotate(lean)
         for sx, phase in ((0.30, 1), (0.22, -1), (-0.24, -1), (-0.32, 1)):   # legs: hind legs dig in when pulling
             fx = sx + (0.16 * pull if sx > 0 else -0.12 * pull) + 0.10 * skid
@@ -718,43 +809,46 @@ class Scene(ScaleScene):
             ctx.fill()
         ctx.restore()
 
+    def herd_up(self, t):
+        """How far the herd has moved up the bank (px along the slope)."""
+        d = t - self.T_REV
+        fwd, lift, pitch, v = self.pose(t)
+        if d > 0:
+            return self.f[-1] * 0.25 * S * 0.8 + 45.0 * ease_out(clamp(d / 0.5), 2)
+        return fwd * S * 0.8 - max(0.0, -v) * 10.0
+
     def draw_herd(self, ctx, t, k, v, d, back):
+        """Rows of goats on the bank to the left of the cab, ropes running up-left from the tow hook."""
         pull = max(0.0, v)
         skid = max(0.0, -v)
-        fwd, lift, pitch, _ = self.pose(t)
-        shift = -fwd * S * 0.8 + skid * 18.0
-        if d > 0:
-            fpre = self.f[-1] * 0.42
-            shift = -fpre * S * 0.8 - 30.0 * ease_out(clamp(d / 0.6), 2)
+        up = self.herd_up(t)
         hook = self.to_scr(t, BUMPER - 0.08, -0.40)
         if d < 0:                                                          # the hook jerks as the ropes snap taut
             hook = (hook[0] - 4.0 * pull, hook[1] + 3.0 * math.sin(t * 23.0) * pull + 2.0 * skid)
-        for r in range(ROWS):
-            row = [sl for sl in self.slots if sl["r"] == r and t >= sl["ta"]]
+        live = [o for o in self.slots if t >= o["ta"]]
+        for r in reversed(range(ROWS)):                                    # back rows first
+            row = sorted([o for o in live if o["r"] == r], key=lambda o: o["u"])
             if not row:
                 continue
-            y = row[0]["y"]
-            if (y < HUBY) != back:
-                continue
-            row.sort(key=lambda o: -o["x"])
             sc = row[0]["sc"]
-            hh = 0.62 * S * sc * 1.0
-            # the rope: from the tow hook through every harness in the row
-            pts = [hook] + [(o["x"] + shift, o["y"] - hh) for o in row]
+            hh = 0.62 * S * sc
+            pts = [hook] + [(self.bank_pt(o["u"] + up, r)[0], self.bank_pt(o["u"] + up, r)[1] - hh) for o in row]
             ctx.move_to(*pts[0])
-            for p in pts[1:]:
-                ctx.line_to(*p)
+            for p_ in pts[1:]:
+                ctx.line_to(*p_)
             ctx.set_source_rgb(*INK)
-            ctx.set_line_width(5.5 * sc)
+            ctx.set_line_width(5.0 * sc + 1.5)
             ctx.stroke_preserve()
             ctx.set_source_rgb(*hex_rgb("#E7D2A0"))
-            ctx.set_line_width(3.0 * sc)
+            ctx.set_line_width(2.6 * sc + 0.8)
             ctx.stroke()
             for o in reversed(row):
                 age = t - o["ta"]
                 pop = ease_out_back(clamp(age / 0.25)) if age < 0.25 and o["ta"] > 0 else 1.0
-                self.draw_goat(ctx, o["x"] + shift, o["y"], S * sc * pop, o, t,
-                               pull * (0.5 + 0.5 * k) if d < 0 else 0.0, skid, d > 0)
+                x, y = self.bank_pt(o["u"] + up, r)
+                lean_back = 0.12 * ease_out(clamp(d / 0.4), 2) if d > 0 else 0.0
+                self.draw_goat(ctx, x, y, S * sc * pop, o, t, pull * (0.5 + 0.5 * k) if d < 0 else 0.0, skid, d > 0,
+                               slope=0.30 + lean_back)
 
     # ------------------------------------------------------------ text
     QY = 262.0
@@ -895,7 +989,9 @@ class Scene(ScaleScene):
             "at 2,400 kg per cubic meter, and g = 9.81 m/s2. That is about 322 kN (72,400 lbf) of pull. Each goat "
             "weighs 60 kg (132 lb) and its hooves grip dry grass at 0.6, so each one can pull at most 0.6 times its "
             "own weight, about 353 N (79 lbf). Ideal case: every goat pulls at full grip at the same time, the ropes "
-            "pull along the slope, the truck's spinning wheels add nothing and no pulleys are used. The little "
+            "pull along the slope, the truck's spinning wheels add nothing and no pulleys are used. The bank and the "
+            "rope angles are drawn steeper for show, the math puts the goats on level dry grass with the ropes "
+            "pulling along the 10% rut lip. The little "
             "surges before the end are for show, not part of the math, and they always slide back. At exactly that "
             "many goats the truck would only just start to creep, so the climb out is sped up for show. The picture "
             "shows a sample of the herd, the counter has every goat.\n"
@@ -921,6 +1017,8 @@ class Scene(ScaleScene):
                 f"goat 60 kg, hoof grip on dry grass 0.6: max pull = {GOAT_PULL:.2f} N",
                 f"goats = {PULL:,.0f} / {GOAT_PULL:.2f} = {EXACT:.1f}, rounded up",
                 "all goats pull at once at full grip, ropes along the grade, the truck's own drive adds nothing",
+                "the bank and the rope angles are drawn steeper for show, the math puts the goats on level dry grass "
+                "with the ropes pulling along the 10% rut lip",
                 "the small surges before the end are for show, not part of the math, and they always slide back",
                 "at exactly the answer the net force is tiny, the climb out at the reveal is sped up for show",
             ],
