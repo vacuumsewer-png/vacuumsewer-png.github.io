@@ -1,3 +1,42 @@
+## Night-3D run (2 Jan 2027 09:31 IST, Saturday, scheduled 1 Jan 22:30, fired late; weekend, no office-hours limit)
+Task: build one Short (night-3D task). 3D pause holds, no candle recording in Voice inbox, so 2D.
+Done:
+- [x] git pull, monetization, strategy, PLAYBOOK, 27 Dec scan read. Remote Control refused (unattended). Free RAM 0.92 GB at start.
+- [x] SHEEP BUS: scenes/sheepbus.py, out/sheepbus_seed1.mp4 (24.1 s), .json. Answer 30 sheep. Upload copy out/upload/sheepbus_seed1.mp4 9.02 MB. qa PASS on both, no warnings.
+- [x] QC round 2 APPROVED. PLAYBOOK row 72 and log line.
+Next: an attended session uploads Sheep Bus after 6 Jan 12:00 ET, not next to Ferris Squirrels, Pigeon Tip or Umbrella Bus. Do not re-render without a new QC.
+Status: DONE for the build. Upload WAITING ON USER (approve file uploads in an attended session).
+## Daily run (2 Jan 2027 09:15 IST, Saturday, scheduled 1 Jan 21:50, fired late; weekend, no office-hours limit)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [x] git pull, monetization, PLAYBOOK read. Remote Control refused (unattended). IQ inbox: nothing needs action.
+- [x] Tracker data/2027-01-02.json, journal 2 Jan.
+- [x] Studio (vacuum sewer account, Predixel, 427 subs): 9 Shorts scheduled to 6 Jan 12:00 ET. Upload of Rocket Shed refused (unattended run).
+- [x] Related video set: Pigeon Tip -> Jumbo Jet, Boulder Stop -> Umbrella Bus, Castle Leak -> Balloon Lift, Pulley Car -> Jumbo Jet, Bell Pillow -> Umbrella Bus (Hamster Beam, Brake Gap already -> Balloon Lift). Tab closed.
+- [x] FERRIS SQUIRRELS: out/ferrissquirrels_seed1.mp4, upload copy out/upload/ferrissquirrels_seed1.mp4 9.08 MB, answer 6,332, qa PASS, QC round 2 APPROVED.
+- [x] SUB BEACH: out/subbeach_seed1.mp4, upload copy out/upload/subbeach_seed1.mp4 8.98 MB, answer 47,008, qa PASS, QC round 2 REJECTED (pin only, fixed in JSON).
+- [x] PLAYBOOK rows 70, 71 and log line. Committed and pushed.
+Next: an attended session uploads Rocket Shed into 6 Jan 19:00 ET, then Mud Truck, Elephant Bounce, Ferris Squirrels from 7 Jan. Owner OK needed for a 3rd QC round on Sub Beach.
+Status: WAITING ON USER (uploads need an attended session; Sub Beach needs OK for QC round 3)
+## Pin-comments run (1 Jan 2027 10:15 IST, Friday, scheduled 31 Dec 22:55, fired late)
+Task: predixel-pin-comments (pin prediction comments on public Predixel Shorts, heart and reply to viewer comments).
+Done:
+- [ ] nothing run. Fired inside Quavac office hours (Mon-Fri 9:15-19:15), so stopped at once per the global rule. No browser opened, no Studio or comment work, nothing posted.
+Next: run predixel-pin-comments from Step 0 after 19:15 IST today (1 Jan). Pins still owed per the 21 Dec and 17 Dec entries: Melt Through, Fan Mill, Kayak Ship, Bell Pillow and the lift-next pin on Balloon Lift, Jumbo Jet, Toy Bricks and Watermelons, plus the comment sweep.
+Status: WAITING, resume after Quavac office hours
+
+## Daily run (1 Jan 2027 10:13 IST, Friday, scheduled 31 Dec 21:50, fired late)
+Task: predixel-daily: tracker, journal, build, schedule, engagement.
+Done:
+- [ ] nothing run. Fired inside Quavac office hours (Mon-Fri 9:15-19:15), so stopped at once per the global rule.
+Next: resume this daily routine after 19:15 IST today (1 Jan) or at the next evening run. Uploads of Rocket Shed, Mud Truck and Elephant Bounce still wait for an attended session.
+Status: WAITING, resume after Quavac office hours
+## Night-3D run (1 Jan 2027 10:14 IST, Friday, scheduled 31 Dec 22:30, fired late)
+Task: build one Short (night-3D task).
+Done:
+- [ ] nothing built or rendered. Fired inside Quavac office hours (Mon-Fri 9:15-19:15), so stopped at once per the global rule.
+Next: after 19:15 IST today (1 Jan), or at the next night run, start from step 1 (git pull, strategy, PLAYBOOK) and build one new Short. Weekday rules apply on 1 Jan, no candle work.
+Status: WAITING, resume after Quavac office hours
 ## Night-3D run (30 Dec 22:39 IST, Wednesday, after office hours)
 Task: build one Short (night-3D task). 3D pause holds, so 2D (TRIES, weekday, no candle work).
 Done:

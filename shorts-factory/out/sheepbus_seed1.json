@@ -1,0 +1,94 @@
+{
+  "title": "Every Sheep Helps the Bus\u2026 and Breaks the Cliff \ud83d\udc11",
+  "description": "Lock in a flock size before the first rock falls \ud83d\udc47\nThe bus balances on the cliff edge like a ruler on a finger. Weight behind the edge pulls the back down, and the farther back a sheep stands, the harder it pulls. That is why the flock fills the last three rows first and then stacks up.\nI let the cliff fight back, because a flock that only helps was too easy. Each sheep also presses on the edge, and when the load gets too high a piece of rock breaks off. Then more of the bus hangs over the drop and it tips forward again.\nNumbers used: a 7,000 kg (15,400 lb) open-top bus, 26 ft long, with its center of mass about 35 cm (14 in) past the edge at the start. Sheep of 100 kg (220 lb) each, in rows 3.60, 2.85 and 2.10 m behind the middle of the bus. The rock loses 15 cm (6 in) at a time, at loads of 66.7, 73.7 and 80.7 kN. The pine under the nose bends like a spring of 10.5 kN per meter. The bus counts as saved when its back wheels touch the road.\nThe bus never slides in this model. Each landing at 4 m/s (9 mph) gives it a push, and its swing is damped. The path of each jump, the falling rocks and the small bounce at the end are drawn for show.\nI coded the cliff, the flock and every baa myself. No footage, samples or stock media. The dog has a valid license.\n#sheep #balance #physics",
+  "tags": [
+    "sheep",
+    "bus on a cliff",
+    "cliff edge",
+    "how many sheep",
+    "balance",
+    "center of mass",
+    "lever",
+    "physics simulation",
+    "prediction",
+    "satisfying",
+    "made with code"
+  ],
+  "pinned_comment": "Who was braver, the first sheep or the last one? \ud83d\udc11",
+  "made_for_kids": false,
+  "synthetic_media_disclosure": false,
+  "synthetic_media_disclosure_reason": "Clearly stylized 2D cartoon simulation, nothing realistic.",
+  "answer": 30,
+  "seed": 1,
+  "duration_seconds": 24.1,
+  "drama": {
+    "seed": 1,
+    "score": 1.0,
+    "valid": true,
+    "winner": "30 sheep",
+    "answer": 30,
+    "reveal_s": 21.49,
+    "edge_breaks": [
+      {
+        "t": 4.27,
+        "sheep": 5,
+        "tilt_deg": 12.4
+      },
+      {
+        "t": 9.21,
+        "sheep": 12,
+        "tilt_deg": 11.8
+      },
+      {
+        "t": 13.81,
+        "sheep": 18,
+        "tilt_deg": 10.0
+      }
+    ],
+    "tilt_deg_every_2s": [
+      17.2,
+      12.9,
+      12.9,
+      13.9,
+      13.3,
+      12.5,
+      14.1,
+      9.7,
+      13.0,
+      14.0,
+      7.5
+    ],
+    "last_sheep_lands_s": 20.8,
+    "with_29_sheep_settles_at_deg": 4.5,
+    "net_moment_at_rest_Nm": {
+      "29": 1457,
+      "30": -355
+    },
+    "max_tree_force_kN": 10.3,
+    "max_edge_load_kN": 98.0,
+    "note": "answer = sheep on board when the back wheels touch the road, 29 sheep never bring it down"
+  },
+  "assumptions": [
+    "bus 7000 kg, 8 m, center of mass 1.0 m above the frame and 0.353 m past the edge at the start, rigid, no sliding",
+    "sheep 100 kg, 4 abreast, rows at (-3.6, -2.85, -2.1) m from the bus middle, 3 layers 0.6 m apart, landing speed 4.0 m/s",
+    "swing damping factor 0.3 against a reference stiffness of 200 kN m/rad, 15% of that once the nose is off the pine",
+    "pine spring 10500 N/m at the nose, touched 0.21 m below the road",
+    "edge breaks 0.15 m at loads [66670, 73670, 80670] N",
+    "sheep land every 0.90 to 0.51 s, the last one waits 0.6 s longer",
+    "29 sheep on board never bring the back wheels down (simulated for 45 s)"
+  ],
+  "seed_search": null,
+  "render": {
+    "frames": 723,
+    "fps": 30,
+    "duration_seconds": 24.1,
+    "audio_seconds": 14.0,
+    "video_seconds": 120.1,
+    "total_seconds": 134.3,
+    "premaster_loudness": {
+      "lufs": -14.0,
+      "lra": 5.1,
+      "true_peak": -3.5
+    }
+  }
+}
