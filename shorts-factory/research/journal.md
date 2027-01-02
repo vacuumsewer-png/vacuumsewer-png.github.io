@@ -241,3 +241,9 @@ Daily notes from `track.py` (what gained, what is dying, one change for our next
 - Marble Dream League "How High Does the Rope Go?" +457K: a famous-name goal plus a rising measure is the same "how much until" shape as ours.
 - Grid Loops keeps 3-4 uploads a day in one family (+6.77M channel gain): volume in one family beats variety.
 - Change: keep the straining-giant crowd count as the daily family, and title the next one with a rising-measure question ("How High...?" / "How Far...?") instead of "How Many...?" for variety.
+
+## 2027-01-02
+- Chess on a 100x100 board: Chessmaxxing ~1.85M in 16 h and Board Brawl ~1.55M in 36 h with the same idea. An absurd scale-up of a familiar thing is the fastest riser again, even in chess.
+- Bouncy Physics ships 15 uploads a week and stacks million-view series (Planet / Country / Year vs the Black Hole): one goal, a new roster each day.
+- OddlyCoded "Every slam splits the hydraulic press in two... 1 to 128" +212K in 36 h: a doubling count on a famous machine still works (the press idea stays with them, we keep our own objects).
+- Change: keep the straining-giant crowd count as the daily family, and push the "absurd scale" in the title (the giant named, the crowd number huge) for the next two builds.
