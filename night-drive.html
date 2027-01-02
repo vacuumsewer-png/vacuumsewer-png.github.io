@@ -5,28 +5,51 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Night drive</title>
 <style>
-html,body{margin:0;height:100%;background:#04060d;overflow:hidden}
-canvas{display:block;width:100vw;height:100vh;height:100dvh}
+html,body{margin:0;height:100%;background:#04060d;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;color:#f2f5ff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+canvas{display:block;width:100%;height:100%}
+#hud,#hint{position:absolute;left:0;right:0;text-align:center;pointer-events:none}
+#hud{top:calc(env(safe-area-inset-top) + 18px)}
+#score{font-size:clamp(34px,9vmin,56px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+#info{margin-top:8px;font-size:15px;color:#b3c0ee;font-variant-numeric:tabular-nums}
+#msg{margin-top:14px;font-size:20px;font-weight:600;opacity:0;transition:opacity .3s}
+#msg.on{opacity:1}
+#hint{bottom:calc(env(safe-area-inset-bottom) + 7vh);font-size:20px;font-weight:600;transition:opacity .4s}
+#hint small{display:block;margin-top:6px;font-size:15px;font-weight:400;color:#b3c0ee}
+#hint i{display:block;width:120px;height:4px;margin:0 auto 24px;border-radius:2px;background:#4a5fb0}
+#hint i::after{content:"";display:block;width:28px;height:28px;border-radius:50%;background:#f2f5ff;transform:translate(46px,-12px);animation:slide 2.2s ease-in-out infinite alternate}
+@keyframes slide{from{transform:translate(0,-12px)}to{transform:translate(92px,-12px)}}
+@media (prefers-reduced-motion:reduce){#hint i::after{animation:none}}
+.playing #hint{opacity:0}
+body:not(.playing) #hud{visibility:hidden}
 </style>
 </head>
 <body>
-<canvas id="c" role="img" aria-label="A blue car driving at night on a straight road lined with streetlights"></canvas>
+<canvas id="c" role="img" aria-label="Endless night driving game. Drag left or right, or use the arrow keys, to steer around traffic."></canvas>
+<div id="hud"><div id="score">0 m</div><div id="info"></div><div id="msg" role="status"></div></div>
+<div id="hint"><i></i>Drag to steer<small>Dodge the traffic. The drive never stops.</small></div>
 <script>
-// Units: metres for the world, virtual pixels for the car. Tap or press Space to pause.
-const BASE_SPEED = 49      // km/h
-const F = 1100, CAM = 1.7  // focal length, camera height
-const LEFT = -2.04, MID = 1.58, RIGHT = 5.2
-const POLE_GAP = 11, POLE_H = 5.8, POLE_L = -3.5, POLE_R = 7
-const DASH = 2.5, DASH_GAP = 7, CAR_X = -75
+// Units: metres and seconds for the world, virtual pixels for the car artwork
+const START_KMH = 60, TOP_KMH = 150, TRAFFIC = 9  // traffic speed in m/s
+const F = 1100, CAM = 3.6, CAR_Z = 7.3            // focal length, camera height, distance to the player
+const LANE = 3.4, EDGE = 5.1, MAX_X = 3.7
+const POLE_GAP = 20, POLE_H = 8, POLE_X = 6.6
+const DASH = 3, DASH_GAP = 9, VIEW = 170
 
-const cv = document.getElementById('c'), g = cv.getContext('2d')
-let S, VW, VH, cx, hy, car, bg, noise
-let dist = 4, speed = BASE_SPEED, brake = 0, t = 0, last = 0
-let paused = matchMedia('(prefers-reduced-motion: reduce)').matches
+const $ = id => document.getElementById(id)
+const cv = $('c'), g = cv.getContext('2d')
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+let S, VW, VH, cx, hy, player, others, bg, noise, fade = 1
+let t = 0, last = 0, dist = 4, started = false
+let v = START_KMH / 3.6, carX = 0, target = 0, vx = 0, camX = 0, brake = 0
+let cars = [], nextZ = 0, safe = 1, runTime = 0, run = 0, shield = 0
+let best = 0
+try { best = +localStorage.getItem('night-drive-best') || 0 } catch {}
 
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
-const px = (X, Z) => cx + X * F / Z
+const px = (X, Z) => cx + (X - camX) * F / Z
 const py = (Y, Z) => hy + (CAM - Y) * F / Z
+const metres = n => Math.floor(n).toLocaleString('en-IN') + ' m'
 
 function canvas(w, h) {
   const c = document.createElement('canvas')
@@ -43,7 +66,7 @@ function glow(rgb) {
 }
 const BLUE = glow('50,120,255'), RED = glow('255,30,60'), PALE = glow('170,195,255')
 function spot(img, x, y, rx, ry, a) {
-  g.globalAlpha = clamp(a, 0, 1)
+  g.globalAlpha = clamp(a, 0, 1) * fade
   g.drawImage(img, x - rx, y - ry, rx * 2, ry * 2)
   g.globalAlpha = 1
 }
@@ -66,10 +89,17 @@ function resize() {
   S = Math.min(h / 1500, w / 1050) * d
   VW = cv.width / S
   VH = cv.height / S
-  hy = Math.max(550, VH * .37)
-  cx = VW / 2 + 75 * clamp((1600 - VW) / 550, 0, 1)
+  hy = VH * .42
+  cx = VW / 2
   buildBackground()
-  buildCar()
+  const k = Math.max(.25, S * .55)
+  player = buildCar(k, '#3557ff', '#1f3aea', '#3a2fd0')
+  others = [['#eef2ff', '#98a5cc', '#6f709f'], ['#6ff5e6', '#109a96', '#1c6a86'], ['#ffd08a', '#de7c2c', '#a04a3a']].map(p => {
+    const near = buildCar(k, ...p), [far, x] = canvas(near.width / 4, near.height / 4)
+    x.imageSmoothingQuality = 'high'
+    x.drawImage(near, 0, 0, far.width, far.height)
+    return { near, far }
+  })
 }
 
 function buildBackground() {
@@ -89,12 +119,6 @@ function buildBackground() {
   x.restore()
   x.fillStyle = lin(x, 0, hy, 0, hy + 950, [0, '#0a1152'], [.12, '#080d34'], [.4, '#060a1c'], [1, '#05070e'])
   x.fillRect(0, hy, VW, VH - hy)
-  x.beginPath()
-  x.moveTo(cx, hy)
-  x.lineTo(px(RIGHT, 1), py(0, 1))
-  x.lineTo(px(LEFT, 1), py(0, 1))
-  x.fillStyle = lin(x, 0, hy, 0, hy + 950, [0, '#1646ee'], [.08, '#1029a8'], [.3, '#0b1344'], [.7, '#090d22'], [1, '#080b18'])
-  x.fill()
   bg = c
   const [n, y] = canvas(160, 160), im = y.createImageData(160, 160)
   for (let i = 0; i < im.data.length; i += 4) {
@@ -105,25 +129,25 @@ function buildBackground() {
   noise = g.createPattern(n, 'repeat')
 }
 
-// Car artwork: x is measured from the car centre, y from the horizon
+// Car artwork: x is measured from the car centre, y runs down to the wheels at 885
 const BODY = new Path2D('M-262 124Q0 98 262 124L296 148L302 172Q350 250 392 346L446 436Q478 470 478 540L480 760Q478 850 430 862L-430 862Q-478 850 -480 760L-478 540Q-478 470 -446 436L-392 346Q-350 250 -302 172L-296 148Z')
 const GLASS = new Path2D('M-235 182L235 182Q262 182 275 205L345 372Q356 404 322 404L-322 404Q-356 404 -345 372L-275 205Q-262 182 -235 182Z')
 const LAMP = new Path2D('M-474 516L-302 527Q-285 529 -285 543Q-285 559 -302 559L-436 557Q-464 556 -474 516Z')
 
-function buildCar() {
-  const [c, x] = canvas(1100 * S, 860 * S)
-  x.setTransform(S, 0, 0, S, 550 * S, -60 * S)
+function buildCar(k, top, mid, deck) {
+  const [c, x] = canvas(1100 * k, 860 * k)
+  x.setTransform(k, 0, 0, k, 550 * k, -60 * k)
   const both = fn => [1, -1].forEach(s => { x.save(); x.scale(s, 1); fn(); x.restore() })
   both(() => {
     rr(x, 335, 780, 105, 112, 18, '#030409')
-    rr(x, 325, 236, 78, 50, 12, lin(x, 0, 236, 0, 286, [0, '#a9bcff'], [.16, '#2c4dff'], [.5, '#0e1a66'], [1, '#080c26']))
+    rr(x, 325, 236, 78, 50, 12, lin(x, 0, 236, 0, 286, [0, '#a9bcff'], [.16, mid], [.5, '#0e1a66'], [1, '#080c26']))
   })
-  x.fillStyle = lin(x, 0, 110, 0, 862, [0, '#3557ff'], [.1, '#1a35e0'], [.38, '#2340ee'], [.46, '#3a2fd0'], [.55, '#5a1d8c'], [.64, '#4a1046'], [.78, '#1a0a22'], [1, '#07070f'])
+  x.fillStyle = lin(x, 0, 110, 0, 862, [0, top], [.1, mid], [.38, mid], [.46, deck], [.55, '#5a1d8c'], [.64, '#4a1046'], [.78, '#1a0a22'], [1, '#07070f'])
   x.fill(BODY)
   x.save()
   x.clip(BODY)
   // roof and spoiler
-  x.fillStyle = lin(x, -270, 0, 270, 0, [0, '#4a6cff'], [.3, '#c9d6ff'], [.65, '#b4c6ff'], [1, '#3f62ff'])
+  x.fillStyle = lin(x, -270, 0, 270, 0, [0, mid], [.3, '#c9d6ff'], [.65, '#b4c6ff'], [1, mid])
   x.fill(new Path2D('M-262 124Q0 98 262 124L282 138Q0 118 -282 138Z'))
   x.fillStyle = '#0b1658'
   x.fill(new Path2D('M-284 138Q0 118 284 138L298 166Q0 148 -298 166Z'))
@@ -175,7 +199,7 @@ function buildCar() {
   x.stroke(GLASS)
   // lamps
   x.shadowColor = '#ff1838'
-  x.shadowBlur = 26 * S
+  x.shadowBlur = 26 * k
   rr(x, -108, 153, 216, 7, 3, '#ff4258')
   rr(x, -290, 539, 580, 8, 3, '#ff2c4a')
   both(() => {
@@ -185,7 +209,7 @@ function buildCar() {
   })
   x.shadowBlur = 0
   rr(x, -315, 812, 630, 10, 5, lin(x, 0, 812, 0, 822, [0, '#a7aede'], [1, '#3a3f66']))
-  car = c
+  return c
 }
 
 function drawLine(X, w, z0, z1, a) {
@@ -202,37 +226,40 @@ function drawLine(X, w, z0, z1, a) {
 }
 
 function drawRoad() {
-  const phase = dist % POLE_GAP
+  g.fillStyle = lin(g, 0, hy, 0, hy + 950, [0, '#1646ee'], [.08, '#1029a8'], [.3, '#0b1344'], [.7, '#090d22'], [1, '#080b18'])
+  g.beginPath()
+  g.moveTo(cx, hy)
+  g.lineTo(px(EDGE, 1), py(0, 1))
+  g.lineTo(px(-EDGE, 1), py(0, 1))
+  g.fill()
   g.globalCompositeOperation = 'lighter'
-  for (let i = 14; i >= 0; i--) {
-    const z = i * POLE_GAP - phase + 1
-    if (z < 2) continue
-    const a = .3 * clamp((z - 2) / 3, 0, 1) * clamp(1.3 - z / 120, 0, 1)
-    for (const X of [POLE_L, POLE_R]) spot(BLUE, px(X * .8, z), py(0, z), F * 3.6 / z, F * 1.5 / z, a)
+  for (let i = 8; i >= 0; i--) {
+    const z = i * POLE_GAP - dist % POLE_GAP + 1
+    if (z < 3) continue
+    const a = .32 * clamp((z - 3) / 4, 0, 1) * clamp(1.3 - z / 130, 0, 1)
+    for (const s of [-1, 1]) spot(BLUE, px(s * 5, z), py(0, z), F * 4.5 / z, Math.min(F * 2 / z, F * 14 / (z * z)), a)
   }
   g.globalCompositeOperation = 'source-over'
   g.fillStyle = '#d3dcff'
-  drawLine(LEFT, .065, 1, 400, .9)
-  drawLine(RIGHT, .065, 1, 400, .9)
-  for (let z = 34 * DASH_GAP - dist % DASH_GAP; z > -DASH; z -= DASH_GAP)
-    drawLine(MID, .06, z, z + DASH, clamp(1.1 - z / 200, 0, .9))
+  drawLine(-EDGE, .08, 1, 400, .9)
+  drawLine(EDGE, .08, 1, 400, .9)
+  for (let z = 24 * DASH_GAP - dist % DASH_GAP; z > -DASH; z -= DASH_GAP)
+    for (const s of [-1, 1]) drawLine(s * LANE / 2, .06, z, z + DASH, clamp(1.1 - z / 200, 0, .8))
 }
 
 function drawPoles() {
-  const phase = dist % POLE_GAP
-  for (let i = 30; i >= 0; i--) {
-    const z = i * POLE_GAP - phase + 1
-    if (z < 1.6) continue
-    const far = clamp(1.25 - z / 300, 0, 1)
-    for (const X of [POLE_L, POLE_R]) {
-      const x = px(X, z), top = py(POLE_H, z), base = py(0, z), w = .07 * F / z
+  for (let i = 16; i >= 0; i--) {
+    const z = i * POLE_GAP - dist % POLE_GAP + 1
+    if (z < 2) continue
+    const far = clamp(1.25 - z / 300, 0, 1), top = py(POLE_H, z), base = py(0, z), w = .09 * F / z, r = .26 * F / z
+    for (const s of [-1, 1]) {
+      const x = px(s * POLE_X, z)
       if (x < -900 || x > VW + 900) continue
-      g.globalAlpha = clamp(1.05 - z / 80, 0, .85)
+      g.globalAlpha = clamp(1.05 - z / 120, 0, .85)
       g.fillStyle = lin(g, 0, top, 0, base, [0, '#8fb0ff'], [.3, '#3a5fd8'], [1, '#22388c'])
       g.fillRect(x - w / 2, top, w, base - top)
       g.globalCompositeOperation = 'lighter'
-      const r = .23 * F / z
-      spot(BLUE, x, top, r * 6, r * 6, .85 * clamp(14 / z, .06, 1))
+      spot(BLUE, x, top, r * 6, r * 6, .85 * clamp(18 / z, .06, 1))
       g.globalCompositeOperation = 'source-over'
       g.globalAlpha = far
       g.fillStyle = '#eef3ff'
@@ -280,68 +307,191 @@ function drawPhone() {
   g.restore()
 }
 
-function drawCar() {
+function drawCar(X, z, img, mine) {
+  const k = F / (z * 517)
   g.save()
-  g.translate(cx + CAR_X + Math.sin(t * .5) * 3, hy + Math.sin(t * 7.3) * .9 + Math.sin(t * 2.1) * 1.3)
+  g.translate(px(X, z), py(0, z))
+  g.scale(k, k)
+  if (mine) g.rotate(vx * .0035)
+  g.translate(0, -885 + (mine && !calm ? Math.sin(t * 9) * 2.5 : 0))
+  g.globalAlpha = fade
   g.fillStyle = 'rgba(2,3,8,.75)'
   g.beginPath()
-  g.ellipse(0, 872, 500, 34, 0, 0, 7)
+  g.ellipse(0, 872, 520, 44, 0, 0, 7)
   g.fill()
   g.globalCompositeOperation = 'lighter'
-  spot(RED, 0, 900, 760, 130, .3 + brake * .25)
-  for (const s of [-1, 1]) spot(RED, s * 480, 560, 190, 260, .28 + brake * .2)
+  const b = mine ? brake : 0
+  spot(RED, 0, 905, 760, 130, .35 + b * .3)
   g.globalCompositeOperation = 'source-over'
-  g.drawImage(car, -550, 60, car.width / S, car.height / S)
-  drawPhone()
-  g.textAlign = 'center'
-  g.fillStyle = '#f2f5ff'
-  g.font = '600 33px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif'
-  g.fillText(Math.round(speed), 146, 283)
-  g.font = '500 11px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif'
-  g.fillStyle = '#9fabd6'
-  g.fillText('km/h', 146, 299)
-  // each streetlight sweeps from the roof down to the boot as it passes overhead
-  const p = (dist % POLE_GAP) / POLE_GAP
+  g.globalAlpha = fade
+  g.drawImage(img, -550, 60, 1100, 860)
+  if (mine) {
+    drawPhone()
+    g.textAlign = 'center'
+    g.fillStyle = '#f2f5ff'
+    g.font = '600 38px system-ui,sans-serif'
+    g.fillText(Math.round(v * 3.6), 146, 290)
+    // each streetlight sweeps from the roof down to the boot as it passes
+    const p = (dist % POLE_GAP) / POLE_GAP, a = Math.sin(p * Math.PI) * .34, y = 90 + p * 400
+    g.globalCompositeOperation = 'lighter'
+    g.save()
+    g.clip(BODY)
+    for (const s of [-1, 1]) spot(PALE, s * (210 + p * 130), y, 230, 70, a)
+    g.restore()
+  }
   g.globalCompositeOperation = 'lighter'
-  g.save()
-  g.clip(BODY)
-  const a = Math.sin(p * Math.PI) * .34, y = 90 + p * 400
-  spot(PALE, -210 - p * 130, y, 230, 70, a)
-  spot(PALE, 210 + p * 130, y, 230, 70, a)
-  for (const s of [-1, 1]) spot(RED, s * 365, 600, 190, 130, .75 + brake * .25)
-  spot(RED, 0, 560, 330, 60, .5)
+  if (z < 60) for (const s of [-1, 1]) {
+    spot(RED, s * 365, 600, 190, 130, .6 + b * .4)
+    spot(RED, s * 380, 540, 260, 100, .3 + b * .6)
+  }
   g.restore()
-  for (const s of [-1, 1]) spot(RED, s * 380, 540, 200, 70, .25 + brake * .5)
-  spot(RED, 0, 156, 190, 34, .2 + brake * .7)
-  g.restore()
+}
+
+// One lane is always left open, and it shifts by at most one lane per row, so there is always a way through
+function addRow(z, level) {
+  safe = clamp(safe + Math.floor(Math.random() * 3) - 1, 0, 2)
+  let lanes = [0, 1, 2].filter(l => l !== safe)
+  if (Math.random() > .2 + .45 * level) lanes = [lanes[Math.random() < .5 ? 0 : 1]]
+  for (const l of lanes) cars.push({ x: (l - 1) * LANE, z, age: 0, type: Math.floor(Math.random() * 3), safe, gone: false })
+}
+
+function crash() {
+  const record = run > best
+  say((record ? 'New best ' : 'Crashed at ') + metres(run))
+  saveBest()
+  run = runTime = 0
+  v = 5
+  shield = 2
+  for (const c of cars) if (c.z < CAR_Z + 45) { c.gone = true; c.age = Math.min(c.age, .4) }
+  if (navigator.vibrate) navigator.vibrate(60)
+}
+
+function saveBest() {
+  if (run <= best) return
+  best = run
+  try { localStorage.setItem('night-drive-best', Math.floor(best)) } catch {}
+}
+
+let sayTimer
+function say(text) {
+  $('msg').textContent = text
+  $('msg').className = 'on'
+  clearTimeout(sayTimer)
+  sayTimer = setTimeout(() => $('msg').className = '', 2200)
+}
+
+function step(dt) {
+  t += dt
+  if (started) runTime += dt
+  const level = 1 - Math.exp(-runTime / 55)
+  const cruise = (START_KMH + (TOP_KMH - START_KMH) * level) / 3.6
+  v += clamp(cruise - v, -20 * dt, 7 * dt)
+  dist += v * dt
+  vx = clamp((target - carX) * 14, -16, 16)
+  carX += vx * dt
+  camX += (carX * .6 - camX) * Math.min(1, dt * 8)
+  shield = Math.max(0, shield - dt)
+  brake += ((shield > 1.3 ? 1 : 0) - brake) * Math.min(1, dt * 8)
+  if (!started) return
+  run += v * dt
+  const closing = (v - TRAFFIC) * dt
+  nextZ -= closing
+  while (nextZ < VIEW) {
+    addRow(nextZ, level)
+    nextZ += Math.max(18, (cruise - TRAFFIC) * (1.5 - .5 * level))
+  }
+  for (const c of cars) {
+    c.z -= closing
+    c.age += c.gone ? -dt : dt
+  }
+  cars = cars.filter(c => c.z > 1.3 && c.age > 0)
+  if (!shield && cars.some(c => !c.gone && c.z > CAR_Z - 3 && c.z < CAR_Z + 4.2 && Math.abs(c.x - carX) < 1.6)) crash()
+}
+
+function draw() {
+  g.setTransform(1, 0, 0, 1, 0, 0)
+  g.drawImage(bg, 0, 0)
+  const shake = calm ? 0 : Math.max(0, shield - 1.6) * 30
+  g.setTransform(S, 0, 0, S, Math.sin(t * 61) * shake * S, Math.sin(t * 47) * shake * S)
+  drawRoad()
+  drawPoles()
+  const list = cars.slice().sort((a, b) => b.z - a.z)
+  let drawn = false
+  const me = () => {
+    drawn = true
+    fade = shield ? .7 + .3 * Math.cos(shield * 14) : 1
+    drawCar(carX, CAR_Z, player, true)
+    fade = 1
+  }
+  for (const c of list) {
+    if (!drawn && c.z < CAR_Z) me()
+    fade = clamp(c.age / .4, 0, 1) * clamp((VIEW - c.z) / 30, 0, 1) * clamp((c.z - 1.3) / 1.5, 0, 1)
+    if (fade > 0) drawCar(c.x, c.z, c.z > 30 ? others[c.type].far : others[c.type].near, false)
+    fade = 1
+  }
+  if (!drawn) me()
+  g.setTransform(1, 0, 0, 1, 0, 0)
+  if (shield > 1.3) {
+    g.fillStyle = `rgba(255,30,60,${(shield - 1.3) * .35})`
+    g.fillRect(0, 0, cv.width, cv.height)
+  }
+  g.fillStyle = noise
+  g.fillRect(0, 0, cv.width, cv.height)
+  const score = metres(run), info = `${Math.round(v * 3.6)} km/h, best ${metres(Math.max(best, run))}`
+  if ($('score').textContent !== score) $('score').textContent = score
+  if ($('info').textContent !== info) $('info').textContent = info
 }
 
 function frame(now) {
   const dt = Math.min((now - last) / 1000 || 0, .05)
   last = now
-  if (!paused) {
-    t += dt
-    const next = BASE_SPEED + 2.6 * Math.sin(t * .35) + 1.1 * Math.sin(t * .83)
-    const slowing = dt > 0 && (next - speed) / dt < -.9
-    brake += ((slowing ? 1 : 0) - brake) * Math.min(1, dt * 5)
-    speed = next
-    dist += speed / 3.6 * dt
-  }
-  g.setTransform(1, 0, 0, 1, 0, 0)
-  g.drawImage(bg, 0, 0)
-  g.setTransform(S, 0, 0, S, 0, 0)
-  drawRoad()
-  drawPoles()
-  drawCar()
-  g.setTransform(1, 0, 0, 1, 0, 0)
-  g.fillStyle = noise
-  g.fillRect(0, 0, cv.width, cv.height)
+  if (started || !calm) step(dt)
+  draw()
   requestAnimationFrame(frame)
 }
 
+function start() {
+  if (started) return
+  started = true
+  nextZ = 70
+  document.body.className = 'playing'
+}
+const lane = () => Math.round(target / LANE)
+const change = d => target = clamp(lane() + d, -1, 1) * LANE
+
+// One finger only: drag to steer, or tap a side to move one lane
+let finger = null, lastX = 0, moved = 0
+addEventListener('pointerdown', e => {
+  if (finger !== null || e.button) return
+  start()
+  finger = e.pointerId
+  lastX = e.clientX
+  moved = 0
+})
+addEventListener('pointermove', e => {
+  if (e.pointerId !== finger) return
+  const dx = e.clientX - lastX
+  lastX = e.clientX
+  moved += Math.abs(dx)
+  target = clamp(target + dx * 2 * LANE / (Math.min(innerWidth, 500) * .5), -MAX_X, MAX_X)
+})
+const lift = e => {
+  if (e.pointerId !== finger) return
+  finger = null
+  if (moved < 8 && e.type === 'pointerup') change(e.clientX < innerWidth / 2 ? -1 : 1)
+  else change(0)
+}
+addEventListener('pointerup', lift)
+addEventListener('pointercancel', lift)
+addEventListener('contextmenu', e => e.preventDefault())
+addEventListener('keydown', e => {
+  const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]
+  if (!d || e.repeat) return
+  start()
+  change(d)
+})
+addEventListener('pagehide', saveBest)
 addEventListener('resize', resize)
-addEventListener('pointerdown', () => paused = !paused)
-addEventListener('keydown', e => { if (e.code === 'Space') { e.preventDefault(); paused = !paused } })
 resize()
 requestAnimationFrame(frame)
 </script>
